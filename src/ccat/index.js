@@ -1,5 +1,6 @@
 // CCAT-7 prep: 9 question types, practice, 10 fixed full-length tests, quick mixes and a parents page.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { store, save } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -271,6 +272,10 @@ function checkups() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    topics
+      .map((x) => C.fromBest(x.id, x.name, (d.topics || {})[x.id], '#/ccat/practice/' + x.id))
+      .concat([C.item('ccat-tests', `Full-length tests taken (of ${TEST_COUNT})`, U.range(1, TEST_COUNT).filter((n) => ((d.fullTests || {})[n] || {}).full).length / TEST_COUNT, '#/ccat/tests')]),
   id: 'ccat',
   href: '#/ccat',
   emoji: '🧠',

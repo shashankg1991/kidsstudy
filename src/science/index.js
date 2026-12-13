@@ -1,6 +1,7 @@
 // Science and curiosity: short illustrated lessons (read aloud), wow facts, a try-at-home activity,
 // key words and a quiz per unit. Kindergarten and Grade 3 (Ontario) units.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { store, save, activeTrack } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -142,6 +143,11 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    UNITS.filter((u) => trackOfUnit(u) === t).map((u) => {
+      const s = (d.science || {})[u.id];
+      return C.item(u.id, u.title, s && s.best !== undefined ? s.best / s.n : 0, '#/science/unit/' + u.id);
+    }),
   id: 'science',
   href: '#/science',
   emoji: '🔬',

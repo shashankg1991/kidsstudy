@@ -2,6 +2,7 @@
 // a short daily session that brings words back just before they are forgotten (Leitner boxes),
 // a quiz, and "say it" practice where the browser supports speech recognition.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { store, save } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -317,6 +318,11 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    LISTS.filter((l) => l.id.endsWith(t === 'k' ? '-k' : '-g3')).map((l) => {
+      const w = ((d.vocab || {})[l.id] || {}).words || {};
+      return C.item(l.id, `${l.name} (words learned)`, l.words.length ? l.words.filter((x) => (w[x.word] || {}).box >= 3).length / l.words.length : 0, '#/vocab/cards/' + l.id);
+    }),
   id: 'vocab',
   href: '#/vocab',
   emoji: '🗣️',

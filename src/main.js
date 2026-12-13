@@ -10,6 +10,9 @@ import { modules, addModule } from './core/registry.js';
 import * as checkup from './core/checkup.js';
 import { today } from './core/track.js';
 import * as U from './core/util.js';
+import * as C from './core/completion.js';
+
+const PICKED = 'learningLab.picked';
 
 const ORDER = { k: ['plan', 'year', 'phonics', 'spelling', 'math', 'vocab', 'grammar', 'coding', 'science', 'typing'], g3: ['plan', 'year', 'ccat', 'math', 'spelling', 'grammar', 'vocab', 'coding', 'typing', 'science', 'ib'] };
 
@@ -56,6 +59,23 @@ function home() {
 <div class="grid modules">${modules.filter((m) => m.id !== 'plan').map((m) => moduleTile(m, 'g3')).join('')}</div>`);
     return;
   }
+  // With two or more children, ask who is learning once per browser session.
+  const all = S.profiles();
+  if (all.length > 1 && !sessionStorage.getItem(PICKED)) {
+    setView(`<section class="hero home picker"><h1>👋 Who's learning?</h1>
+<div class="pick-grid">${all.map((x) => {
+      const d = Object.assign(S.defaults(), S.profileData(x.id) || {});
+      const dp = C.dayProgress(d, S.trackOf(x.grade));
+      return `<button class="pick" type="button" data-id="${U.esc(x.id)}"><span class="pick-av">${x.avatar}</span><b>${U.esc(x.name)}</b><small>${S.GRADES[x.grade] || ''}</small>${C.bar(dp.pct, dp.pct >= 1 ? 'good' : '')}<small>Today: ${C.pct(dp.pct)}</small></button>`;
+    }).join('')}</div>
+<p><a href="#/profiles">Manage children</a></p></section>${C.familyHTML()}`);
+    document.querySelectorAll('.pick').forEach((b) => b.addEventListener('click', () => {
+      sessionStorage.setItem(PICKED, '1');
+      S.switchProfile(b.dataset.id);
+      home();
+    }));
+    return;
+  }
   const t = S.activeTrack();
   const mine = ORDER[t].map((id) => modules.find((m) => m.id === id)).filter(Boolean);
   const others = modules.filter((m) => !mine.includes(m));
@@ -92,7 +112,9 @@ function progress() {
   const groups = checkup.allCheckups();
   const tests = Object.keys(st.fullTests || {}).sort((a, b) => a - b);
   setView(`${crumbs([['Progress']])}<h1>📈 ${p.avatar} ${U.esc(p.name)}: progress report</h1>
-<p class="muted">${S.GRADES[p.grade]} · ${S.profiles().length > 1 ? '<a href="#/profiles">switch child</a>' : ''}</p>
+<p class="muted">${S.GRADES[p.grade]}${S.profiles().length > 1 ? ' · switch child with the name at the top' : ''}</p>
+${C.completionHTML(p, st)}
+${C.familyHTML()}
 <div class="card"><h2>Last 30 days by area</h2>${Object.keys(perModule).length ? `<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Area</th><th>Days active</th><th>Questions</th><th>Right</th><th>Activities done</th><th>Reading minutes</th></tr></thead><tbody>${Object.entries(perModule).map(([m, v]) => {
     const mod = modules.find((x) => x.id === m);
     return `<tr><td>${mod ? mod.emoji + ' ' + mod.title : m === 'reading' ? '📚 Reading' : m}</td><td>${v.days}</td><td>${v.answers}</td><td>${v.answers ? Math.round((v.right / v.answers) * 100) + '%' : '–'}</td><td>${v.done}</td><td>${v.minutes || ''}</td></tr>`;

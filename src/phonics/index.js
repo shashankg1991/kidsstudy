@@ -1,6 +1,7 @@
 // Phonics for kindergarten: letter sounds (a to z plus sh, ch, th, ng, ck), a word wall of up to 100 words per sound,
 // listening practice, and matching big and small letters. Uses the browser's English voice.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { byPrefix } from '../content.js';
 import { store, save } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -300,6 +301,7 @@ function letterQ(l, upperFirst) {
 }
 
 export const info = {
+  progress: (t, d) => SOUNDS.map((s) => C.item(s.id, `Sound "${s.grapheme}"`, ((d.phonics || {})[s.id] || {}).best / ROUND, '#/phonics/sound/' + s.id)),
   id: 'phonics',
   href: '#/phonics',
   emoji: '🔤',

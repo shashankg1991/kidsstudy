@@ -2,8 +2,9 @@
 import * as U from '../core/util.js';
 import * as S from '../core/store.js';
 import * as cloud from '../core/cloud.js';
-import { route } from '../core/router.js';
+import { route, dispatch } from '../core/router.js';
 import { setView, crumbs, $id } from '../core/ui.js';
+import * as C from '../core/completion.js';
 
 // ---------- Children ----------
 function profilesPage(mode) {
@@ -12,6 +13,7 @@ function profilesPage(mode) {
   setView(`${crumbs([['Children']])}<h1>👧🧒 Who is learning?</h1>
 ${list.length ? `<div class="profile-grid">${list.map((p) => `<div class="profile-card ${active && active.id === p.id ? 'on' : ''}"><button class="pc-main" type="button" data-pick="${p.id}"><span class="pc-avatar">${p.avatar}</span><b>${U.esc(p.name)}</b><small>${S.GRADES[p.grade] || p.grade}</small></button>
 <button class="btn small" type="button" data-edit="${p.id}">✏️ Edit</button></div>`).join('')}</div>` : '<p class="lead">Add each child once. Every child gets their own progress, plan and badges.</p>'}
+${C.familyHTML()}
 <div class="card" id="form"></div>`);
   const form = (p) => {
     const editing = !!p;
@@ -52,6 +54,7 @@ ${list.length ? `<div class="profile-grid">${list.map((p) => `<div class="profil
   };
   document.querySelectorAll('[data-pick]').forEach((b) =>
     b.addEventListener('click', () => {
+      sessionStorage.setItem('learningLab.picked', '1');
       S.switchProfile(b.dataset.pick);
       renderNav();
       location.hash = '#/';
@@ -61,13 +64,47 @@ ${list.length ? `<div class="profile-grid">${list.map((p) => `<div class="profil
   form(mode === 'add' ? null : null);
 }
 
-// The child chip in the header.
+// The child chip in the header. With two or more children it opens a menu to switch child.
 export function renderNav() {
   const el = document.getElementById('who');
   if (!el) return;
   const p = S.activeProfile();
-  el.innerHTML = p ? `<span class="who-avatar">${p.avatar}</span> ${U.esc(p.name)}` : '➕ Add a child';
+  const list = S.profiles();
+  el.innerHTML = p ? `<span class="who-avatar">${p.avatar}</span> ${U.esc(p.name)}${list.length > 1 ? ' ▾' : ''}` : '➕ Add a child';
   el.title = p ? 'Switch child' : 'Add a child';
+  let menu = document.getElementById('whoMenu');
+  if (menu) menu.remove();
+  if (list.length < 2) {
+    el.onclick = null;
+    return;
+  }
+  menu = document.createElement('div');
+  menu.id = 'whoMenu';
+  menu.className = 'who-menu';
+  menu.hidden = true;
+  menu.innerHTML = `${list.map((x) => `<button type="button" data-to="${U.esc(x.id)}" class="${p && p.id === x.id ? 'on' : ''}"><span class="who-avatar">${x.avatar}</span> ${U.esc(x.name)} <small>${S.GRADES[x.grade] || ''}</small></button>`).join('')}<a href="#/profiles">⚙️ Manage children</a>`;
+  el.insertAdjacentElement('afterend', menu);
+  el.onclick = (e) => {
+    e.preventDefault();
+    menu.hidden = !menu.hidden;
+  };
+  menu.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-to]');
+    menu.hidden = true;
+    if (!b) return;
+    sessionStorage.setItem('learningLab.picked', '1');
+    S.switchProfile(b.dataset.to);
+    renderNav();
+    if (location.hash === '#/' || location.hash === '') dispatch();
+    else location.hash = '#/';
+  });
+  if (!renderNav.closer) {
+    renderNav.closer = true;
+    document.addEventListener('click', (e) => {
+      const m = document.getElementById('whoMenu');
+      if (m && !m.hidden && !e.target.closest('#whoMenu, #who')) m.hidden = true;
+    });
+  }
 }
 
 // ---------- Cloud ----------

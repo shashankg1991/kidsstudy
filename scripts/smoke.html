@@ -91,9 +91,11 @@ f.onload = async () => {
     log(`home (no child): "${h1()}" tiles=${qa('.module-tile').length}`);
     await addChild('Kai', 'k');
     await addChild('Maya', 'g3');
-    log(`children: ${qa('.profile-card').length} · who="${q('#who').textContent.trim()}"`);
+    log(`children: ${qa('.profile-card').length} · who="${q('#who').textContent.trim()}" family rows=${qa('.family tbody tr').length}`);
+    await go('', 250); log(`picker: "${h1()}" kids=${qa('.pick').length} family rows=${qa('.family tbody tr').length}`);
+    q('.pick').click(); await sleep(200); log(`picked: "${h1()}"`);
     // ---------- Kindergarten child ----------
-    q('[data-pick]').click(); await sleep(200);
+    await go('profiles'); q('[data-pick]').click(); await sleep(200);
     log(`K home: "${h1()}" tiles=${qa('.modules .module-tile').length} first=${(q('.modules .module-tile h2') || {}).textContent}`);
     for (const s of ['s', 'a', 't']) { await go('phonics/practice/' + s); await answerRound(10); }
     log(`phonics 3 games done: ${(q('.result h2') || {}).textContent}`);
@@ -127,6 +129,7 @@ f.onload = async () => {
     await go('grammar'); log(`grammar K: topics=${qa('.topic-card').length}`);
     log('grammar K ' + (await grammarRound(q('.topic-card a.primary').getAttribute('href').split('/').pop())));
     await go('', 300); log(`K home due card: items=${qa('.due-today .due-item').length} done=${qa('.due-today .due-item.done').length} head="${(q('.due-today h2') || {}).textContent}"`);
+    await go('progress', 300); log(`K progress: rings=${qa('.ring span').map((s) => s.textContent).join(' / ')} areas=${qa('.area-row').map((a) => a.querySelector('.ar-name').textContent.trim() + ' ' + a.querySelector('.ar-pct').textContent).join(', ')} journeys=${qa('.journey h2').map((h) => h.textContent + ' [' + h.parentNode.querySelector('.j-head').textContent + ']').join(' | ')}`);
     // ---------- Grade 3 child ----------
     await go('profiles'); qa('[data-pick]')[1].click(); await sleep(200);
     log(`G3 home: "${h1()}" tiles=${qa('.modules .module-tile').length}`);
@@ -149,7 +152,8 @@ f.onload = async () => {
     await go('admin'); qa('[data-f]').forEach((i, k) => (i.value = ['owl', 'bird', 'salmon', 'fish', 'tree, car, rock', 'Owls are birds and salmon are fish.'][k])); q('#qAdd').click(); await sleep(80);
     log(`admin: ${q('#qMsg').textContent} rows=${qa('[data-rm]').length}`);
     await go('account'); log(`account: "${h1()}" ${(q('.card h2') || {}).textContent}`);
-    await go('progress'); log(`progress: "${h1()}" cards=${qa('.card').length}`);
+    await go('progress', 300); log(`progress: "${h1()}" cards=${qa('.card').length} rings=${qa('.ring span').map((s) => s.textContent).join(' / ')} topics=${qa('.topic-row').length} family rows=${qa('.family tbody tr').length}`);
+    log(`G3 journeys: ${qa('.journey').map((j) => j.querySelector('h2').textContent + ' [' + j.querySelector('.j-head').textContent + '] steps=' + j.querySelectorAll('.j-steps li').length + ' now=' + ((j.querySelector('.j-steps li.now b') || {}).textContent || '-')).join(' | ')}`);
     await go('plan'); log(`G3 plan: items=${qa('.plan-item').length} done=${qa('.plan-item.done').length}`);
     await go('ccat/tests'); log(`ccat tests: ${qa('.test-card').length}`);
     await go('spelling'); log(`spelling G3: lists=${qa('.spelling .topic-card').length} sections=${qa('.battery.spelling').length}`);
@@ -168,6 +172,10 @@ f.onload = async () => {
     const gcu = qa('.checkup:not(.locked) a').map((a) => decodeURIComponent(a.getAttribute('href'))).filter((h) => h.includes('grammar-'));
     for (const h of gcu.slice(0, 2)) log('checkup ' + h + ': ' + (await runCheckup(h.split('/').pop())));
     await go('', 300); log(`G3 home due card: items=${qa('.due-today .due-item').length} done=${qa('.due-today .due-item.done').length}`);
+    q('#who').click(); await sleep(80);
+    log(`switcher: open=${!q('#whoMenu').hidden} items=${qa('#whoMenu [data-to]').map((b) => b.textContent.trim()).join(' | ')}`);
+    qa('#whoMenu [data-to]')[0].click(); await sleep(250);
+    log(`switched: who="${q('#who').textContent.trim()}" home="${h1()}" menu hidden=${q('#whoMenu').hidden}`);
     const db = JSON.parse(W().localStorage.getItem('learningLab.v2'));
     log(`store: profiles=${db.profiles.map((p) => p.name + ':' + p.grade).join(',')} kai.coding=${Object.keys(db.data[db.profiles[0].id].coding).length} kai.tests=${Object.keys(db.data[db.profiles[0].id].tests).join(',')} maya.tests=${Object.keys(db.data[db.profiles[1].id].tests).join(',')}`);
   } catch (e) { log('HARNESS ERROR ' + e.stack); }

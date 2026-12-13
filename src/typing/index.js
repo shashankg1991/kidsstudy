@@ -2,6 +2,7 @@
 // Grade 3: touch-typing lessons row by row, with a keyboard that shows the next key and which finger to use,
 // plus a 1-minute speed test. Needs a real keyboard.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list, byPrefix } from '../content.js';
 import { store, save, activeTrack } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -309,6 +310,10 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    t === 'k'
+      ? [C.item('find', 'Find the letter', (((d.typing || {}).find || {}).score || 0) / 15, '#/typing/find'), C.item('words', 'Type small words', (((d.typing || {}).words || {}).score || 0) / 8, '#/typing/words')]
+      : LESSONS.map((l) => C.item(l.id, l.title, ((d.typing || {})[l.id] || {}).passed ? 1 : 0, '#/typing/lesson/' + l.id)),
   id: 'typing',
   href: '#/typing',
   emoji: '⌨️',

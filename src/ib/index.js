@@ -1,5 +1,6 @@
 // IB readiness: multi-step math, reading comprehension, paragraph writing and a parents' roadmap.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { route } from '../core/router.js';
 import { setView, crumbs } from '../core/ui.js';
@@ -207,7 +208,42 @@ function readingCheck() {
   });
 }
 
+// The road to an IB application (OCDSB: apply in the fall of Grade 8; CEPEO's MYP can start in Grade 7).
+// Time runs from Grade 3, when preparation starts, to Grade 8.
+function journey(p, d) {
+  const g = C.GRADE_NUM[p.grade] ?? 3;
+  if (g >= 8) return null;
+  const sy = C.schoolYear();
+  const fall = (grade) => sy.y + (grade - g);
+  const left = 8 - g;
+  const steps = [
+    { from: 3, to: 4, label: 'Grades 3–4: foundations', detail: 'daily reading, paragraphs, math facts and word problems' },
+    { from: 5, to: 6, label: 'Grades 5–6: deeper skills', detail: 'longer books, multi-paragraph writing, fractions, projects' },
+    { from: 7, to: 7, label: 'Grade 7: choose and visit', detail: 'English IB (OCDSB) or French IB (CEPEO, can start in Grade 7); open houses' },
+    { from: 8, to: 8, label: 'Grade 8: apply', detail: 'OCDSB deadline in mid-December' },
+  ].map((s) => ({ label: s.label, when: s.from === s.to ? `${fall(s.from)}–${String(fall(s.from) + 1).slice(2)}` : `${fall(s.from)}–${String(fall(s.to) + 1).slice(2)}`, detail: s.detail, state: g > s.to ? 'past' : g >= s.from ? 'now' : 'later' }));
+  const prep = C.mean(info.progress('g3', d).map((i) => i.pct));
+  return {
+    emoji: '🌍',
+    title: 'Road to IB (Grade 9 entry)',
+    status: `Apply in Grade 8: fall ${fall(8)}`,
+    short: `IB application in ${left} year${left > 1 ? 's' : ''}`,
+    left: `${left} school year${left > 1 ? 's' : ''} to go${g < 3 ? ' · preparation starts in Grade 3' : ''}`,
+    timePct: g < 3 ? 0 : Math.min(1, (g - 3 + (sy.summer ? 1 : sy.pct)) / 5),
+    donePct: g >= 3 ? prep : undefined,
+    doneLabel: 'IB prep practice this year',
+    steps,
+    note: 'Dates follow the current OCDSB process and may change; see the <a href="#/ib/roadmap">IB roadmap</a>.',
+  };
+}
+
 export const info = {
+  journey,
+  progress: (t, d) => [
+    C.fromBest('ib-math', 'Multi-step math', (d.topics || {})['ib-math'], '#/ib/practice/ib-math'),
+    C.item('ib-reading', `Reading passages read (of ${PASSAGES.length})`, ((d.seen || {})['ib-reading'] || []).length / PASSAGES.length, '#/ib/practice/ib-reading'),
+    C.item('ib-writing', 'Paragraphs written (goal: 10 a year)', (d.writing || []).length / 10, '#/ib/practice/ib-writing'),
+  ],
   id: 'ib',
   href: '#/ib',
   emoji: '🌍',

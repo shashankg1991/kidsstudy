@@ -1,6 +1,7 @@
 // Coding: robot maze puzzles. Kindergarten uses arrow blocks; Grade 3 uses forward/turn blocks with loops,
 // functions and "if" blocks, and can see the program as Python-style code.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { store, save, activeTrack } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -333,6 +334,11 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    trackUnits(t).map((u) => {
+      const lv = unitLevels(u);
+      return C.item(u.id, u.title, lv.length ? lv.filter((l) => ((d.coding || {})[l.id] || {}).solved).length / lv.length : 0, '#/coding/unit/' + u.id);
+    }),
   id: 'coding',
   href: '#/coding',
   emoji: '🤖',

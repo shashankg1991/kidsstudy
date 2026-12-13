@@ -5,6 +5,7 @@ A small website for practising at home, built for two children: one in kindergar
 | Module | For | What it has |
 |---|---|---|
 | 📅 Today and reading log | Both | A daily checklist that ticks itself as the child works (also shown on the home page as "Due today", with words due for review), a 7-day view, and a reading log (books, minutes, a 14-day chart) |
+| 👨‍👩‍👧 Children and progress | Both | With two or more children: a "Who's learning?" screen on the first visit of each session, and a menu on the child's name at the top to switch. The progress report shows today's %, the % of this school year's content mastered, how far through the school year it is, every area and topic with its %, each multi-year plan (years to go, time passed, milestones) and a family table |
 | 🗓️ Year plan | Both | The original 5-year Academic Excellence Plan: a weekly rhythm per year, 7 different days (Monday–Sunday) by season, each session tagged Parent, Tutor or Self-directed with steps and materials, book lists that feed the reading log, milestones, and the Ottawa resource library |
 | 🏅 Check-ups | Both | Tests of what has been learned in each module, unlocked after practice; 80% earns a badge |
 | 🐝 Spelling bee | Both | Kindergarten: hear a word, build it from letter tiles (15 lists). Grade 3: hear the word in a sentence and type it, 33 English lists by spelling pattern (Canadian spelling) and 22 French dictées with accent buttons. Missed words come back on later days; a Spell-a-thon with family pledges; printable sheets |
@@ -130,6 +131,7 @@ src/spelling/         spelling bee: lists, tests (tiles or typing), review, Spel
 src/grammar/          grammar lessons and practice, choice and tap questions (content/grammar/)
 src/parent/           children (profiles), cloud sign-in, add questions
 src/core/checkup.js   check-ups (tests of what was learned)
+src/core/completion.js   today %, content % per area and topic, school year, multi-year plans, family table
 src/core/cloud.js     Supabase sync (optional)
 supabase/schema.sql   database tables and security rules
 scripts/check-content.mjs   content and generator checks
@@ -137,7 +139,7 @@ scripts/check-content.mjs   content and generator checks
 
 To add a module, make `src/<name>/index.js` export two things, then add its import to `boot()` in `src/main.js`:
 - `register()`, which calls `route(...)`.
-- `info`, which holds `{ id, href, emoji, title, text, tracks, who, checkups? }`.
+- `info`, which holds `{ id, href, emoji, title, text, tracks, who, checkups? }`, and optionally `progress(track, data)` (its topics with a % each, for the progress report), `due(track)` (reviews due today) and `journey(profile, data)` (a plan that spans several years).
 
 ## Year plan
 

@@ -6,6 +6,7 @@ import { setView, crumbs, $id } from '../core/ui.js';
 import { track, today } from '../core/track.js';
 import { modules } from '../core/registry.js';
 import { todaysSessions } from '../yearplan/index.js';
+import * as C from '../core/completion.js';
 
 // goal: answers (questions answered), done (activities finished) or minutes (reading).
 const DEFAULT_PLAN = {
@@ -79,7 +80,8 @@ function todayPage() {
   const week = lastDays(7).reverse();
   setView(`${crumbs([['Today']])}
 <section class="hero plan"><h1>${p.avatar} ${U.esc(p.name)}'s plan for today</h1>
-<p>${doneCount === core.length ? '🎉 All done for today! Anything more is a bonus.' : `${doneCount} of ${core.length} done. About ${activeTrack() === 'k' ? '20–30' : '45–60'} minutes in all; split it up if you like.`} ${streak() > 1 ? `🔥 ${streak()} days in a row.` : ''}</p></section>
+<p>${doneCount === core.length ? '🎉 All done for today! Anything more is a bonus.' : `${doneCount} of ${core.length} done. About ${activeTrack() === 'k' ? '20–30' : '45–60'} minutes in all; split it up if you like.`} ${streak() > 1 ? `🔥 ${streak()} days in a row.` : ''}</p>
+<p><b>Today: ${C.pct(dayProgress(store, activeTrack(), d).pct)}</b></p>${C.bar(dayProgress(store, activeTrack(), d).pct, 'good')}</section>
 <div class="plan-list">${items.map((x) => {
     const pr = progressOf(x, d);
     const mod = modules.find((m) => m.id === x.module) || { emoji: '📚', href: HREF[x.module] || '#/' };
@@ -194,18 +196,34 @@ export function register() {
 
 // The "Due today" card on the home page: today's checklist, plus reviews other modules report as due
 // (a module's info.due() returns [{ label, n, href }]).
+// Today's share of the plan for any child's data: each core item counts up to its goal (partial credit).
+function dayProgress(data, tr, day) {
+  const items = (data.plan || DEFAULT_PLAN[tr]).filter((x) => !x.optional);
+  const act = (data.activity || {})[day] || {};
+  const per = items.map((x) => {
+    const [k, goal] = Object.entries(x.goal)[0];
+    return Math.min(1, ((act[x.module] || {})[k] || 0) / goal);
+  });
+  return { pct: C.mean(per), done: per.filter((p) => p >= 1).length, total: items.length };
+}
+
 function homeCard() {
   const d = today();
   const items = planFor();
   const core = items.filter((x) => !x.optional);
   const left = core.filter((x) => progressOf(x, d).pct < 1);
+  const tp = dayProgress(store, activeTrack(), d);
+  const p = activeProfile();
+  const j = p ? C.journeys(p, store)[0] : null;
   const reviews = modules.flatMap((m) => (m.due ? m.due(activeTrack()) || [] : [])).filter((r) => r.n > 0);
   const row = (x) => {
     const pr = progressOf(x, d);
     const mod = modules.find((m) => m.id === x.module) || { emoji: '📚', href: HREF[x.module] || '#/' };
     return `<a class="due-item ${pr.pct >= 1 ? 'done' : ''}" href="${HREF[x.module] || mod.href}"><span>${pr.pct >= 1 ? '✅' : '⬜'}</span><span>${mod.emoji}</span><span class="di-label">${U.esc(x.label)}${x.optional ? ' <small class="muted">(bonus)</small>' : ''}</span><small>${pr.have}/${pr.goal} ${unitWord[pr.unit]}</small></a>`;
   };
-  return `<section class="card due-today"><h2>📌 Due today ${left.length ? `<small>${core.length - left.length} of ${core.length} done</small>` : '<small>🎉 all done!</small>'}</h2>
+  return `<section class="card due-today"><h2>📌 Due today <span class="pct-pill">${C.pct(tp.pct)}</span> ${left.length ? `<small>${core.length - left.length} of ${core.length} done</small>` : '<small>🎉 all done!</small>'}</h2>
+${C.bar(tp.pct, tp.pct >= 1 ? 'good' : '')}
+<p class="due-year"><a href="#/progress">📈 This school year: ${C.pct(C.contentPct(activeTrack(), store))} of the content mastered${j ? ` · ${U.esc(j.short || j.status)}` : ''} →</a></p>
 <div class="due-list">${items.map(row).join('')}</div>
 ${reviews.length ? `<h3>🔁 Ready to review</h3><div class="due-list">${reviews.map((r) => `<a class="due-item" href="${r.href}"><span>🔁</span><span class="di-label">${U.esc(r.label)}</span><small>${r.n} word${r.n === 1 ? '' : 's'}</small></a>`).join('')}</div>` : ''}
 <div class="row"><a class="btn small" href="#/plan">Open today's plan</a><a class="btn small" href="#/plan/edit">Change the plan</a></div></section>`;
@@ -213,6 +231,7 @@ ${reviews.length ? `<h3>🔁 Ready to review</h3><div class="due-list">${reviews
 
 export const info = {
   homeCard,
+  dayProgress,
   id: 'plan',
   href: '#/plan',
   emoji: '📅',

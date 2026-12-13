@@ -19,6 +19,7 @@ Read [README.md](README.md) for the module list, code layout, content formats an
 - **All randomness goes through `U` in `src/core/util.js`.** `U.withSeed` makes the 10 CCAT tests fixed and distinct (1,700 questions, none repeated). A bare `Math.random()` would break that.
 - **Content merges by base name.** `content/x/foo.json` and `foo.more-1.json` become one list. Add questions in a new `.more-N.json` file instead of editing large files.
 - **Answers are tracked automatically.** `mountQuestion` in `src/core/ui.js` calls `track()`; pass `noTrack` for previews. Today's plan ticks itself from `store.activity`.
+- **Completion hooks take the child's data as an argument.** `info.progress(track, data)` → `[{ id, title, pct 0–1, href }]`, `info.dayProgress(data, track, day)` (only the plan module) and `info.journey(profile, data)` must read `data`, not the live `store`, because the family table calls them for every child. A module using `C.` helpers must `import * as C from '../core/completion.js'`, or the page throws at run time (the build does not catch it).
 - **Check-up shapes:** a check-up has either `build()` (an in-app quiz) or `href` + `resultOf` (a page with its own result). The pass mark is 80%.
 - **Coding levels are verified.** The content check replays every level's solution in `src/coding/engine.js`. It also checks each level's palette and `maxBlocks`, and that a broken start program fails. A level that cannot be solved fails the build.
 - **Cloud sync is local-first.** Rows go to a localStorage outbox (`learningLab.outbox`) and flush when signed in. Progress is last-write-wins per child. Row-level security rests on `is_my_child()` in `supabase/schema.sql`.
@@ -54,6 +55,10 @@ Low scores in the output are expected, because the test always taps the first ch
   - Grammar: "tap the word" questions become multiple choice in check-ups; multi-word taps are left out of check-ups.
   - Content: `content/spelling/*.json` and `content/grammar/*.json`, validated by the content check.
 - Child profiles.
+- **Choosing a child and completion (2026-12-13).**
+  - Two or more children: home shows "Who's learning?" once per browser session (`sessionStorage['learningLab.picked']`), and the name chip at the top opens a switch menu (`renderNav()` in `src/parent/index.js`).
+  - `src/core/completion.js`: today % (main plan items), content % (topics mastered at 80%), school year 1 Sep – 30 Jun, days the whole plan was done, area and topic rows, multi-year journeys, and the family table (home picker, Children page, progress report).
+  - Journeys: the 5-year plan in `src/yearplan/index.js` and the road to IB (Grade 8 application) in `src/ib/index.js`.
 - Supabase schema and sync code.
 - **Ottawa IB.** `src/ib/roadmap.js` puts Ottawa first: the schools with IB (OCDSB, CEPEO, French Catholic, independent) and how entry works. Each fact cites its source and says whether the page was read or only seen as a search result (ibo.org and ocdsb.ca refused automated fetches). Toronto and other boards are kept for comparison.
 - **French science words.** Every science key word has an `fr` term (with its article), enforced by the content check. Unit pages show it with 🔊, and the vocab lists `fr-sci-k` and `fr-sci-g3` ("Sciences en français") are built from it. An independent review settled on "la force à distance" for non-contact force (Science North's Ontario Grade 3 French lessons).

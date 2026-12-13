@@ -267,3 +267,56 @@
   .slot, .tile { width: 52px; height: 56px; font-size: 1.7rem; }
   .spell-results { columns: 1; }
 }
+
+/* ---------- Completion, journeys, family and child switcher ---------- */
+.progress.good > i { background: var(--good); }
+.ring { --p: 0; width: 112px; height: 112px; border-radius: 50%; margin: 6px auto 10px; display: grid; place-content: center; text-align: center;
+  background: radial-gradient(closest-side, var(--card) 78%, transparent 79%), conic-gradient(var(--c) calc(var(--p) * 1%), #e2e8f0 0); }
+.ring span { font-size: 1.5rem; font-weight: 800; }
+.ring small { font-size: .7rem; color: var(--muted); max-width: 80px; line-height: 1.1; }
+.pct-pill { display: inline-block; font-size: .85rem; font-weight: 800; padding: 2px 10px; border-radius: 999px; background: var(--tint); color: var(--c); margin-left: 8px; }
+.completion { margin-bottom: 8px; }
+.comp-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.comp-card { text-align: center; }
+.comp-card h2 { font-size: 1.05rem; }
+.area-row { border-top: 1px solid var(--line); padding: 8px 0; }
+.area-row summary { display: grid; grid-template-columns: minmax(120px, 1.2fr) minmax(80px, 2fr) 52px auto; gap: 10px; align-items: center; cursor: pointer; }
+.area-row summary .progress, .topic-row .progress, .family .progress, .j-bars .progress { margin: 0; }
+.ar-name { font-weight: 700; }
+.ar-pct { font-weight: 800; text-align: right; }
+.topic-rows { padding: 6px 0 4px 24px; }
+.topic-row { display: grid; grid-template-columns: minmax(120px, 1.2fr) minmax(80px, 2fr) 52px; gap: 10px; align-items: center; padding: 3px 0; font-size: .95rem; }
+.topic-row > span:last-child { text-align: right; }
+.journey .j-head { margin: 4px 0 10px; }
+.j-bars { display: grid; gap: 6px; max-width: 520px; }
+.j-bars label { display: grid; grid-template-columns: 130px 1fr 48px; gap: 10px; align-items: center; font-size: .95rem; }
+.j-steps { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 4px; }
+.j-steps li { padding: 6px 10px 6px 30px; border-radius: 10px; position: relative; }
+.j-steps li::before { position: absolute; left: 8px; }
+.j-steps li.past { color: var(--muted); }
+.j-steps li.past::before { content: '\2713'; color: var(--good); font-weight: 800; }
+.j-steps li.now { background: var(--tint); }
+.j-steps li.now::before { content: '\25B6'; color: var(--c); }
+.j-steps li.later::before { content: '\25CB'; color: var(--muted); }
+.family td .progress { display: inline-block; width: 90px; vertical-align: middle; margin-right: 6px; }
+.due-year { font-size: .95rem; margin-top: 8px; }
+.nav { position: relative; }
+.who-menu { position: absolute; right: 0; top: 100%; z-index: 20; background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 24px rgba(15, 23, 42, .15); padding: 6px; min-width: 220px; display: grid; }
+.who-menu[hidden] { display: none; }
+.who-menu button, .who-menu a { text-align: left; background: none; border: 0; padding: 10px 12px; border-radius: 10px; font: inherit; font-size: 16px; cursor: pointer; color: var(--ink); text-decoration: none; }
+.who-menu button:hover, .who-menu a:hover { background: #f1f5f9; }
+.who-menu button.on { background: var(--tint); font-weight: 700; }
+.who-menu small { color: var(--muted); }
+.picker { text-align: center; }
+.pick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; max-width: 640px; margin: 16px auto; }
+.pick { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 18px; display: grid; gap: 6px; cursor: pointer; font: inherit; color: var(--ink); }
+.pick:hover, .pick:focus-visible { border-color: var(--c); }
+.pick-av { font-size: 3.5rem; }
+.pick .progress { margin: 4px 0 0; }
+@media (max-width: 560px) {
+  .area-row summary { grid-template-columns: 1fr 52px; }
+  .area-row summary .progress, .area-row summary small { grid-column: 1 / -1; }
+  .topic-row { grid-template-columns: 1fr 48px; }
+  .topic-row .progress { grid-column: 1 / -1; grid-row: 2; }
+  .j-bars label { grid-template-columns: 90px 1fr 44px; }
+}

@@ -3,6 +3,7 @@
 // builds it from letter tiles (kindergarten) or types it (Grade 3). Missed words come back on later days.
 // A Spell-a-thon is a big mixed test with optional family pledges. Lists print for practice on paper.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { store, save, activeTrack } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -393,6 +394,13 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    SETS.filter((s) => s.track === t).flatMap((s) =>
+      s.lists.map((l) => {
+        const r = ((d.spelling || {}).lists || {})[l.id];
+        return C.item(l.id, `${s.lang === 'fr' ? 'Dictée: ' : ''}${l.title}`, r ? r.best / r.n : 0, '#/spelling/list/' + l.id);
+      }),
+    ),
   id: 'spelling',
   href: '#/spelling',
   emoji: '🐝',

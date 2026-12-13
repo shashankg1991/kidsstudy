@@ -3,7 +3,8 @@
 // books and milestones; plus the resource library. Sessions link to the matching practice in this app.
 import * as U from '../core/util.js';
 import { list } from '../content.js';
-import { store, save, activeProfile, activeTrack } from '../core/store.js';
+import { store, save, activeProfile, activeTrack, trackOf } from '../core/store.js';
+import { schoolYear } from '../core/completion.js';
 import { route } from '../core/router.js';
 import { setView, crumbs, $id } from '../core/ui.js';
 import { track, today } from '../core/track.js';
@@ -160,7 +161,50 @@ export function register() {
   route('resources', resourcesPage);
 }
 
+// The 5-year plan as a journey: which year the child is in, how many are left, and milestones ticked overall.
+function journey(p, d) {
+  const kid = trackOf(p.grade) === 'k' ? 'kinder' : 'grade3';
+  const years = PLANS[kid];
+  if (!years.length) return null;
+  const n = years.length, first = kid === 'kinder' ? 1 : 3, last = first + n - 1;
+  const g = GRADE_NUM[p.grade] ?? first;
+  const sy = schoolYear();
+  const startOf = (grade) => sy.y + (grade - g); // the calendar year that grade's school year starts
+  const sl = (y) => `${y}–${String(y + 1).slice(2)}`;
+  const ms = d.milestones || {};
+  let total = 0, ticked = 0;
+  const steps = years.map((y, i) => {
+    const grade = first + i;
+    const all = (y.milestones || []).length, dn = (ms[`${kid}-${i + 1}`] || []).length;
+    total += all;
+    ticked += dn;
+    return { label: `Year ${i + 1}: Grade ${grade}`, when: sl(startOf(grade)), detail: `${dn} of ${all} milestones`, state: grade < g ? 'past' : grade === g ? 'now' : 'later' };
+  });
+  const before = g < first, after = g > last;
+  const elapsed = before ? 0 : after ? n : g - first + (sy.summer ? 1 : sy.pct);
+  const left = before
+    ? `${n} years: ${sl(startOf(first))} to ${sl(startOf(last))}`
+    : after
+      ? 'All years done'
+      : last - g === 0
+        ? `Last year · ends June ${startOf(last) + 1}`
+        : `${last - g} more year${last - g > 1 ? 's' : ''} after this one · ends June ${startOf(last) + 1}`;
+  return {
+    emoji: '🗓️',
+    title: `5-year plan: Grades ${first}–${last}`,
+    status: before ? `Starts in Grade ${first} (September ${startOf(first)})` : after ? `Finished (${n} years)` : `Year ${g - first + 1} of ${n} · Grade ${g}`,
+    short: before ? `5-year plan starts September ${startOf(first)}` : after ? '5-year plan finished' : `Year ${g - first + 1} of ${n} of the plan`,
+    left,
+    timePct: elapsed / n,
+    donePct: total ? ticked / total : 0,
+    doneLabel: `Milestones (${ticked}/${total})`,
+    steps,
+    note: 'Time is how far through the 5 school years the child is. Milestones are the ones ticked on the <a href="#/year">year plan</a> pages.',
+  };
+}
+
 export const info = {
+  journey,
   id: 'year',
   href: '#/year',
   emoji: '🗓️',

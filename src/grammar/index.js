@@ -2,6 +2,7 @@
 // words), Grade 3 English (Ontario Language 2023 conventions) and Grade 3 French (French immersion).
 // Questions are multiple choice or "tap the word(s)" in a sentence.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { list } from '../content.js';
 import { store, save, activeTrack } from '../core/store.js';
 import { route } from '../core/router.js';
@@ -200,6 +201,13 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) =>
+    SETS.filter((s) => s.track === t).flatMap((s) =>
+      s.topics.map((x) => {
+        const r = (d.grammar || {})[x.id];
+        return C.item(x.id, `${s.lang === 'fr' ? 'FR: ' : ''}${x.title}`, r ? r.best / r.n : 0, '#/grammar/topic/' + x.id);
+      }),
+    ),
   id: 'grammar',
   href: '#/grammar',
   emoji: '✏️',

@@ -1,5 +1,6 @@
 // Math: kindergarten number sense and Grade 3 (Ontario curriculum) topics, timed fact sprints, check-ups.
 import * as U from '../core/util.js';
+import * as C from '../core/completion.js';
 import { store, save, activeTrack } from '../core/store.js';
 import { route } from '../core/router.js';
 import { setView, crumbs, $id, keys, onCleanup } from '../core/ui.js';
@@ -135,6 +136,7 @@ export function register() {
 }
 
 export const info = {
+  progress: (t, d) => topics.filter((x) => x.track === t).map((x) => C.fromBest(x.id, x.name, (d.topics || {})[x.id], '#/math/practice/' + x.id)),
   id: 'math',
   href: '#/math',
   emoji: '🔢',
