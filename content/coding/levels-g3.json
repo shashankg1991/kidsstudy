@@ -1,0 +1,2487 @@
+[
+ {
+  "id": "g3-01",
+  "unit": "g3-seq",
+  "title": "Full speed ahead",
+  "grid": [
+   "######",
+   "#R..G#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "forward"
+  ],
+  "hint": "Robo is facing the flag. Just go forward!",
+  "intro": "forward moves Robo the way it is facing. Turns spin Robo on the spot."
+ },
+ {
+  "id": "g3-02",
+  "unit": "g3-seq",
+  "title": "First turn",
+  "grid": [
+   "#####",
+   "#R..#",
+   "###.#",
+   "###G#",
+   "#####"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "turnRight",
+   "forward",
+   "forward"
+  ],
+  "hint": "Go forward twice, turn right, then forward twice."
+ },
+ {
+  "id": "g3-03",
+  "unit": "g3-seq",
+  "title": "Left this time",
+  "grid": [
+   "######",
+   "#G...#",
+   "####.#",
+   "####R#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "forward"
+  ],
+  "hint": "Robo faces up. To head left on the screen, turn left."
+ },
+ {
+  "id": "g3-04",
+  "unit": "g3-seq",
+  "title": "Wiggle",
+  "grid": [
+   "######",
+   "#R...#",
+   "##.###",
+   "##..G#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "turnRight",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward"
+  ],
+  "hint": "Pretend you are Robo: which way is your nose pointing after each turn?"
+ },
+ {
+  "id": "g3-05",
+  "unit": "g3-seq",
+  "title": "U-turn road",
+  "grid": [
+   "#####",
+   "#R#G#",
+   "#.#.#",
+   "#...#",
+   "#####"
+  ],
+  "mode": "turtle",
+  "dir": "S",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward"
+  ],
+  "hint": "Robo faces down. Two left turns make a U shape."
+ },
+ {
+  "id": "g3-06",
+  "unit": "g3-seq",
+  "title": "Wrong way start",
+  "grid": [
+   "######",
+   "#.#G.#",
+   "#.##.#",
+   "#R...#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "turnRight",
+   "forward",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward"
+  ],
+  "hint": "Robo faces up, but the road goes right. Turn first!"
+ },
+ {
+  "id": "g3-07",
+  "unit": "g3-seq",
+  "title": "Star road",
+  "grid": [
+   "########",
+   "#R....##",
+   "###.#.##",
+   "###*##G#",
+   "###....#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "turnRight",
+   "forward",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward"
+  ],
+  "hint": "Follow the road and grab the star on the way."
+ },
+ {
+  "id": "g3-08",
+  "unit": "g3-seq",
+  "title": "Twisty trail",
+  "grid": [
+   "########",
+   "#G..*###",
+   "####.#.#",
+   "###..###",
+   "###.#.##",
+   "###*..R#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "W",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "forward",
+   "turnRight",
+   "forward",
+   "forward",
+   "turnRight",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "forward"
+  ],
+  "hint": "Take it one turn at a time and test as you go."
+ },
+ {
+  "id": "g3-09",
+  "unit": "g3-debug",
+  "title": "Wrong turn",
+  "grid": [
+   "#####",
+   "###.#",
+   "#R..#",
+   "###.#",
+   "###G#",
+   "#####"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "start": [
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "turnRight",
+   "forward",
+   "forward"
+  ],
+  "hint": "Robo turns the wrong way. Swap one turn.",
+  "intro": "Each program has one bug. Run it, watch where Robo goes wrong, and fix that spot."
+ },
+ {
+  "id": "g3-10",
+  "unit": "g3-debug",
+  "title": "Missing step",
+  "grid": [
+   "######",
+   "####G#",
+   "####.#",
+   "#R...#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "start": [
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward"
+  ],
+  "hint": "Robo turns one square too early. Something is missing before the turn."
+ },
+ {
+  "id": "g3-11",
+  "unit": "g3-debug",
+  "title": "Too soon!",
+  "grid": [
+   "#####",
+   "#R.##",
+   "##.##",
+   "##.G#",
+   "#####"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "start": [
+   "turnRight",
+   "forward",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward"
+  ],
+  "solution": [
+   "forward",
+   "turnRight",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward"
+  ],
+  "hint": "Two blocks are in the wrong order at the start."
+ },
+ {
+  "id": "g3-12",
+  "unit": "g3-debug",
+  "title": "One too many",
+  "grid": [
+   "######",
+   "###.G#",
+   "###.##",
+   "###.##",
+   "#R..##",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight"
+  ],
+  "start": [
+   "forward",
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "forward",
+   "turnRight",
+   "forward"
+  ],
+  "solution": [
+   "forward",
+   "forward",
+   "turnLeft",
+   "forward",
+   "forward",
+   "forward",
+   "turnRight",
+   "forward"
+  ],
+  "hint": "There is an extra forward somewhere. Find it and remove it."
+ },
+ {
+  "id": "g3-13",
+  "unit": "g3-debug",
+  "title": "Count again",
+  "grid": [
+   "#######",
+   "#R....#",
+   "#####.#",
+   "#####.#",
+   "#####G#",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "start": [
+   {
+    "repeat": 5,
+    "do": [
+     "forward"
+    ]
+   },
+   "turnRight",
+   {
+    "repeat": 3,
+    "do": [
+     "forward"
+    ]
+   }
+  ],
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "forward"
+    ]
+   },
+   "turnRight",
+   {
+    "repeat": 3,
+    "do": [
+     "forward"
+    ]
+   }
+  ],
+  "hint": "Count the squares before the turn. Is the repeat number right?"
+ },
+ {
+  "id": "g3-14",
+  "unit": "g3-debug",
+  "title": "Not enough stairs",
+  "grid": [
+   "######",
+   "#R.###",
+   "##..##",
+   "###..#",
+   "####G#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "start": [
+   {
+    "repeat": 2,
+    "do": [
+     "forward",
+     "turnRight",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "turnRight",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Robo stops early. How many stairs are there?"
+ },
+ {
+  "id": "g3-15",
+  "unit": "g3-debug",
+  "title": "Loop goes the wrong way",
+  "grid": [
+   "######",
+   "#R...#",
+   "####.#",
+   "####.#",
+   "#G...#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "start": [
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "forward",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "forward",
+     "forward",
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "The bug is inside the loop. Which way should Robo turn?"
+ },
+ {
+  "id": "g3-16",
+  "unit": "g3-debug",
+  "title": "Lost turn in the loop",
+  "grid": [
+   "########",
+   "#R..####",
+   "###..###",
+   "####..##",
+   "#####.G#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "start": [
+   "forward",
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "turnRight",
+     "forward"
+    ]
+   },
+   "forward"
+  ],
+  "solution": [
+   "forward",
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "turnRight",
+     "forward",
+     "turnLeft"
+    ]
+   },
+   "forward"
+  ],
+  "hint": "Each stair needs two turns. One is missing inside the loop."
+ },
+ {
+  "id": "g3-17",
+  "unit": "g3-loops",
+  "title": "Long hallway",
+  "grid": [
+   "#########",
+   "#R.....G#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 2,
+  "solution": [
+   {
+    "repeat": 6,
+    "do": [
+     "forward"
+    ]
+   }
+  ],
+  "hint": "Put one forward inside a repeat and set the number.",
+  "intro": "Too many blocks? Use repeat to do the same thing many times."
+ },
+ {
+  "id": "g3-18",
+  "unit": "g3-loops",
+  "title": "Rocket up",
+  "grid": [
+   "###",
+   "#G#",
+   "#.#",
+   "#.#",
+   "#.#",
+   "#.#",
+   "#.#",
+   "#.#",
+   "#R#",
+   "###"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 2,
+  "solution": [
+   {
+    "repeat": 7,
+    "do": [
+     "forward"
+    ]
+   }
+  ],
+  "hint": "Count the squares to the flag."
+ },
+ {
+  "id": "g3-19",
+  "unit": "g3-loops",
+  "title": "Corner loops",
+  "grid": [
+   "########",
+   "######G#",
+   "######.#",
+   "######.#",
+   "######.#",
+   "######.#",
+   "#R.....#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "repeat": 5,
+    "do": [
+     "forward"
+    ]
+   },
+   "turnLeft",
+   {
+    "repeat": 5,
+    "do": [
+     "forward"
+    ]
+   }
+  ],
+  "hint": "Use a repeat before the turn and another after it."
+ },
+ {
+  "id": "g3-20",
+  "unit": "g3-loops",
+  "title": "Three sides",
+  "grid": [
+   "#######",
+   "#R....#",
+   "#####.#",
+   "#####.#",
+   "#####.#",
+   "#G....#",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 8,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "forward"
+    ]
+   },
+   "turnRight",
+   {
+    "repeat": 4,
+    "do": [
+     "forward"
+    ]
+   },
+   "turnRight",
+   {
+    "repeat": 4,
+    "do": [
+     "forward"
+    ]
+   }
+  ],
+  "hint": "Repeat forward, turn, repeat forward, turn, repeat forward."
+ },
+ {
+  "id": "g3-21",
+  "unit": "g3-loops",
+  "title": "Same shape, fewer blocks",
+  "grid": [
+   "######",
+   "#R...#",
+   "####.#",
+   "####.#",
+   "#G...#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "forward",
+     "forward",
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "Each side is forward 3 times and a right turn. Repeat the whole side!"
+ },
+ {
+  "id": "g3-22",
+  "unit": "g3-loops",
+  "title": "Staircase",
+  "grid": [
+   "#######",
+   "#####G#",
+   "####..#",
+   "###..##",
+   "##..###",
+   "#R.####",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "forward",
+     "turnLeft",
+     "forward",
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "One stair is: forward, turn left, forward, turn right."
+ },
+ {
+  "id": "g3-23",
+  "unit": "g3-loops",
+  "title": "Star stairs",
+  "grid": [
+   "########",
+   "#R.#####",
+   "##.*####",
+   "###..###",
+   "####*.##",
+   "#####.*#",
+   "######G#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "repeat": 5,
+    "do": [
+     "forward",
+     "turnRight",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Find the pattern for one step down, then repeat it."
+ },
+ {
+  "id": "g3-24",
+  "unit": "g3-loops",
+  "title": "Giant steps",
+  "grid": [
+   "#########",
+   "#R..#####",
+   "###.#####",
+   "###...###",
+   "#####.###",
+   "#####...#",
+   "#######.#",
+   "#######G#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "forward",
+     "turnRight",
+     "forward",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Each step is two squares across and two squares down."
+ },
+ {
+  "id": "g3-25",
+  "unit": "g3-loops",
+  "title": "Tall stairs",
+  "grid": [
+   "######",
+   "####G#",
+   "####.#",
+   "###.*#",
+   "###.##",
+   "##.*##",
+   "##.###",
+   "#R.###",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 6,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     "forward",
+     "turnLeft",
+     "forward",
+     "forward",
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "Each step goes one across and two up."
+ },
+ {
+  "id": "g3-26",
+  "unit": "g3-loops",
+  "title": "Wide stairs",
+  "grid": [
+   "#########",
+   "########G",
+   "######*..",
+   "####*..##",
+   "##*..####",
+   "R..######",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 6,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "forward",
+     "forward",
+     "turnLeft",
+     "forward",
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "Two forward, turn, one forward, turn back. Repeat!"
+ },
+ {
+  "id": "g3-27",
+  "unit": "g3-nested",
+  "title": "Box path",
+  "grid": [
+   "#######",
+   "#R....#",
+   "#####.#",
+   "#####.#",
+   "#####.#",
+   "#G....#",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     {
+      "repeat": 4,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "Each side is \"forward 4 times, then turn right\". Put a loop inside a loop!",
+  "intro": "Find the small pattern and put it inside a bigger repeat."
+ },
+ {
+  "id": "g3-28",
+  "unit": "g3-nested",
+  "title": "Square lap",
+  "grid": [
+   "########",
+   "#*....*#",
+   "#.####.#",
+   "#.####.#",
+   "#.####.#",
+   "#G####.#",
+   "#R....*#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     {
+      "repeat": 5,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Go around the square: a side is forward 5 times, then turn left."
+ },
+ {
+  "id": "g3-29",
+  "unit": "g3-nested",
+  "title": "Big stairs",
+  "grid": [
+   "#########",
+   "#R...####",
+   "####.####",
+   "####.####",
+   "####....#",
+   "#######.#",
+   "#######.#",
+   "#######G#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "repeat": 2,
+    "do": [
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight",
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Each big stair is 3 across and 3 down. Use loops for the 3s."
+ },
+ {
+  "id": "g3-30",
+  "unit": "g3-nested",
+  "title": "Climbing wall",
+  "grid": [
+   "##########",
+   "#########G",
+   "#########.",
+   "######....",
+   "######.###",
+   "###....###",
+   "###.######",
+   "R...######",
+   "##########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft",
+     {
+      "repeat": 2,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "3 forward, turn left, 2 forward, turn right... then do it all again."
+ },
+ {
+  "id": "g3-31",
+  "unit": "g3-nested",
+  "title": "Bumpy road",
+  "grid": [
+   "#########",
+   "R.#######",
+   "#..######",
+   "##..*.###",
+   "#####..##",
+   "######..G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 8,
+  "solution": [
+   {
+    "repeat": 2,
+    "do": [
+     {
+      "repeat": 2,
+      "do": [
+       "forward",
+       "turnRight",
+       "forward",
+       "turnLeft"
+      ]
+     },
+     "forward",
+     "forward"
+    ]
+   }
+  ],
+  "hint": "Two little stairs, then a flat part. Repeat that twice."
+ },
+ {
+  "id": "g3-32",
+  "unit": "g3-nested",
+  "title": "Star comb",
+  "grid": [
+   "#########",
+   "#*#*#*###",
+   "#.#.#.###",
+   "#.#.#.###",
+   "#R.....G#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 11,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight",
+     "turnRight",
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft",
+     "forward",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Go up a tooth, turn around, come back down, then move over to the next tooth."
+ },
+ {
+  "id": "g3-33",
+  "unit": "g3-nested",
+  "title": "Mountains",
+  "grid": [
+   "#########",
+   "##*.##*.#",
+   "#........",
+   "R.##..##G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 11,
+  "solution": [
+   {
+    "repeat": 2,
+    "do": [
+     {
+      "repeat": 2,
+      "do": [
+       "forward",
+       "turnLeft",
+       "forward",
+       "turnRight"
+      ]
+     },
+     {
+      "repeat": 2,
+      "do": [
+       "forward",
+       "turnRight",
+       "forward",
+       "turnLeft"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Climb up two stairs, go down two stairs. Then do it again!"
+ },
+ {
+  "id": "g3-34",
+  "unit": "g3-nested",
+  "title": "Snake path",
+  "grid": [
+   "#R....#",
+   "#####.#",
+   "#.....#",
+   "#.#####",
+   "#.....#",
+   "#####.#",
+   "#.....#",
+   "#.#####",
+   "#G#####"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat"
+  ],
+  "maxBlocks": 13,
+  "solution": [
+   {
+    "repeat": 2,
+    "do": [
+     {
+      "repeat": 4,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight",
+     {
+      "repeat": 2,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight",
+     {
+      "repeat": 4,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft",
+     {
+      "repeat": 2,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Right across, down, left across, down... the snake repeats."
+ },
+ {
+  "id": "g3-35",
+  "unit": "g3-func",
+  "title": "Name the chunk",
+  "grid": [
+   "#####",
+   "#R..#",
+   "###.#",
+   "#G..#",
+   "#####"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 6,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "forward",
+    "turnRight"
+   ]
+  },
+  "hint": "Put forward, forward, turn right in F. Then call F three times.",
+  "intro": "Build a chunk of the path once in F. Then use the F block whenever you need that chunk."
+ },
+ {
+  "id": "g3-36",
+  "unit": "g3-func",
+  "title": "Stair function",
+  "grid": [
+   "#######",
+   "#####G#",
+   "####..#",
+   "###..##",
+   "##..###",
+   "#R.####",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 8,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F",
+    "F",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "turnLeft",
+    "forward",
+    "turnRight"
+   ]
+  },
+  "hint": "One stair goes in F. How many stairs are there?"
+ },
+ {
+  "id": "g3-37",
+  "unit": "g3-func",
+  "title": "Down the slope",
+  "grid": [
+   "######",
+   "#R.###",
+   "##.###",
+   "##..##",
+   "###.##",
+   "###..#",
+   "####.#",
+   "####G#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 8,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "turnRight",
+    "forward",
+    "forward",
+    "turnLeft"
+   ]
+  },
+  "hint": "Each step is one across and two down."
+ },
+ {
+  "id": "g3-38",
+  "unit": "g3-func",
+  "title": "Hallway helper",
+  "grid": [
+   "######",
+   "#G...#",
+   "####.#",
+   "####.#",
+   "#R...#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 8,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "turnLeft",
+    "F",
+    "turnLeft",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "forward",
+    "forward"
+   ]
+  },
+  "hint": "F can be a long hallway. Put the turns in main, between the Fs."
+ },
+ {
+  "id": "g3-39",
+  "unit": "g3-func",
+  "title": "Hallway hooks",
+  "grid": [
+   "######",
+   "#R..*#",
+   "####.#",
+   "####.#",
+   "####.#",
+   "####.#",
+   "####.#",
+   "#G..*#",
+   "######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 9,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F",
+    "turnLeft",
+    "F",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "forward",
+    "forward",
+    "turnRight"
+   ]
+  },
+  "hint": "F is three forwards and a right turn. Look where the extra left turn goes."
+ },
+ {
+  "id": "g3-40",
+  "unit": "g3-func",
+  "title": "Zigzag trail",
+  "grid": [
+   "#######",
+   "#R..###",
+   "###...#",
+   "#####.#",
+   "#####.#",
+   "####..#",
+   "####.##",
+   "###G.##",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 10,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F",
+    "turnRight",
+    "F",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "forward",
+    "turnRight",
+    "forward",
+    "turnLeft"
+   ]
+  },
+  "hint": "Look for the chunk that shows up four times."
+ },
+ {
+  "id": "g3-41",
+  "unit": "g3-func",
+  "title": "Bumpy hill",
+  "grid": [
+   "#########",
+   "#.*#.*#.*",
+   "R.......G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 13,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "forward",
+    "F",
+    "forward",
+    "F"
+   ],
+   "F": [
+    "forward",
+    "turnLeft",
+    "forward",
+    "turnRight",
+    "forward",
+    "turnRight",
+    "forward",
+    "turnLeft"
+   ]
+  },
+  "hint": "Each bump is up, across and down. Put one bump in F."
+ },
+ {
+  "id": "g3-42",
+  "unit": "g3-func",
+  "title": "Twin towers",
+  "grid": [
+   "#########",
+   ".*.#.*.##",
+   ".#.#.#.##",
+   "R#...#..G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "F"
+  ],
+  "maxBlocks": 14,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F"
+   ],
+   "F": [
+    "turnLeft",
+    "forward",
+    "forward",
+    "turnRight",
+    "forward",
+    "forward",
+    "turnRight",
+    "forward",
+    "forward",
+    "turnLeft",
+    "forward",
+    "forward"
+   ]
+  },
+  "hint": "One tower is: turn left, up 2, across 2, down 2, turn left, forward 2. Put it all in F."
+ },
+ {
+  "id": "g3-43",
+  "unit": "g3-if",
+  "title": "Turn at the wall",
+  "grid": [
+   "#########",
+   "#######G#",
+   "#######.#",
+   "#######.#",
+   "#######.#",
+   "#######.#",
+   "#R......#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Until the flag: if there is a path ahead go forward, else turn left.",
+  "intro": "An if block checks before it acts: if path ahead, go forward, else turn. Wrap it in \"until the flag\" and Robo keeps going by itself."
+ },
+ {
+  "id": "g3-44",
+  "unit": "g3-if",
+  "title": "Little spiral",
+  "grid": [
+   "########",
+   "##.....#",
+   "##.###.#",
+   "##..G#.#",
+   "######.#",
+   "#R.....#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Every corner is a left turn. The same rule works the whole way!"
+ },
+ {
+  "id": "g3-45",
+  "unit": "g3-if",
+  "title": "Big spiral",
+  "grid": [
+   "##########",
+   "#........#",
+   "#.######.#",
+   "#.#....#.#",
+   "#.#G##.#.#",
+   "#.####.#.#",
+   "#......#.#",
+   "########.#",
+   "#R.......#",
+   "##########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Too long to count! Use your rule: forward when you can, else turn left."
+ },
+ {
+  "id": "g3-46",
+  "unit": "g3-if",
+  "title": "Right-hand spiral",
+  "grid": [
+   "#########",
+   "#R......#",
+   "#######.#",
+   "#.....#.#",
+   "#.###.#.#",
+   "#.#G..#.#",
+   "#.#####.#",
+   "#.......#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnRight"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "This time every corner turns right. Change one block in your rule."
+ },
+ {
+  "id": "g3-47",
+  "unit": "g3-if",
+  "title": "Starry spiral",
+  "grid": [
+   "########",
+   "######R#",
+   "#....#.#",
+   "#*##*#.#",
+   "#.##.#*#",
+   "#.#G.#.#",
+   "#.####.#",
+   "#..*...#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "S",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnRight"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Walking along the path picks up the stars for you."
+ },
+ {
+  "id": "g3-48",
+  "unit": "g3-if",
+  "title": "Facing a wall",
+  "grid": [
+   "#########",
+   "#..*.R###",
+   "#.#######",
+   "#*#####G#",
+   "#.#####.#",
+   "#...*...#",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Robo starts facing a wall. Your rule can turn it before the first step!"
+ },
+ {
+  "id": "g3-49",
+  "unit": "g3-if",
+  "title": "Left or right?",
+  "grid": [
+   "#########",
+   "R...##...",
+   "###.##.#.",
+   "###....#.",
+   "########.",
+   "########G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft",
+       {
+        "if": "wallAhead",
+        "then": [
+         "turnRight",
+         "turnRight"
+        ],
+        "else": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "At a wall, turn left. If there is still a wall, turn right twice. Put an if inside the else!"
+ },
+ {
+  "id": "g3-50",
+  "unit": "g3-if",
+  "title": "Starry zigzag",
+  "grid": [
+   "##########",
+   "###G.....#",
+   "########.#",
+   "#*....##*#",
+   "#.###.##.#",
+   "#.###*...#",
+   "#R########",
+   "##########"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft",
+       {
+        "if": "wallAhead",
+        "then": [
+         "turnRight",
+         "turnRight"
+        ],
+        "else": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Use the left-or-right rule. Stars get picked up as Robo walks."
+ },
+ {
+  "id": "g3-51",
+  "unit": "g3-if",
+  "title": "The long maze",
+  "grid": [
+   "#########",
+   "R....#...",
+   "####.#.#.",
+   "#....#.#.",
+   "#.####.#.",
+   "#.####.#.",
+   "#......#.",
+   "########.",
+   "G........",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft",
+       {
+        "if": "wallAhead",
+        "then": [
+         "turnRight",
+         "turnRight"
+        ],
+        "else": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Trust your rule. It works at every corner, left or right."
+ },
+ {
+  "id": "g3-52",
+  "unit": "g3-if",
+  "title": "Maze master",
+  "grid": [
+   "##########",
+   "#*....*###",
+   "#.####.###",
+   "#R####.###",
+   "######.###",
+   "####*..###",
+   "####.#####",
+   "####....G#",
+   "##########"
+  ],
+  "mode": "turtle",
+  "dir": "W",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft",
+       {
+        "if": "wallAhead",
+        "then": [
+         "turnRight",
+         "turnRight"
+        ],
+        "else": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Robo starts facing a wall, and the corners go both ways. Your rule can handle it!"
+ },
+ {
+  "id": "g3-53",
+  "unit": "g3-challenge",
+  "title": "Star staircase",
+  "grid": [
+   "#######",
+   "#R.####",
+   "##*.###",
+   "###*.##",
+   "####*.#",
+   "#####G#",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "forward",
+     "turnRight",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Find the pattern for one stair and loop it.",
+  "intro": "Challenge time! Every tool is in your toolbox. Look for the pattern before you build."
+ },
+ {
+  "id": "g3-54",
+  "unit": "g3-challenge",
+  "title": "Endless stairs",
+  "grid": [
+   "#########",
+   "R.#######",
+   "#..######",
+   "##.*#####",
+   "###..####",
+   "####..###",
+   "#####*.##",
+   "######..#",
+   "#######.G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     "forward",
+     "turnRight",
+     "forward",
+     "turnLeft"
+    ]
+   }
+  ],
+  "hint": "Not sure how many stairs? Repeat the stair until the flag!"
+ },
+ {
+  "id": "g3-55",
+  "unit": "g3-challenge",
+  "title": "Snake of stars",
+  "grid": [
+   "#G####",
+   "#.####",
+   "#*...#",
+   "####.#",
+   "#...*#",
+   "#.####",
+   "#*...#",
+   "####.#",
+   "#R..*#"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 13,
+  "solution": [
+   {
+    "repeat": 2,
+    "do": [
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnLeft",
+     "forward",
+     "forward",
+     "turnLeft",
+     {
+      "repeat": 3,
+      "do": [
+       "forward"
+      ]
+     },
+     "turnRight",
+     "forward",
+     "forward",
+     "turnRight"
+    ]
+   }
+  ],
+  "hint": "Across, up, back, up... a loop inside a loop can do it."
+ },
+ {
+  "id": "g3-56",
+  "unit": "g3-challenge",
+  "title": "Tower town",
+  "grid": [
+   "#########",
+   ".*.#.*.##",
+   ".#.#.#.##",
+   ".#.#.#.##",
+   "R#...#..G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if",
+   "F"
+  ],
+  "maxBlocks": 14,
+  "functions": true,
+  "solution": {
+   "main": [
+    "F",
+    "F"
+   ],
+   "F": [
+    "turnLeft",
+    {
+     "repeat": 3,
+     "do": [
+      "forward"
+     ]
+    },
+    "turnRight",
+    {
+     "repeat": 2,
+     "do": [
+      "forward"
+     ]
+    },
+    "turnRight",
+    {
+     "repeat": 3,
+     "do": [
+      "forward"
+     ]
+    },
+    "turnLeft",
+    {
+     "repeat": 2,
+     "do": [
+      "forward"
+     ]
+    }
+   ]
+  },
+  "hint": "Build one tall tower in F, then call F twice."
+ },
+ {
+  "id": "g3-57",
+  "unit": "g3-challenge",
+  "title": "Spiral of stars",
+  "grid": [
+   "########",
+   "#...*..#",
+   "#.####.#",
+   "#.#G.#.#",
+   "#*##.#*#",
+   "#.##.#.#",
+   "#...*#.#",
+   "######R#",
+   "########"
+  ],
+  "mode": "turtle",
+  "dir": "N",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Every corner turns the same way. Which rule fits?"
+ },
+ {
+  "id": "g3-58",
+  "unit": "g3-challenge",
+  "title": "Back to the wall",
+  "grid": [
+   "#######",
+   "#####R#",
+   "#..*#.#",
+   "#.#.#*#",
+   "#*#G#.#",
+   "#.###.#",
+   "#..*..#",
+   "#######"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnRight"
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Robo starts facing a wall. All the corners turn right."
+ },
+ {
+  "id": "g3-59",
+  "unit": "g3-challenge",
+  "title": "Twisty treasure",
+  "grid": [
+   "#########",
+   "##...*###",
+   "##.##.###",
+   "##.##.###",
+   "R.*##.###",
+   "#####.###",
+   "##...*###",
+   "##*######",
+   "##....*.G",
+   "#########"
+  ],
+  "mode": "turtle",
+  "dir": "E",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft",
+       {
+        "if": "wallAhead",
+        "then": [
+         "turnRight",
+         "turnRight"
+        ],
+        "else": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "Some corners go left, some go right. Use an if inside the else."
+ },
+ {
+  "id": "g3-60",
+  "unit": "g3-challenge",
+  "title": "Grand maze",
+  "grid": [
+   "R#*...###",
+   ".#.##.###",
+   ".#.##.###",
+   "*..##*###",
+   "#####.###",
+   "#####.###",
+   "..*...###",
+   ".########",
+   "..*.....G"
+  ],
+  "mode": "turtle",
+  "dir": "S",
+  "blocks": [
+   "forward",
+   "turnLeft",
+   "turnRight",
+   "repeat",
+   "until",
+   "if"
+  ],
+  "maxBlocks": 7,
+  "solution": [
+   {
+    "until": "goal",
+    "do": [
+     {
+      "if": "pathAhead",
+      "then": [
+       "forward"
+      ],
+      "else": [
+       "turnLeft",
+       {
+        "if": "wallAhead",
+        "then": [
+         "turnRight",
+         "turnRight"
+        ],
+        "else": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "hint": "The biggest maze yet! One smart rule gets every star."
+ }
+]

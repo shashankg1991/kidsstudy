@@ -1,86 +1,171 @@
-# Academic Excellence Plan — 5-Year Prep Plan
+# Learning Lab
 
-A complete day-by-day academic preparation website for two children (Kindergartner and Grade 3) in Ottawa, Canada — built around exactly **1 hour of tutor time, ~50 minutes of parent time, and self-directed kid time** every day, with concrete step-by-step instructions and named resources for every single session.
+A small website for practising at home, built for two children: one in kindergarten and one in Grade 3. Each child has a profile with their own progress, daily plan and badges. The site is static. Progress is saved in the browser and, if you set up Supabase, in your own Supabase database as well.
 
-## Deploy to Vercel (3 steps, 2 minutes)
+| Module | For | What it has |
+|---|---|---|
+| 📅 Today and reading log | Both | A daily checklist that ticks itself as the child works, a 7-day view, and a reading log (books, minutes, a 14-day chart) |
+| 🗓️ Year plan | Both | The original 5-year Academic Excellence Plan: a weekly rhythm per year, 7 different days (Monday–Sunday) by season, each session tagged Parent, Tutor or Self-directed with steps and materials, book lists that feed the reading log, milestones, and the Ottawa resource library |
+| 🏅 Check-ups | Both | Tests of what has been learned in each module, unlocked after practice; 80% earns a badge |
+| 🔢 Math | Both | Kindergarten: counting, numbers, ten frames, adding, taking away, shapes, patterns, measuring. Grade 3: 12 Ontario curriculum topics. Both: 60-second fact sprints |
+| 🤖 Coding | Both | 100 robot-maze puzzles. Kindergarten: arrow sequences, stars, debugging, repeat. Grade 3: turning, debugging, loops, nested loops, functions, if/until, with a Python-style code view |
+| 🔬 Science | Both | 14 kindergarten and 18 Grade 3 (Ontario) units: lessons read aloud, wow facts, a home experiment, key words and a quiz |
+| ⌨️ Typing | Both | Kindergarten: find the letter, type small picture words. Grade 3: 13 touch-typing lessons and a 1-minute speed test |
+| 🧠 CCAT prep | Grade 3 | A lesson and practice for each of the 9 CCAT-7 question types, plus 10 fixed full-length tests (170 questions, 9 timed sections of 10 minutes), one part at a time, or a 15-minute quick mix |
+| 🌍 IB prep | Grade 3 and up | Multi-step math word problems, 22 reading passages, paragraph writing, and a roadmap for Ontario IB entry |
+| 🔤 Letter sounds | Kindergarten | 31 sounds (a to z, qu, sh, ch, th, ng, ck), up to 100 words each with tap-to-hear, a listening game, and matching big and small letters |
+| 🗣️ Words · Mots | Both | English and French word lists (200 for kindergarten, 300 for Grade 3, in each language), with pictures, pronunciation, a daily review and quizzes |
 
-### Option A — Drag & Drop (Easiest)
-1. Go to **vercel.com** and sign up / log in (free)
-2. On your dashboard, click **"Add New Project"**
-3. Drag the entire `harvard-prep` folder into the upload box
-4. Click **Deploy** — your site will be live in ~30 seconds
+## Run it
 
-### Option B — GitHub (Recommended for updates)
-1. Create a free GitHub account at github.com
-2. Create a new repository called `harvard-prep`
-3. Upload all files in this folder to the repository
-4. Go to vercel.com → "Add New Project" → Import from GitHub
-5. Select your repository → click Deploy
-6. Every time you update files on GitHub, Vercel auto-redeploys
+You need [Node.js](https://nodejs.org) 18 or newer.
 
-### Option C — Vercel CLI
 ```bash
-npm install -g vercel
-cd harvard-prep
-vercel
+npm install
+npm run dev        # http://localhost:5173, reloads as you edit
+npm run check      # checks all content and question generators
+npm run build      # check, then build the site into dist/
+npm run preview    # serve dist/ locally
 ```
-Follow the prompts. Site deploys in ~20 seconds.
 
-## What's inside
+## Add questions and words
 
-- `index.html` — HTML structure and all CSS (no inline JS — loads the files below)
-- `yr-k1.js`–`yr-k5.js` — Kindergartner-track year plans (actual Grade 1–5), each with **5 genuinely distinct weekday schedules** (Monday–Friday), a weekly rhythm overview, book list, and milestones
-- `yr-g3.js`–`yr-g7.js` — Grade 3 student-track year plans (actual Grade 3–7), same structure
-- `weekend.js` — Saturday and Sunday schedule builder, plus the `buildDayPlan` dispatcher that routes any of the 7 days to the right content
-- `data7.js` — Resource library (books, tools, programs, competitions, Ottawa-specific links)
-- `app.js` — All rendering logic (year overview cards, the 7-day Daily Explorer, resource tabs, kid switching)
-- `vercel.json` — Vercel routing configuration
+All content is JSON under `content/`. **You don't need to touch the code to add content.** Put new items in a new file next to the old one, with the same name before the first dot. For example, `content/ccat/verbal-analogies.more-2.json` adds to `verbal-analogies.json`. Then run `npm run check`: it reports missing fields, duplicates and broken JSON.
 
-**Load order matters.** `index.html` loads `yr-k1.js` through `yr-g7.js`, then `weekend.js`, then `data7.js`, then `app.js` last, since `app.js` reads the `yearPlans`, `resources`, and `buildDayPlan` that the data files define.
+| File | One item looks like |
+|---|---|
+| `content/ccat/verbal-analogies*.json` | `{"a":"puppy","b":"dog","c":"kitten","answer":"cat","wrong":["mouse","milk","fur"],"why":"A puppy grows into a dog, so a kitten grows into a <b>cat</b>."}` |
+| `content/ccat/sentence-completion*.json` | `{"sentence":"The ___ was so heavy that two people had to lift it.","answer":"box","wrong":["feather","leaf","paper"],"why":"..."}` |
+| `content/ccat/verbal-classification*.json` | `{"words":["apple","banana","cherry"],"answer":"grape","wrong":["carrot","bread","milk"],"why":"..."}` |
+| `content/ib/reading-passages*.json` | `{"title":"...","genre":"Story","text":"<p>...</p>","questions":[{"q":"...","answer":"...","wrong":["...","...","..."],"why":"..."}]}` |
+| `content/ib/writing*.json` | `{"opinion":{"prompts":["Should ...?"]}}` (adds prompts to a kind) |
+| `content/phonics/sounds-*.json` | `{"id":"s","grapheme":"s","upper":"S","type":"consonant","say":"sss","keyword":"sun","keywordEmoji":"🌞","tip":"...","words":[{"w":"sun","e":"🌞","pos":"start"}]}` |
+| `content/vocab/<en|fr>-<k|g3>*.json` | `{"lang":"fr","level":"k","title":"...","words":[{"word":"le chat","meaning":"the cat","example":"Le chat dort.","exampleMeaning":"The cat is sleeping.","emoji":"🐱","topic":"les animaux"}]}` |
 
-## How each day is structured
+Number puzzles, shape puzzles and IB math are made by code (`src/ccat/quant.js`, `src/ccat/nonverbal.js`, `src/ib/math.js`), so they have no JSON.
 
-Every grade-year now has **7 genuinely different days**, not one repeated "weekday" template:
-- **Monday–Friday** each have a different primary academic focus (e.g. Monday = Number Sense + reading fluency, Tuesday = Writing, Wednesday = a second math strand + coding, Thursday = Reading Comprehension + Science, Friday = weekly review and consolidation) — this spreads subjects across the week the way real instructional time actually works, rather than cramming everything into every single day.
-- **Saturday** is the enrichment/outing day — competitions, museums, clubs, long-form projects.
-- **Sunday** is the deep-work and weekly-review day — passion projects, competition prep, and the parent's weekly check-in with the tutor.
+### How the 10 full tests are built
 
-Every session in every schedule is tagged with **who** is responsible:
-- Parent (red) — a 15-min morning spark, a 20-min dinner discussion, and a 15-min bedtime read-aloud on weekdays, plus a longer Sunday review (~50 min/day total)
-- Tutor (blue) — exactly 1 hour/day, after school, with specific named resources for every activity (exact websites, exact book titles, exact problem counts)
-- Self-directed (green) — school day, reading, coding, instrument practice, French support, science observation — each with exact steps a child can follow without an adult explaining it
+- Word sections take their own slice of each bank, so no word question appears in two tests. That needs 220 analogies, 200 sentences and 200 classifications, and the banks have more than that. If a bank is too small, later tests reuse some questions and the Tests page says so.
+- Number and shape sections are generated from a fixed seed, so each test is the same every time. They go from easy to hard within a section and skip questions used in earlier tests.
+- Adding items to a word bank reshuffles that bank, so the tests' word questions change. Saved scores stay, but they then belong to a slightly different test.
 
-Every session includes: a time block, the exact activity, a step-by-step instruction list with specific named resources (websites, books, problem counts), the materials needed, the expected outcome, and (for parent/tutor sessions) a coaching cue.
+## Supabase (optional): progress online and across devices
 
-## Features
+Without Supabase, everything works and stays in the browser. With it, a parent signs in by email link and the site stores:
 
-- 5-year plans for both children, now broken into **70 distinct day-by-day schedules** (7 days × 5 years × 2 children)
-- A weekly rhythm overview on every year card showing the focus of each weekday at a glance
-- Daily Explorer — pick child / year / **specific day of the week** / season to see that exact day in full detail
-- Book lists curated by year and child (150+ titles)
-- Ottawa-specific resources — local programs, museums, competitions, RCM music pathway, IB/AP high schools
-- Competition calendar (AMC 8, Math Kangaroo, GAUSS, Science Fair, etc.) woven into specific weekdays and weekends
-- Parent's ~50-minute daily script — exactly what to say and do, with a "what not to do" card
+| Table | What |
+|---|---|
+| `children` | Each child's name, grade and picture |
+| `progress` | A snapshot of each child's progress (the same data the browser keeps) |
+| `attempts` | Every question answered: module, topic, question, right or wrong, when |
+| `test_results` | Check-ups, full tests and typing speed tests |
+| `reading_log` | Books, minutes, how they were read |
+| `custom_questions` | Questions you add on the site's "Add questions" page |
 
-## Customization
+Set-up:
+1. Create a free project at supabase.com.
+2. Open **SQL Editor**, paste `supabase/schema.sql`, and run it. Every table has row-level security, so each signed-in parent sees only their own family's rows.
+3. Under **Authentication › URL Configuration**, set the Site URL to your site's address. Add `http://localhost:5173` for local testing.
+4. Copy `.env.example` to `.env.local` and fill in the **Project URL** and the **anon public** key from **Project Settings › API**. On Vercel, add the same two variables under Project › Settings › Environment Variables, then redeploy.
+5. Open the site, go to **Cloud sync**, and sign in.
 
-- To edit a specific grade's weekday schedules, books, or milestones: open the matching `yr-*.js` file and find the `weekdaySchedules.monday` (or tuesday/wednesday/etc.) block.
-- To edit Saturday/Sunday plans: edit `weekend.js` (`buildDayPlan` function).
-- To edit the resource library: edit `data7.js`.
-- To change how anything is displayed (HTML structure, styling hooks): edit `app.js` and the `<style>` block in `index.html`.
+The anon key is designed to be public. Never put the `service_role` key in this site. The view `daily_summary` gives a quick per-child, per-day table in the Supabase dashboard.
 
-## Ontario curriculum alignment
+## Coding levels
 
-Every year's math and language content is now built directly against the official **Ontario Curriculum (Mathematics 2020, Language 2023)** expectations, not generic grade-level assumptions:
+`content/coding/levels-*.json` hold the puzzles. Grid rows use these characters:
 
-- **Math**: exact number ranges, multiplication-fact timing, and strand expectations per grade (e.g. Grade 1 = facts to 10, numbers to 50; Grade 3 = multiplication only ×2/×5/×10; Grade 4 = full 1×1–10×10 tables begin; Grade 5 = full multiplication/division mastery target; Grade 6 = integers introduced; Grade 7 = rational numbers and ratios).
-- **Language**: aligned to the 4-strand structure (Foundations, Comprehension, Composition, Transferable Skills).
-- **EQAO**: the Grade 3 (current) and Grade 6 assessment years include a light, calmly-framed familiarity block in the tutor session — never test-prep drilling, and explicitly only in the 6-8 weeks before the actual assessment window.
-- **Early French Immersion (EFI)**: every year reflects the real OCDSB EFI structure — Math and English Language taught in English; Science, Social Studies, Arts, and Health taught in French at 60% (dropping to 50% in Grade 7). French-related sessions reinforce school immersion content rather than running a separate, disconnected "French enrichment" track.
-- Each year card includes a **curriculum context note** (blue box) explaining exactly what's true for that grade and why.
+| Character | Meaning |
+|---|---|
+| `#` | wall |
+| `.` | floor |
+| `R` | Robo's start |
+| `G` | flag |
+| `*` | star |
 
-The AMC/Math Kangaroo/competition layer and other enrichment content sits alongside this curriculum foundation, not in place of it — curriculum mastery comes first in the tutor hour, enrichment second.
+There are two modes:
+- `arrows` uses `up` / `down` / `left` / `right`.
+- `turtle` uses `forward` / `turnLeft` / `turnRight` and needs a starting `dir`.
 
-## Note on "guaranteeing" admission
+Programs can use these containers:
+- `{"repeat": n, "do": [...]}`
+- `{"until": "goal", "do": [...]}`
+- `{"if": "wallAhead" | "pathAhead" | "onStar", "then": [...], "else": [...]}`
 
-No plan can guarantee admission to any specific university — top-school acceptance rates are typically in the low single digits and the process is holistic everywhere. What this plan guarantees: your children will develop the academic skills, character, habits, and achievements that give them the strongest possible foundation for any competitive university — or any path in life they choose.
+A function level sets `"functions": true`. Its program is `{"main": [...], "F": [...]}`. Every level needs a `solution`, and `npm run check` replays each one in the real engine (`src/coding/engine.js`).
+
+## Deploy to Vercel
+
+The repository is ready for Vercel: `vercel.json` sets the Vite build and the `dist` output.
+
+1. Push the folder to a GitHub repository.
+2. In Vercel, choose **Add New › Project**, import the repository, and accept the defaults.
+3. After that, every push to the main branch redeploys the site.
+
+You can also use the CLI: `npm i -g vercel`, then `vercel` (preview) or `vercel --prod`.
+
+Without Supabase, the site has no backend and collects no data, and each device keeps its own progress in `localStorage`. With Supabase, data goes only to your own Supabase project.
+
+## Code layout
+
+```
+index.html            page shell and nav
+src/main.js           home and progress pages, registers each module
+src/content.js        loads content/**/*.json at build time
+src/core/             router, store (localStorage), speech, shared question UI, practice pages
+src/ccat/             CCAT topics, generators, full tests
+src/ib/               IB math, reading, writing, roadmap
+src/phonics/          letter sounds
+src/vocab/            vocabulary
+src/math/             math (k.js, g3.js generators; index.js pages and fact sprints)
+src/coding/           robot mazes (engine.js runs programs; index.js editor and pages)
+src/science/          science units
+src/typing/           typing games, lessons and speed test
+src/plan/             today's plan and reading log
+src/yearplan/         5-year plan, day explorer, resources (data in content/yearplan/)
+src/parent/           children (profiles), cloud sign-in, add questions
+src/core/checkup.js   check-ups (tests of what was learned)
+src/core/cloud.js     Supabase sync (optional)
+supabase/schema.sql   database tables and security rules
+scripts/check-content.mjs   content and generator checks
+```
+
+To add a module, make `src/<name>/index.js` export two things, then add its import to `boot()` in `src/main.js`:
+- `register()`, which calls `route(...)`.
+- `info`, which holds `{ id, href, emoji, title, text, tracks, who, checkups? }`.
+
+## Year plan
+
+The year plan is the original Academic Excellence Plan from this repository, kept in `content/yearplan/`:
+- `years-kinder.json` holds the kindergarten child's track for Grades 1–5.
+- `years-grade3.json` holds the Grade 3 child's track for Grades 3–7.
+- `resources.json` holds the books, tools, competitions and Ottawa links.
+
+Each year has a weekly rhythm, seven distinct days with seasonal changes, a book list and milestones. Every session is tagged with who runs it:
+- **Parent**: about 50 minutes a day.
+- **Tutor**: 1 hour a day.
+- **Self-directed**: the child's own time.
+
+A session that has a matching module shows a **Do it here** link. Ticks and milestones are saved per child.
+
+### Ontario curriculum alignment
+
+The plan follows the Ontario Curriculum (Mathematics 2020, Language 2023):
+- Grade 1 math covers facts to 10 and numbers to 50.
+- Grade 3 multiplication covers only ×2, ×5 and ×10.
+- Full 1×1 to 10×10 tables begin in Grade 4.
+- Integers are introduced in Grade 6.
+- Grade 7 covers rationals and ratios.
+
+EQAO familiarity (Grades 3 and 6) is light and only in the 6–8 weeks before the assessment window. French reflects OCDSB Early French Immersion: math and English are taught in English; science, social studies, arts and health are taught in French. In this app, the Grade 3 times sprint uses ×0, 1, 2, 5 and 10. The full-table and division sprints are labelled "Grade 4 stretch".
+
+### Note on "guaranteeing" admission
+
+No plan or app can guarantee admission to Harvard or any other university. Top-school acceptance rates are in the low single digits, and admission is holistic. What steady practice does give is strong skills, good habits and real achievements, which help on any path.
+
+## Notes
+
+- **Speech** uses the browser's built-in voices. Edge on Windows has the best free English and French voices. If French sounds wrong, add a French voice under Settings › Time & language › Speech. **Say it** (speech recognition) works in Edge and Chrome only.
+- **CCAT questions are original.** The real CCAT-7 questions are secure and not published. The parents page explains this and links official information.
+- **French** uses Canadian words where they differ (tuque, chandail, souper), and marks them "(Canada)". A few are Quebec usage and may differ from what an Ontario French teacher uses: rôties, boîte à lunch, dépanneur, outarde.

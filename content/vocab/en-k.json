@@ -1,0 +1,1407 @@
+{
+  "lang": "en",
+  "level": "k",
+  "title": "English words for Kindergarten",
+  "words": [
+    {
+      "word": "red",
+      "meaning": "the colour of a ripe strawberry",
+      "example": "The fire truck is red.",
+      "emoji": "🔴",
+      "topic": "colours"
+    },
+    {
+      "word": "blue",
+      "meaning": "the colour of the sky on a sunny day",
+      "example": "I see a blue bird.",
+      "emoji": "🔵",
+      "topic": "colours"
+    },
+    {
+      "word": "yellow",
+      "meaning": "the colour of the sun and a banana",
+      "example": "My raincoat is bright yellow.",
+      "emoji": "🟡",
+      "topic": "colours"
+    },
+    {
+      "word": "green",
+      "meaning": "the colour of grass and leaves",
+      "example": "The frog is green.",
+      "emoji": "🟢",
+      "topic": "colours"
+    },
+    {
+      "word": "orange",
+      "meaning": "the colour of a carrot or a pumpkin",
+      "example": "Leaves turn orange in the fall.",
+      "emoji": "🟠",
+      "topic": "colours"
+    },
+    {
+      "word": "purple",
+      "meaning": "the colour of grapes and some flowers",
+      "example": "I drew a purple dinosaur.",
+      "emoji": "🟣",
+      "topic": "colours"
+    },
+    {
+      "word": "pink",
+      "meaning": "a light red colour, like bubble gum",
+      "example": "Her new shoes are pink.",
+      "emoji": "🩷",
+      "topic": "colours"
+    },
+    {
+      "word": "brown",
+      "meaning": "the colour of chocolate and tree trunks",
+      "example": "The puppy has brown fur.",
+      "emoji": "🟤",
+      "topic": "colours"
+    },
+    {
+      "word": "black",
+      "meaning": "the darkest colour, like the night sky",
+      "example": "The cat is black.",
+      "emoji": "⚫",
+      "topic": "colours"
+    },
+    {
+      "word": "white",
+      "meaning": "the colour of snow and milk",
+      "example": "The snow is white and soft.",
+      "emoji": "⚪",
+      "topic": "colours"
+    },
+    {
+      "word": "grey",
+      "meaning": "a colour between black and white, like clouds",
+      "example": "The elephant is big and grey.",
+      "emoji": "🩶",
+      "topic": "colours"
+    },
+    {
+      "word": "circle",
+      "meaning": "a round shape with no corners",
+      "example": "The sun looks like a circle.",
+      "emoji": "⭕",
+      "topic": "shapes"
+    },
+    {
+      "word": "square",
+      "meaning": "a shape with four sides that are the same",
+      "example": "The window is a square.",
+      "emoji": "🟦",
+      "topic": "shapes"
+    },
+    {
+      "word": "triangle",
+      "meaning": "a shape with three sides and three corners",
+      "example": "A slice of pizza is a triangle.",
+      "emoji": "🔺",
+      "topic": "shapes"
+    },
+    {
+      "word": "rectangle",
+      "meaning": "a shape with four sides, two long and two short",
+      "example": "Our door is a tall rectangle.",
+      "emoji": "🚪",
+      "topic": "shapes"
+    },
+    {
+      "word": "star",
+      "meaning": "a shape with five pointy tips",
+      "example": "I put a star on my picture.",
+      "emoji": "⭐",
+      "topic": "shapes"
+    },
+    {
+      "word": "heart",
+      "meaning": "a shape we draw to show love",
+      "example": "I drew a heart for Mom.",
+      "emoji": "❤️",
+      "topic": "shapes"
+    },
+    {
+      "word": "oval",
+      "meaning": "a round shape that is long, like an egg",
+      "example": "An egg is shaped like an oval.",
+      "emoji": "🥚",
+      "topic": "shapes"
+    },
+    {
+      "word": "diamond",
+      "meaning": "a shape like a square standing on its corner",
+      "example": "My kite is a diamond.",
+      "emoji": "🔷",
+      "topic": "shapes"
+    },
+    {
+      "word": "cube",
+      "meaning": "a box shape with six square sides",
+      "example": "My toy block is a cube.",
+      "emoji": "🧊",
+      "topic": "shapes"
+    },
+    {
+      "word": "line",
+      "meaning": "a long thin mark from one point to another",
+      "example": "Draw a line under your name.",
+      "emoji": "➖",
+      "topic": "shapes"
+    },
+    {
+      "word": "one",
+      "meaning": "the number 1, just a single thing",
+      "example": "I have one nose.",
+      "emoji": "1️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2, one more than one",
+      "example": "I have two hands.",
+      "emoji": "2️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "three",
+      "meaning": "the number 3, one more than two",
+      "example": "A triangle has three sides.",
+      "emoji": "3️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "four",
+      "meaning": "the number 4, one more than three",
+      "example": "A dog has four legs.",
+      "emoji": "4️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5, one more than four",
+      "example": "I have five fingers on each hand.",
+      "emoji": "5️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "six",
+      "meaning": "the number 6, one more than five",
+      "example": "A bug has six legs.",
+      "emoji": "6️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7, one more than six",
+      "example": "There are seven days in a week.",
+      "emoji": "7️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "eight",
+      "meaning": "the number 8, one more than seven",
+      "example": "An octopus has eight arms.",
+      "emoji": "8️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "nine",
+      "meaning": "the number 9, one more than eight",
+      "example": "I see nine ducks in the pond.",
+      "emoji": "9️⃣",
+      "topic": "numbers"
+    },
+    {
+      "word": "ten",
+      "meaning": "the number 10, one more than nine",
+      "example": "I have ten toes.",
+      "emoji": "🔟",
+      "topic": "numbers"
+    },
+    {
+      "word": "mom",
+      "meaning": "a mother; a parent who loves and cares for you",
+      "example": "Mom reads me a story.",
+      "emoji": "👩",
+      "topic": "family"
+    },
+    {
+      "word": "dad",
+      "meaning": "a father; a parent who loves and cares for you",
+      "example": "Dad makes pancakes on Sunday.",
+      "emoji": "👨",
+      "topic": "family"
+    },
+    {
+      "word": "baby",
+      "meaning": "a very little child who cannot talk yet",
+      "example": "The baby is sleeping in her crib.",
+      "emoji": "👶",
+      "topic": "family"
+    },
+    {
+      "word": "sister",
+      "meaning": "a girl who has the same parents as you",
+      "example": "My sister likes to paint.",
+      "emoji": "👧",
+      "topic": "family"
+    },
+    {
+      "word": "brother",
+      "meaning": "a boy who has the same parents as you",
+      "example": "My brother can ride a bike.",
+      "emoji": "👦",
+      "topic": "family"
+    },
+    {
+      "word": "grandma",
+      "meaning": "the mother of your mom or dad",
+      "example": "Grandma bakes cookies with me.",
+      "emoji": "👵",
+      "topic": "family"
+    },
+    {
+      "word": "grandpa",
+      "meaning": "the father of your mom or dad",
+      "example": "Grandpa takes me fishing.",
+      "emoji": "👴",
+      "topic": "family"
+    },
+    {
+      "word": "aunt",
+      "meaning": "the sister of your mom or dad",
+      "example": "My aunt gave me a big hug.",
+      "emoji": "👩‍🦱",
+      "topic": "family"
+    },
+    {
+      "word": "uncle",
+      "meaning": "the brother of your mom or dad",
+      "example": "My uncle tells funny jokes.",
+      "emoji": "👨‍🦱",
+      "topic": "family"
+    },
+    {
+      "word": "cousin",
+      "meaning": "the child of your aunt or uncle",
+      "example": "My cousin came over to play.",
+      "emoji": "🧒",
+      "topic": "family"
+    },
+    {
+      "word": "family",
+      "meaning": "the people who live with you and love you",
+      "example": "My family eats dinner together.",
+      "emoji": "👪",
+      "topic": "family"
+    },
+    {
+      "word": "parent",
+      "meaning": "a mom or dad who takes care of you",
+      "example": "My parent walks me to school.",
+      "emoji": "🧑",
+      "topic": "family"
+    },
+    {
+      "word": "friend",
+      "meaning": "someone you like to play and talk with",
+      "example": "My friend shares her toys.",
+      "emoji": "🤝",
+      "topic": "family"
+    },
+    {
+      "word": "head",
+      "meaning": "the top part of your body with your face",
+      "example": "I wear a hat on my head.",
+      "emoji": "🙂",
+      "topic": "body"
+    },
+    {
+      "word": "eye",
+      "meaning": "the part of your body you see with",
+      "example": "Close one eye and wink.",
+      "emoji": "👁️",
+      "topic": "body"
+    },
+    {
+      "word": "ear",
+      "meaning": "the part of your body you hear with",
+      "example": "I hear music with my ears.",
+      "emoji": "👂",
+      "topic": "body"
+    },
+    {
+      "word": "nose",
+      "meaning": "the part of your face you smell with",
+      "example": "My nose smells the flowers.",
+      "emoji": "👃",
+      "topic": "body"
+    },
+    {
+      "word": "mouth",
+      "meaning": "the part of your face you eat and talk with",
+      "example": "Open your mouth wide.",
+      "emoji": "👄",
+      "topic": "body"
+    },
+    {
+      "word": "hand",
+      "meaning": "the part at the end of your arm",
+      "example": "Wave your hand to say hi.",
+      "emoji": "✋",
+      "topic": "body"
+    },
+    {
+      "word": "foot",
+      "meaning": "the part at the end of your leg",
+      "example": "I hop on one foot.",
+      "emoji": "🦶",
+      "topic": "body"
+    },
+    {
+      "word": "leg",
+      "meaning": "the long part of your body you walk on",
+      "example": "My legs help me run fast.",
+      "emoji": "🦵",
+      "topic": "body"
+    },
+    {
+      "word": "arm",
+      "meaning": "the long part between your shoulder and hand",
+      "example": "I lift my arm up high.",
+      "emoji": "💪",
+      "topic": "body"
+    },
+    {
+      "word": "tooth",
+      "meaning": "a hard white part in your mouth for biting",
+      "example": "I brush my teeth every night.",
+      "emoji": "🦷",
+      "topic": "body"
+    },
+    {
+      "word": "hair",
+      "meaning": "what grows on the top of your head",
+      "example": "Her hair is long and curly.",
+      "emoji": "💇",
+      "topic": "body"
+    },
+    {
+      "word": "finger",
+      "meaning": "one of the five thin parts of your hand",
+      "example": "I point with my finger.",
+      "emoji": "☝️",
+      "topic": "body"
+    },
+    {
+      "word": "tongue",
+      "meaning": "the soft part in your mouth that tastes food",
+      "example": "I lick ice cream with my tongue.",
+      "emoji": "👅",
+      "topic": "body"
+    },
+    {
+      "word": "dog",
+      "meaning": "a furry pet that barks and wags its tail",
+      "example": "My dog likes to play fetch.",
+      "emoji": "🐶",
+      "topic": "animals"
+    },
+    {
+      "word": "cat",
+      "meaning": "a soft pet that purrs and says meow",
+      "example": "The cat naps in the sun.",
+      "emoji": "🐱",
+      "topic": "animals"
+    },
+    {
+      "word": "cow",
+      "meaning": "a big farm animal that gives us milk",
+      "example": "The cow says moo.",
+      "emoji": "🐄",
+      "topic": "animals"
+    },
+    {
+      "word": "pig",
+      "meaning": "a pink farm animal with a curly tail",
+      "example": "The pig rolls in the mud.",
+      "emoji": "🐷",
+      "topic": "animals"
+    },
+    {
+      "word": "horse",
+      "meaning": "a big animal that people can ride",
+      "example": "I rode a horse at the farm.",
+      "emoji": "🐴",
+      "topic": "animals"
+    },
+    {
+      "word": "duck",
+      "meaning": "a bird that swims and says quack",
+      "example": "The duck swims in the pond.",
+      "emoji": "🦆",
+      "topic": "animals"
+    },
+    {
+      "word": "fish",
+      "meaning": "an animal that lives and swims in water",
+      "example": "The fish swims in the tank.",
+      "emoji": "🐟",
+      "topic": "animals"
+    },
+    {
+      "word": "bird",
+      "meaning": "an animal with feathers that can usually fly",
+      "example": "A bird sings in the tree.",
+      "emoji": "🐦",
+      "topic": "animals"
+    },
+    {
+      "word": "rabbit",
+      "meaning": "a small furry animal with long ears that hops",
+      "example": "The rabbit eats a carrot.",
+      "emoji": "🐰",
+      "topic": "animals"
+    },
+    {
+      "word": "bear",
+      "meaning": "a big furry animal that sleeps all winter",
+      "example": "The bear eats berries.",
+      "emoji": "🐻",
+      "topic": "animals"
+    },
+    {
+      "word": "frog",
+      "meaning": "a small green animal that jumps and croaks",
+      "example": "The frog jumps into the pond.",
+      "emoji": "🐸",
+      "topic": "animals"
+    },
+    {
+      "word": "elephant",
+      "meaning": "a very big grey animal with a long trunk",
+      "example": "The elephant sprays water with its trunk.",
+      "emoji": "🐘",
+      "topic": "animals"
+    },
+    {
+      "word": "moose",
+      "meaning": "a very big Canadian animal with wide antlers",
+      "example": "We saw a moose near the lake.",
+      "emoji": "🫎",
+      "topic": "animals"
+    },
+    {
+      "word": "apple",
+      "meaning": "a round, crunchy fruit that is red or green",
+      "example": "I eat an apple at lunch.",
+      "emoji": "🍎",
+      "topic": "food"
+    },
+    {
+      "word": "banana",
+      "meaning": "a long yellow fruit that you peel",
+      "example": "Monkeys love to eat bananas.",
+      "emoji": "🍌",
+      "topic": "food"
+    },
+    {
+      "word": "bread",
+      "meaning": "a food made from flour that we bake",
+      "example": "We make sandwiches with bread.",
+      "emoji": "🍞",
+      "topic": "food"
+    },
+    {
+      "word": "milk",
+      "meaning": "a white drink that comes from cows",
+      "example": "I drink milk with my cereal.",
+      "emoji": "🥛",
+      "topic": "food"
+    },
+    {
+      "word": "egg",
+      "meaning": "a food with a shell that comes from hens",
+      "example": "I eat an egg for breakfast.",
+      "emoji": "🥚",
+      "topic": "food"
+    },
+    {
+      "word": "cheese",
+      "meaning": "a yellow or white food made from milk",
+      "example": "I like cheese on my pizza.",
+      "emoji": "🧀",
+      "topic": "food"
+    },
+    {
+      "word": "carrot",
+      "meaning": "a long orange vegetable that grows underground",
+      "example": "I crunch a carrot at snack time.",
+      "emoji": "🥕",
+      "topic": "food"
+    },
+    {
+      "word": "grapes",
+      "meaning": "small round fruits that grow in bunches",
+      "example": "I share my grapes with Dad.",
+      "emoji": "🍇",
+      "topic": "food"
+    },
+    {
+      "word": "cookie",
+      "meaning": "a small sweet treat that is baked",
+      "example": "I dip my cookie in milk.",
+      "emoji": "🍪",
+      "topic": "food"
+    },
+    {
+      "word": "soup",
+      "meaning": "a warm, wet food you eat with a spoon",
+      "example": "Hot soup is yummy in winter.",
+      "emoji": "🍲",
+      "topic": "food"
+    },
+    {
+      "word": "pizza",
+      "meaning": "a flat round bread with cheese on top",
+      "example": "We eat pizza on Friday.",
+      "emoji": "🍕",
+      "topic": "food"
+    },
+    {
+      "word": "strawberry",
+      "meaning": "a small red fruit with tiny seeds outside",
+      "example": "I pick a juicy strawberry.",
+      "emoji": "🍓",
+      "topic": "food"
+    },
+    {
+      "word": "water",
+      "meaning": "a clear drink that we need every day",
+      "example": "I drink water when I play.",
+      "emoji": "💧",
+      "topic": "food"
+    },
+    {
+      "word": "shirt",
+      "meaning": "clothing you wear on the top of your body",
+      "example": "My shirt has a dinosaur on it.",
+      "emoji": "👕",
+      "topic": "clothes"
+    },
+    {
+      "word": "pants",
+      "meaning": "clothing that covers each of your legs",
+      "example": "I put on my blue pants.",
+      "emoji": "👖",
+      "topic": "clothes"
+    },
+    {
+      "word": "dress",
+      "meaning": "one long piece of clothing for top and bottom",
+      "example": "She wears a dress to the party.",
+      "emoji": "👗",
+      "topic": "clothes"
+    },
+    {
+      "word": "hat",
+      "meaning": "something you wear on your head",
+      "example": "I wear a hat in the sun.",
+      "emoji": "🧢",
+      "topic": "clothes"
+    },
+    {
+      "word": "coat",
+      "meaning": "a warm thing you wear over your clothes outside",
+      "example": "Zip up your coat, it is cold!",
+      "emoji": "🧥",
+      "topic": "clothes"
+    },
+    {
+      "word": "socks",
+      "meaning": "soft clothes you wear on your feet in shoes",
+      "example": "My socks have stripes.",
+      "emoji": "🧦",
+      "topic": "clothes"
+    },
+    {
+      "word": "shoes",
+      "meaning": "things you wear on your feet to walk outside",
+      "example": "I tie my shoes by myself.",
+      "emoji": "👟",
+      "topic": "clothes"
+    },
+    {
+      "word": "boots",
+      "meaning": "tall shoes that keep feet dry in snow",
+      "example": "I wear boots in the snow.",
+      "emoji": "👢",
+      "topic": "clothes"
+    },
+    {
+      "word": "mittens",
+      "meaning": "warm hand covers with one spot for fingers",
+      "example": "My mittens keep my hands warm.",
+      "emoji": "🧤",
+      "topic": "clothes"
+    },
+    {
+      "word": "scarf",
+      "meaning": "a long soft piece you wrap around your neck",
+      "example": "Grandma knit me a red scarf.",
+      "emoji": "🧣",
+      "topic": "clothes"
+    },
+    {
+      "word": "toque",
+      "meaning": "a warm knitted hat for cold winter days",
+      "example": "I wear my toque when it snows.",
+      "emoji": "🧶",
+      "topic": "clothes"
+    },
+    {
+      "word": "pyjamas",
+      "meaning": "soft clothes you wear to bed at night",
+      "example": "I put on pyjamas before bed.",
+      "emoji": "🌙",
+      "topic": "clothes"
+    },
+    {
+      "word": "shorts",
+      "meaning": "short pants you wear on hot days",
+      "example": "I wear shorts at the beach.",
+      "emoji": "🩳",
+      "topic": "clothes"
+    },
+    {
+      "word": "house",
+      "meaning": "a building where a family lives",
+      "example": "My house has a red door.",
+      "emoji": "🏠",
+      "topic": "home"
+    },
+    {
+      "word": "door",
+      "meaning": "something you open to go in or out",
+      "example": "Please close the door.",
+      "emoji": "🚪",
+      "topic": "home"
+    },
+    {
+      "word": "window",
+      "meaning": "a glass opening in a wall to see outside",
+      "example": "I look out the window.",
+      "emoji": "🪟",
+      "topic": "home"
+    },
+    {
+      "word": "bed",
+      "meaning": "a soft place where you sleep at night",
+      "example": "I make my bed every morning.",
+      "emoji": "🛏️",
+      "topic": "home"
+    },
+    {
+      "word": "chair",
+      "meaning": "a seat with a back for one person",
+      "example": "Sit on the chair, please.",
+      "emoji": "🪑",
+      "topic": "home"
+    },
+    {
+      "word": "table",
+      "meaning": "furniture with a flat top where we eat",
+      "example": "We set the table for dinner.",
+      "emoji": "🍽️",
+      "topic": "home"
+    },
+    {
+      "word": "sofa",
+      "meaning": "a long soft seat for two or more people",
+      "example": "We sit on the sofa to read.",
+      "emoji": "🛋️",
+      "topic": "home"
+    },
+    {
+      "word": "lamp",
+      "meaning": "a light that sits on a table or floor",
+      "example": "Turn on the lamp to read.",
+      "emoji": "💡",
+      "topic": "home"
+    },
+    {
+      "word": "bathtub",
+      "meaning": "a big tub you sit in to get clean",
+      "example": "I play with boats in the bathtub.",
+      "emoji": "🛁",
+      "topic": "home"
+    },
+    {
+      "word": "kitchen",
+      "meaning": "the room in a home where we cook food",
+      "example": "Dad cooks in the kitchen.",
+      "emoji": "🍳",
+      "topic": "home"
+    },
+    {
+      "word": "cup",
+      "meaning": "a small container that you drink from",
+      "example": "I drink juice from a cup.",
+      "emoji": "☕",
+      "topic": "home"
+    },
+    {
+      "word": "spoon",
+      "meaning": "a tool with a round end for eating",
+      "example": "I eat cereal with a spoon.",
+      "emoji": "🥄",
+      "topic": "home"
+    },
+    {
+      "word": "toy",
+      "meaning": "something fun that children play with",
+      "example": "My favourite toy is a teddy bear.",
+      "emoji": "🧸",
+      "topic": "home"
+    },
+    {
+      "word": "teacher",
+      "meaning": "a person who helps children learn at school",
+      "example": "My teacher reads us a story.",
+      "emoji": "🧑‍🏫",
+      "topic": "school"
+    },
+    {
+      "word": "book",
+      "meaning": "pages with words and pictures to read",
+      "example": "I read a book about bears.",
+      "emoji": "📖",
+      "topic": "school"
+    },
+    {
+      "word": "pencil",
+      "meaning": "a thin stick you write and draw with",
+      "example": "I write my name with a pencil.",
+      "emoji": "✏️",
+      "topic": "school"
+    },
+    {
+      "word": "crayon",
+      "meaning": "a waxy colour stick for drawing pictures",
+      "example": "I colour the sun with a yellow crayon.",
+      "emoji": "🖍️",
+      "topic": "school"
+    },
+    {
+      "word": "paper",
+      "meaning": "thin flat sheets you write or draw on",
+      "example": "I fold the paper in half.",
+      "emoji": "📄",
+      "topic": "school"
+    },
+    {
+      "word": "scissors",
+      "meaning": "a tool with two blades for cutting paper",
+      "example": "Use scissors to cut the paper.",
+      "emoji": "✂️",
+      "topic": "school"
+    },
+    {
+      "word": "glue",
+      "meaning": "sticky stuff that makes things hold together",
+      "example": "I glue a paper heart on the card.",
+      "emoji": "🧴",
+      "topic": "school"
+    },
+    {
+      "word": "backpack",
+      "meaning": "a bag you carry on your back",
+      "example": "My lunch is in my backpack.",
+      "emoji": "🎒",
+      "topic": "school"
+    },
+    {
+      "word": "classroom",
+      "meaning": "the room at school where a class learns",
+      "example": "Our classroom has a fish tank.",
+      "emoji": "🏫",
+      "topic": "school"
+    },
+    {
+      "word": "paint",
+      "meaning": "coloured liquid you put on with a brush",
+      "example": "I paint a picture of my cat.",
+      "emoji": "🎨",
+      "topic": "school"
+    },
+    {
+      "word": "letters",
+      "meaning": "the shapes like A and B that make words",
+      "example": "I know all my letters.",
+      "emoji": "🔤",
+      "topic": "school"
+    },
+    {
+      "word": "story",
+      "meaning": "words that tell what happens to someone",
+      "example": "Tell me a story about a dragon.",
+      "emoji": "📚",
+      "topic": "school"
+    },
+    {
+      "word": "lunch box",
+      "meaning": "a box that carries your food to school",
+      "example": "My lunch box has an apple inside.",
+      "emoji": "🍱",
+      "topic": "school"
+    },
+    {
+      "word": "sun",
+      "meaning": "the big bright star that warms the Earth",
+      "example": "The sun is shining today.",
+      "emoji": "☀️",
+      "topic": "weather"
+    },
+    {
+      "word": "rain",
+      "meaning": "water that falls from clouds in drops",
+      "example": "We splash in the rain.",
+      "emoji": "🌧️",
+      "topic": "weather"
+    },
+    {
+      "word": "snow",
+      "meaning": "soft white flakes that fall when it is cold",
+      "example": "We build a fort in the snow.",
+      "emoji": "🌨️",
+      "topic": "weather"
+    },
+    {
+      "word": "wind",
+      "meaning": "air that moves and blows things around",
+      "example": "The wind blows my kite up high.",
+      "emoji": "🌬️",
+      "topic": "weather"
+    },
+    {
+      "word": "cloud",
+      "meaning": "a white or grey puff floating in the sky",
+      "example": "That cloud looks like a bunny.",
+      "emoji": "☁️",
+      "topic": "weather"
+    },
+    {
+      "word": "rainbow",
+      "meaning": "a curve of colours in the sky after rain",
+      "example": "I see a rainbow after the rain.",
+      "emoji": "🌈",
+      "topic": "weather"
+    },
+    {
+      "word": "snowflake",
+      "meaning": "one tiny piece of snow that falls down",
+      "example": "A snowflake landed on my mitten.",
+      "emoji": "❄️",
+      "topic": "weather"
+    },
+    {
+      "word": "puddle",
+      "meaning": "a small pool of water on the ground",
+      "example": "I jump in the puddle with my boots.",
+      "emoji": "💦",
+      "topic": "weather"
+    },
+    {
+      "word": "umbrella",
+      "meaning": "a cover you hold to stay dry in rain",
+      "example": "Open your umbrella, it is raining.",
+      "emoji": "☂️",
+      "topic": "weather"
+    },
+    {
+      "word": "snowman",
+      "meaning": "a person shape made out of snow",
+      "example": "We gave our snowman a carrot nose.",
+      "emoji": "⛄",
+      "topic": "weather"
+    },
+    {
+      "word": "ice",
+      "meaning": "water that is frozen hard and cold",
+      "example": "The pond is covered with ice.",
+      "emoji": "🧊",
+      "topic": "weather"
+    },
+    {
+      "word": "sky",
+      "meaning": "the space above us where clouds float",
+      "example": "The sky is blue today.",
+      "emoji": "🌤️",
+      "topic": "weather"
+    },
+    {
+      "word": "happy",
+      "meaning": "feeling good, glad and full of smiles",
+      "example": "I am happy when I play with my friends.",
+      "emoji": "😊",
+      "topic": "feelings"
+    },
+    {
+      "word": "sad",
+      "meaning": "feeling unhappy, like you might want to cry",
+      "example": "I feel sad when my toy breaks.",
+      "emoji": "😢",
+      "topic": "feelings"
+    },
+    {
+      "word": "excited",
+      "meaning": "feeling very happy about something that will happen",
+      "example": "I am excited for my birthday party.",
+      "emoji": "🤩",
+      "topic": "feelings"
+    },
+    {
+      "word": "tired",
+      "meaning": "feeling like you need to rest or sleep",
+      "example": "I am tired after a long day.",
+      "emoji": "🥱",
+      "topic": "feelings"
+    },
+    {
+      "word": "silly",
+      "meaning": "acting funny to make people laugh",
+      "example": "My brother makes silly faces.",
+      "emoji": "🤪",
+      "topic": "feelings"
+    },
+    {
+      "word": "proud",
+      "meaning": "feeling good about something you did well",
+      "example": "I am proud of my drawing.",
+      "emoji": "😌",
+      "topic": "feelings"
+    },
+    {
+      "word": "calm",
+      "meaning": "feeling quiet, still and relaxed inside",
+      "example": "I take deep breaths to feel calm.",
+      "emoji": "🧘",
+      "topic": "feelings"
+    },
+    {
+      "word": "shy",
+      "meaning": "feeling a little nervous around new people",
+      "example": "I feel shy on the first day.",
+      "emoji": "☺️",
+      "topic": "feelings"
+    },
+    {
+      "word": "surprised",
+      "meaning": "feeling something happened that you did not expect",
+      "example": "I was surprised by the gift.",
+      "emoji": "😮",
+      "topic": "feelings"
+    },
+    {
+      "word": "hungry",
+      "meaning": "feeling like you need to eat some food",
+      "example": "I am hungry for lunch.",
+      "emoji": "😋",
+      "topic": "feelings"
+    },
+    {
+      "word": "thirsty",
+      "meaning": "feeling like you need a drink",
+      "example": "After running, I am thirsty.",
+      "emoji": "🥤",
+      "topic": "feelings"
+    },
+    {
+      "word": "grumpy",
+      "meaning": "feeling cranky and not in a good mood",
+      "example": "I feel grumpy when I am sleepy.",
+      "emoji": "😒",
+      "topic": "feelings"
+    },
+    {
+      "word": "loved",
+      "meaning": "feeling that people care about you a lot",
+      "example": "Hugs make me feel loved.",
+      "emoji": "🥰",
+      "topic": "feelings"
+    },
+    {
+      "word": "run",
+      "meaning": "to move your legs very fast",
+      "example": "I run to the swings.",
+      "emoji": "🏃",
+      "topic": "actions"
+    },
+    {
+      "word": "jump",
+      "meaning": "to push off the ground into the air",
+      "example": "Frogs jump very high.",
+      "emoji": "🦘",
+      "topic": "actions"
+    },
+    {
+      "word": "walk",
+      "meaning": "to move by stepping one foot then the other",
+      "example": "We walk to the park.",
+      "emoji": "🚶",
+      "topic": "actions"
+    },
+    {
+      "word": "eat",
+      "meaning": "to put food in your mouth and swallow",
+      "example": "We eat dinner at six.",
+      "emoji": "🍴",
+      "topic": "actions"
+    },
+    {
+      "word": "sleep",
+      "meaning": "to rest with your eyes closed at night",
+      "example": "I sleep in my cozy bed.",
+      "emoji": "😴",
+      "topic": "actions"
+    },
+    {
+      "word": "sing",
+      "meaning": "to make music with your voice",
+      "example": "We sing songs at circle time.",
+      "emoji": "🎤",
+      "topic": "actions"
+    },
+    {
+      "word": "dance",
+      "meaning": "to move your body to music",
+      "example": "We dance to happy music.",
+      "emoji": "💃",
+      "topic": "actions"
+    },
+    {
+      "word": "read",
+      "meaning": "to look at words and understand them",
+      "example": "I read with my mom.",
+      "emoji": "👀",
+      "topic": "actions"
+    },
+    {
+      "word": "draw",
+      "meaning": "to make a picture with a pencil or crayon",
+      "example": "I draw a big house.",
+      "emoji": "🖼️",
+      "topic": "actions"
+    },
+    {
+      "word": "swim",
+      "meaning": "to move through water using arms and legs",
+      "example": "I swim in the pool.",
+      "emoji": "🏊",
+      "topic": "actions"
+    },
+    {
+      "word": "clap",
+      "meaning": "to hit your hands together to make noise",
+      "example": "Clap your hands to the song.",
+      "emoji": "👏",
+      "topic": "actions"
+    },
+    {
+      "word": "hug",
+      "meaning": "to hold someone close in your arms",
+      "example": "I hug my grandma.",
+      "emoji": "🤗",
+      "topic": "actions"
+    },
+    {
+      "word": "climb",
+      "meaning": "to go up using your hands and feet",
+      "example": "I climb up the slide ladder.",
+      "emoji": "🧗",
+      "topic": "actions"
+    },
+    {
+      "word": "big",
+      "meaning": "large in size; the opposite of small",
+      "example": "An elephant is very big.",
+      "emoji": "🐘",
+      "topic": "opposites"
+    },
+    {
+      "word": "small",
+      "meaning": "little in size; the opposite of big",
+      "example": "A mouse is small.",
+      "emoji": "🐭",
+      "topic": "opposites"
+    },
+    {
+      "word": "hot",
+      "meaning": "very warm; the opposite of cold",
+      "example": "The soup is too hot.",
+      "emoji": "🔥",
+      "topic": "opposites"
+    },
+    {
+      "word": "cold",
+      "meaning": "not warm at all; the opposite of hot",
+      "example": "Snow feels very cold.",
+      "emoji": "🥶",
+      "topic": "opposites"
+    },
+    {
+      "word": "up",
+      "meaning": "toward the sky; the opposite of down",
+      "example": "The balloon floats up.",
+      "emoji": "⬆️",
+      "topic": "opposites"
+    },
+    {
+      "word": "down",
+      "meaning": "toward the ground; the opposite of up",
+      "example": "The leaf falls down.",
+      "emoji": "⬇️",
+      "topic": "opposites"
+    },
+    {
+      "word": "fast",
+      "meaning": "moving very quickly; the opposite of slow",
+      "example": "A cheetah runs fast.",
+      "emoji": "🐆",
+      "topic": "opposites"
+    },
+    {
+      "word": "slow",
+      "meaning": "taking a long time; the opposite of fast",
+      "example": "The turtle is slow.",
+      "emoji": "🐢",
+      "topic": "opposites"
+    },
+    {
+      "word": "open",
+      "meaning": "not shut; the opposite of closed",
+      "example": "The door is open.",
+      "emoji": "🔓",
+      "topic": "opposites"
+    },
+    {
+      "word": "closed",
+      "meaning": "shut tight; the opposite of open",
+      "example": "The store is closed now.",
+      "emoji": "🔒",
+      "topic": "opposites"
+    },
+    {
+      "word": "wet",
+      "meaning": "covered with water; the opposite of dry",
+      "example": "My boots are wet.",
+      "emoji": "💦",
+      "topic": "opposites"
+    },
+    {
+      "word": "dry",
+      "meaning": "not wet at all; the opposite of wet",
+      "example": "Dry your hands with a towel.",
+      "emoji": "🌵",
+      "topic": "opposites"
+    },
+    {
+      "word": "loud",
+      "meaning": "making a big noise; the opposite of quiet",
+      "example": "The drum is loud.",
+      "emoji": "📢",
+      "topic": "opposites"
+    },
+    {
+      "word": "quiet",
+      "meaning": "making little or no noise; the opposite of loud",
+      "example": "Be quiet in the library.",
+      "emoji": "🤫",
+      "topic": "opposites"
+    },
+    {
+      "word": "park",
+      "meaning": "an outdoor place with grass and trees to play",
+      "example": "We fly kites at the park.",
+      "emoji": "🏞️",
+      "topic": "places"
+    },
+    {
+      "word": "zoo",
+      "meaning": "a place where people visit many animals",
+      "example": "We saw zebras at the zoo.",
+      "emoji": "🦓",
+      "topic": "places"
+    },
+    {
+      "word": "farm",
+      "meaning": "land where people grow food and keep animals",
+      "example": "The farm has cows and pigs.",
+      "emoji": "🌾",
+      "topic": "places"
+    },
+    {
+      "word": "store",
+      "meaning": "a place where people buy things",
+      "example": "We buy milk at the store.",
+      "emoji": "🏪",
+      "topic": "places"
+    },
+    {
+      "word": "library",
+      "meaning": "a place where you can borrow books",
+      "example": "I borrow books from the library.",
+      "emoji": "📚",
+      "topic": "places"
+    },
+    {
+      "word": "beach",
+      "meaning": "sandy land next to a lake or ocean",
+      "example": "I build sandcastles at the beach.",
+      "emoji": "🏖️",
+      "topic": "places"
+    },
+    {
+      "word": "playground",
+      "meaning": "a place with swings and slides for kids",
+      "example": "I go down the slide at the playground.",
+      "emoji": "🛝",
+      "topic": "places"
+    },
+    {
+      "word": "pool",
+      "meaning": "a big tub of water for swimming",
+      "example": "We splash in the pool.",
+      "emoji": "🩱",
+      "topic": "places"
+    },
+    {
+      "word": "school",
+      "meaning": "a place where children go to learn",
+      "example": "I take the bus to school.",
+      "emoji": "🏫",
+      "topic": "places"
+    },
+    {
+      "word": "city",
+      "meaning": "a big place with many buildings and people",
+      "example": "The city has tall buildings.",
+      "emoji": "🏙️",
+      "topic": "places"
+    },
+    {
+      "word": "forest",
+      "meaning": "a place with lots and lots of trees",
+      "example": "We hike in the forest.",
+      "emoji": "🌲",
+      "topic": "places"
+    },
+    {
+      "word": "lake",
+      "meaning": "a big area of water with land around it",
+      "example": "We paddle a boat on the lake.",
+      "emoji": "🏞️",
+      "topic": "places"
+    },
+    {
+      "word": "garden",
+      "meaning": "a place where flowers or vegetables grow",
+      "example": "We plant seeds in the garden.",
+      "emoji": "🌻",
+      "topic": "places"
+    },
+    {
+      "word": "car",
+      "meaning": "a machine with four wheels that people drive",
+      "example": "We ride in the car to Grandma’s.",
+      "emoji": "🚗",
+      "topic": "transport"
+    },
+    {
+      "word": "bus",
+      "meaning": "a long car that carries lots of people",
+      "example": "The yellow bus takes me to school.",
+      "emoji": "🚌",
+      "topic": "transport"
+    },
+    {
+      "word": "train",
+      "meaning": "a long line of cars that runs on tracks",
+      "example": "The train goes choo choo.",
+      "emoji": "🚂",
+      "topic": "transport"
+    },
+    {
+      "word": "airplane",
+      "meaning": "a machine with wings that flies in the sky",
+      "example": "The airplane flies above the clouds.",
+      "emoji": "✈️",
+      "topic": "transport"
+    },
+    {
+      "word": "boat",
+      "meaning": "something that floats and carries people on water",
+      "example": "We ride a boat on the lake.",
+      "emoji": "🚤",
+      "topic": "transport"
+    },
+    {
+      "word": "bike",
+      "meaning": "a ride with two wheels and pedals",
+      "example": "I ride my bike with a helmet.",
+      "emoji": "🚲",
+      "topic": "transport"
+    },
+    {
+      "word": "truck",
+      "meaning": "a big machine that carries heavy things",
+      "example": "The truck carries big rocks.",
+      "emoji": "🚚",
+      "topic": "transport"
+    },
+    {
+      "word": "helicopter",
+      "meaning": "a flying machine with spinning blades on top",
+      "example": "The helicopter flies over the city.",
+      "emoji": "🚁",
+      "topic": "transport"
+    },
+    {
+      "word": "rocket",
+      "meaning": "a machine that flies up into space",
+      "example": "The rocket zooms to the moon.",
+      "emoji": "🚀",
+      "topic": "transport"
+    },
+    {
+      "word": "tractor",
+      "meaning": "a strong farm machine with big wheels",
+      "example": "The farmer drives a tractor.",
+      "emoji": "🚜",
+      "topic": "transport"
+    },
+    {
+      "word": "subway",
+      "meaning": "a train that goes under the city streets",
+      "example": "We take the subway downtown.",
+      "emoji": "🚇",
+      "topic": "transport"
+    },
+    {
+      "word": "canoe",
+      "meaning": "a narrow boat you move with a paddle",
+      "example": "We paddle the canoe together.",
+      "emoji": "🛶",
+      "topic": "transport"
+    },
+    {
+      "word": "scooter",
+      "meaning": "a ride with a board, two wheels and a handle",
+      "example": "I ride my scooter on the path.",
+      "emoji": "🛴",
+      "topic": "transport"
+    }
+  ]
+}

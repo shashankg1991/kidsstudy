@@ -1,0 +1,92 @@
+/* base.css is the original CCAT site's look; this file adds the new modules (phonics, vocabulary, home tiles). */
+@import './base.css';
+@import './modules.css';
+
+:root { --phonics: #ea580c; --vocab: #0891b2; --ib: #b45309; --vowel: #ea580c; }
+.phonics { --c: var(--phonics); --tint: #fff7ed; }
+.vocab { --c: var(--vocab); --tint: #ecfeff; }
+
+.center { text-align: center; }
+.warn { background: #fef3c7; border: 1px solid #fcd34d; border-radius: 10px; padding: 10px 14px; }
+.pill { display: inline-block; background: var(--tint, #eff6ff); border-radius: 999px; padding: 3px 10px; margin: 2px; font-weight: 600; }
+.btn.danger { border-color: var(--bad); color: var(--bad); }
+.btn.small { padding: 4px 10px; font-size: .9rem; }
+.hl { color: var(--c); background: var(--tint); border-radius: 4px; padding: 0 2px; }
+.dim { opacity: .35; }
+
+/* Home */
+.modules { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.module-tile { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; color: inherit; text-decoration: none; box-shadow: 0 1px 3px rgba(0,0,0,.05); transition: transform .12s, box-shadow .12s; }
+.module-tile:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+.module-tile h2 { margin: 6px 0; }
+.mt-emoji { font-size: 2.6rem; display: block; }
+.mt-who { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 700; }
+
+/* Big answer buttons (pictures, letters) for young children */
+.big-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.big-options .opt { min-height: 96px; font-size: 1.3rem; justify-content: center; position: relative; }
+.big-options .opt-letter { position: absolute; top: 6px; left: 8px; font-size: .75rem; opacity: .5; }
+.big-options .opt-body { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.w-emoji { font-size: 2rem; line-height: 1; }
+.w-text { font-weight: 600; }
+.letter-opt { font-size: 3rem; font-weight: 700; font-family: 'Comic Sans MS', 'Segoe Print', 'Andika', sans-serif; }
+.q-letter { font-size: 6rem; font-weight: 700; text-align: center; font-family: 'Comic Sans MS', 'Segoe Print', 'Andika', sans-serif; color: var(--c); line-height: 1.1; }
+.q-picture { font-size: 4.5rem; text-align: center; line-height: 1.2; }
+.q-word { font-size: 2.4rem; font-weight: 700; text-align: center; margin: 8px 0; }
+.mini-say { position: absolute; right: 8px; bottom: 6px; font-size: 1rem; cursor: pointer; opacity: .75; }
+.mini-say:hover { opacity: 1; }
+.opt { position: relative; }
+.pair-big { font-size: 3rem; font-weight: 700; margin: 0; }
+
+/* Phonics */
+.sound-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; margin-bottom: 18px; }
+.sound-tile { display: flex; flex-direction: column; align-items: center; padding: 12px 6px; background: var(--card); border: 2px solid var(--line); border-radius: 16px; text-decoration: none; color: var(--ink); }
+.sound-tile:hover { border-color: var(--phonics); }
+.sound-tile.vowel .st-letter { color: var(--vowel); }
+.st-letter { font-size: 2.2rem; font-weight: 700; font-family: 'Comic Sans MS', 'Segoe Print', 'Andika', sans-serif; color: #1d4ed8; }
+.st-key { font-size: .9rem; color: var(--muted); }
+.st-stars { font-size: .8rem; min-height: 1em; }
+.sound-hero { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.big-letter { font-size: 7rem; font-weight: 700; line-height: 1; font-family: 'Comic Sans MS', 'Segoe Print', 'Andika', sans-serif; color: #1d4ed8; display: flex; gap: 16px; }
+.big-letter.vowel { color: var(--vowel); }
+.tip-line { font-size: 1.1rem; }
+.word-wall { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.word-chip { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; border: 1px solid var(--line); background: var(--card); border-radius: 12px; font-size: 1.15rem; cursor: pointer; }
+.word-chip .w-emoji { font-size: 1.4rem; }
+.word-chip.heard { border-color: var(--good); background: #f0fdf4; }
+.word-chip:hover { border-color: var(--c); }
+.letter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; margin: 16px 0; }
+.letter-card { display: flex; flex-direction: column; align-items: center; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); cursor: pointer; }
+.lc-pair { font-size: 2.2rem; font-weight: 700; font-family: 'Comic Sans MS', 'Segoe Print', 'Andika', sans-serif; }
+.pager { justify-content: space-between; }
+
+/* Vocabulary */
+.word-card { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 22px; text-align: center; max-width: 520px; margin: 12px auto; }
+.wc-emoji { font-size: 5rem; line-height: 1.1; }
+.wc-word { font-size: 2.4rem; font-weight: 700; margin: 6px 0; }
+.wc-meaning { font-size: 1.25rem; }
+.wc-example { font-style: italic; }
+.word-card .row { justify-content: center; }
+.sayit-result { font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.chip { padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); text-decoration: none; color: var(--ink); font-size: .9rem; }
+.chip.on { background: var(--c); border-color: var(--c); color: #fff; }
+.mini-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.mini-card { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); cursor: pointer; text-align: center; }
+.mini-card:hover { border-color: var(--c); }
+.mc-emoji { font-size: 2.2rem; }
+.mc-word { font-weight: 700; }
+.mc-meaning { font-size: .8rem; color: var(--muted); }
+.modal-back { position: fixed; inset: 0; background: rgba(15, 23, 42, .45); display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+.modal { background: var(--bg); border-radius: 20px; padding: 10px 16px; max-width: 560px; width: 100%; max-height: 90vh; overflow: auto; }
+.modal .row { justify-content: center; }
+
+@media (max-width: 560px) {
+  .big-letter { font-size: 5rem; }
+  .q-letter { font-size: 4.5rem; }
+  .big-options .opt { min-height: 80px; }
+}
+.lang-badge { display: inline-block; font-size: .8rem; font-weight: 800; letter-spacing: .04em; color: #fff; border-radius: 6px; padding: 3px 7px; vertical-align: middle; }
+.lang-badge.en { background: #dc2626; }
+.lang-badge.fr { background: #1d4ed8; }
+.tc-emoji .lang-badge { font-size: 1rem; }

@@ -1,0 +1,2107 @@
+{
+  "lang": "en",
+  "level": "g3",
+  "title": "English words for Grade 3",
+  "words": [
+    {
+      "word": "enormous",
+      "meaning": "extremely large in size, much bigger than usual",
+      "example": "An enormous whale swam right beside our little boat.",
+      "emoji": "🐋",
+      "topic": "describing"
+    },
+    {
+      "word": "fragile",
+      "meaning": "easily broken or damaged, so it needs gentle care",
+      "example": "Carry the eggs carefully because they are very fragile.",
+      "emoji": "🥚",
+      "topic": "describing"
+    },
+    {
+      "word": "ancient",
+      "meaning": "very, very old; from a time long, long ago",
+      "example": "We saw ancient pottery that was thousands of years old.",
+      "emoji": "🏺",
+      "topic": "describing"
+    },
+    {
+      "word": "brilliant",
+      "meaning": "very bright and shining, or extremely clever and smart",
+      "example": "The brilliant sunshine sparkled on the lake all afternoon.",
+      "emoji": "✨",
+      "topic": "describing"
+    },
+    {
+      "word": "delicate",
+      "meaning": "fine, soft and easily hurt, so it must be handled carefully",
+      "example": "The butterfly’s delicate wings looked as thin as paper.",
+      "emoji": "🦋",
+      "topic": "describing"
+    },
+    {
+      "word": "transparent",
+      "meaning": "clear enough that you can see right through it",
+      "example": "The window glass is transparent, so we can see the garden.",
+      "emoji": "🪟",
+      "topic": "describing"
+    },
+    {
+      "word": "sturdy",
+      "meaning": "strong and solid, so it does not break easily",
+      "example": "We built a sturdy tree fort that held three kids.",
+      "emoji": "🪵",
+      "topic": "describing"
+    },
+    {
+      "word": "fragrant",
+      "meaning": "having a sweet, pleasant smell, like flowers or fresh bread",
+      "example": "The fragrant lilacs made the whole backyard smell sweet.",
+      "emoji": "💐",
+      "topic": "describing"
+    },
+    {
+      "word": "glossy",
+      "meaning": "smooth and shiny on the surface, as if freshly polished",
+      "example": "The new red bicycle had a glossy coat of paint.",
+      "emoji": "🚲",
+      "topic": "describing"
+    },
+    {
+      "word": "vibrant",
+      "meaning": "full of bright, strong colours and lively energy",
+      "example": "The market was filled with vibrant fruits and flowers.",
+      "emoji": "🌈",
+      "topic": "describing"
+    },
+    {
+      "word": "ordinary",
+      "meaning": "normal and usual; not special or different in any way",
+      "example": "It was an ordinary Tuesday until the surprise visitor arrived.",
+      "emoji": "",
+      "topic": "describing"
+    },
+    {
+      "word": "peculiar",
+      "meaning": "strange or unusual in a way that makes you wonder",
+      "example": "The cat made a peculiar sound we had never heard before.",
+      "emoji": "🤔",
+      "topic": "describing"
+    },
+    {
+      "word": "narrow",
+      "meaning": "thin from one side to the other; not wide",
+      "example": "We walked in single file along the narrow path.",
+      "emoji": "🛤️",
+      "topic": "describing"
+    },
+    {
+      "word": "shallow",
+      "meaning": "not deep; the bottom is close to the top",
+      "example": "Little kids can splash safely in the shallow end.",
+      "emoji": "🏊",
+      "topic": "describing"
+    },
+    {
+      "word": "vast",
+      "meaning": "extremely wide or huge in area, stretching very far",
+      "example": "The prairie is so vast that it seems to go on forever.",
+      "emoji": "🌾",
+      "topic": "describing"
+    },
+    {
+      "word": "cozy",
+      "meaning": "warm, comfortable and snug, making you feel relaxed",
+      "example": "We read our books in a cozy blanket fort.",
+      "emoji": "🛋️",
+      "topic": "describing"
+    },
+    {
+      "word": "crisp",
+      "meaning": "firm and making a snapping sound, or cool and fresh",
+      "example": "The crisp autumn leaves crunched under our boots.",
+      "emoji": "🍂",
+      "topic": "describing"
+    },
+    {
+      "word": "damp",
+      "meaning": "slightly wet, but not dripping or completely soaked",
+      "example": "My socks were still damp after walking in the grass.",
+      "emoji": "💧",
+      "topic": "describing"
+    },
+    {
+      "word": "plump",
+      "meaning": "pleasantly round and full in shape, like a ripe berry",
+      "example": "We picked plump blueberries and ate them right away.",
+      "emoji": "🫐",
+      "topic": "describing"
+    },
+    {
+      "word": "sleek",
+      "meaning": "smooth, shiny and neat, with a graceful shape",
+      "example": "The sleek otter slid easily into the cold river.",
+      "emoji": "🦦",
+      "topic": "describing"
+    },
+    {
+      "word": "spotless",
+      "meaning": "perfectly clean, without a single mark or speck of dirt",
+      "example": "After we tidied up, the kitchen was spotless.",
+      "emoji": "🧽",
+      "topic": "describing"
+    },
+    {
+      "word": "rare",
+      "meaning": "not found, seen or happening very often; uncommon",
+      "example": "Seeing a white moose in the wild is very rare.",
+      "emoji": "",
+      "topic": "describing"
+    },
+    {
+      "word": "tangled",
+      "meaning": "twisted together in a messy knot that is hard to undo",
+      "example": "My kite string got tangled in the branches.",
+      "emoji": "🧶",
+      "topic": "describing"
+    },
+    {
+      "word": "hollow",
+      "meaning": "having an empty space inside instead of being solid",
+      "example": "A family of owls lived in the hollow tree.",
+      "emoji": "🌳",
+      "topic": "describing"
+    },
+    {
+      "word": "gentle",
+      "meaning": "soft, kind and careful, never rough or harsh",
+      "example": "Be gentle when you pet the baby rabbit.",
+      "emoji": "🐇",
+      "topic": "describing"
+    },
+    {
+      "word": "anxious",
+      "meaning": "worried or nervous about something that might happen",
+      "example": "I felt anxious before my piano recital, but it went well.",
+      "emoji": "😟",
+      "topic": "feelings"
+    },
+    {
+      "word": "delighted",
+      "meaning": "very pleased and happy, especially about something nice that happened",
+      "example": "Grandpa was delighted when we visited him for his birthday.",
+      "emoji": "😄",
+      "topic": "feelings"
+    },
+    {
+      "word": "curious",
+      "meaning": "wanting to know or learn more about something",
+      "example": "The curious kitten sniffed every corner of the new house.",
+      "emoji": "🧐",
+      "topic": "feelings"
+    },
+    {
+      "word": "grateful",
+      "meaning": "feeling thankful for something someone did or gave you",
+      "example": "I am grateful for my friends who help me.",
+      "emoji": "🙏",
+      "topic": "feelings"
+    },
+    {
+      "word": "frustrated",
+      "meaning": "upset because something is hard or not working out",
+      "example": "She felt frustrated when the puzzle piece would not fit.",
+      "emoji": "😤",
+      "topic": "feelings"
+    },
+    {
+      "word": "confident",
+      "meaning": "feeling sure that you can do something well",
+      "example": "After lots of practice, Leo felt confident about his speech.",
+      "emoji": "💪",
+      "topic": "feelings"
+    },
+    {
+      "word": "embarrassed",
+      "meaning": "feeling shy or silly because others noticed a mistake",
+      "example": "I was embarrassed when I called my teacher Mom.",
+      "emoji": "😳",
+      "topic": "feelings"
+    },
+    {
+      "word": "nervous",
+      "meaning": "feeling jittery and a little worried about what will happen",
+      "example": "Maya was nervous on her first day at the new school.",
+      "emoji": "😬",
+      "topic": "feelings"
+    },
+    {
+      "word": "cheerful",
+      "meaning": "happy, bright and in a good mood that others notice",
+      "example": "Our cheerful bus driver says good morning to everyone.",
+      "emoji": "😁",
+      "topic": "feelings"
+    },
+    {
+      "word": "content",
+      "meaning": "quietly happy and satisfied with how things are",
+      "example": "The cat was content, curled up on the warm windowsill.",
+      "emoji": "😌",
+      "topic": "feelings"
+    },
+    {
+      "word": "disappointed",
+      "meaning": "a little sad because something did not happen as hoped",
+      "example": "We were disappointed when the picnic was moved indoors.",
+      "emoji": "😞",
+      "topic": "feelings"
+    },
+    {
+      "word": "jealous",
+      "meaning": "unhappy because you want something that another person has",
+      "example": "Sam felt jealous of his friend’s new skateboard at first.",
+      "emoji": "😒",
+      "topic": "feelings"
+    },
+    {
+      "word": "relieved",
+      "meaning": "glad that a worry or problem is finally over",
+      "example": "I was relieved to find my lost library book under the bed.",
+      "emoji": "😮‍💨",
+      "topic": "feelings"
+    },
+    {
+      "word": "thrilled",
+      "meaning": "extremely excited and happy about something wonderful that happened",
+      "example": "Ava was thrilled to score her very first goal.",
+      "emoji": "🤩",
+      "topic": "feelings"
+    },
+    {
+      "word": "puzzled",
+      "meaning": "confused and unsure because something is hard to understand",
+      "example": "He looked puzzled by the tricky riddle on the board.",
+      "emoji": "😕",
+      "topic": "feelings"
+    },
+    {
+      "word": "annoyed",
+      "meaning": "a little angry because something keeps bothering you",
+      "example": "I was annoyed when the fly kept buzzing around my head.",
+      "emoji": "🙄",
+      "topic": "feelings"
+    },
+    {
+      "word": "eager",
+      "meaning": "wanting very much to do or have something soon",
+      "example": "The eager students raised their hands to answer the question.",
+      "emoji": "🙋",
+      "topic": "feelings"
+    },
+    {
+      "word": "determined",
+      "meaning": "having made up your mind to keep trying until you succeed",
+      "example": "She was determined to learn to skate by the end of winter.",
+      "emoji": "⛸️",
+      "topic": "feelings"
+    },
+    {
+      "word": "hopeful",
+      "meaning": "feeling that something good is likely to happen",
+      "example": "We are hopeful that the sun will come out for the parade.",
+      "emoji": "🤞",
+      "topic": "feelings"
+    },
+    {
+      "word": "impatient",
+      "meaning": "not wanting to wait; wanting things to happen right now",
+      "example": "My little brother gets impatient waiting for cookies to bake.",
+      "emoji": "⏳",
+      "topic": "feelings"
+    },
+    {
+      "word": "amazed",
+      "meaning": "very surprised by something wonderful or hard to believe",
+      "example": "We were amazed by the magician’s clever card trick.",
+      "emoji": "😲",
+      "topic": "feelings"
+    },
+    {
+      "word": "overjoyed",
+      "meaning": "filled with so much happiness that you can hardly keep still",
+      "example": "The children were overjoyed when the first snow fell.",
+      "emoji": "🥳",
+      "topic": "feelings"
+    },
+    {
+      "word": "peaceful",
+      "meaning": "calm and quiet, without any noise or worry",
+      "example": "The lake was peaceful early in the morning.",
+      "emoji": "🕊️",
+      "topic": "feelings"
+    },
+    {
+      "word": "furious",
+      "meaning": "extremely angry, much more than just a little mad",
+      "example": "The goose was furious when we walked too close to its nest.",
+      "emoji": "😠",
+      "topic": "feelings"
+    },
+    {
+      "word": "restless",
+      "meaning": "unable to sit still or relax because you want to move",
+      "example": "After the long car ride, we all felt restless.",
+      "emoji": "",
+      "topic": "feelings"
+    },
+    {
+      "word": "gather",
+      "meaning": "to collect things or bring people together in one place",
+      "example": "We gathered pine cones to make a winter craft.",
+      "emoji": "🧺",
+      "topic": "actions"
+    },
+    {
+      "word": "inspect",
+      "meaning": "to look at something very closely to check it carefully",
+      "example": "The mechanic inspected the bike’s brakes before the race.",
+      "emoji": "🔍",
+      "topic": "actions"
+    },
+    {
+      "word": "construct",
+      "meaning": "to build something by carefully putting many parts together",
+      "example": "The beavers constructed a dam across the stream.",
+      "emoji": "🏗️",
+      "topic": "actions"
+    },
+    {
+      "word": "arrange",
+      "meaning": "to put things in a neat or special order",
+      "example": "Please arrange the books from shortest to tallest.",
+      "emoji": "📚",
+      "topic": "actions"
+    },
+    {
+      "word": "balance",
+      "meaning": "to keep steady without falling over to one side",
+      "example": "I can balance on one foot for twenty seconds.",
+      "emoji": "🤸",
+      "topic": "actions"
+    },
+    {
+      "word": "explore",
+      "meaning": "to travel around a place to discover new things",
+      "example": "We explored the trail to see where the creek began.",
+      "emoji": "🧭",
+      "topic": "actions"
+    },
+    {
+      "word": "assemble",
+      "meaning": "to fit parts together, or to gather in one group",
+      "example": "Dad and I assembled my new desk using the instructions.",
+      "emoji": "🔧",
+      "topic": "actions"
+    },
+    {
+      "word": "scatter",
+      "meaning": "to spread or throw things in many different directions",
+      "example": "The wind scattered the leaves across the whole yard.",
+      "emoji": "🍃",
+      "topic": "actions"
+    },
+    {
+      "word": "stretch",
+      "meaning": "to make something longer, or reach your body out far",
+      "example": "Before gym class, we stretch our arms and legs.",
+      "emoji": "🙆",
+      "topic": "actions"
+    },
+    {
+      "word": "attach",
+      "meaning": "to join or fasten one thing onto another",
+      "example": "Attach the stamp to the top corner of the envelope.",
+      "emoji": "📎",
+      "topic": "actions"
+    },
+    {
+      "word": "protect",
+      "meaning": "to keep someone or something safe from harm",
+      "example": "A helmet protects your head when you ride a bike.",
+      "emoji": "🛡️",
+      "topic": "actions"
+    },
+    {
+      "word": "repair",
+      "meaning": "to fix something that is broken or not working",
+      "example": "Grandma repaired the hole in my favourite jeans.",
+      "emoji": "🧵",
+      "topic": "actions"
+    },
+    {
+      "word": "select",
+      "meaning": "to carefully choose one thing from a group",
+      "example": "Select one book to take home this week.",
+      "emoji": "☑️",
+      "topic": "actions"
+    },
+    {
+      "word": "squeeze",
+      "meaning": "to press something firmly together from the sides",
+      "example": "Squeeze the lemon to get all the juice out.",
+      "emoji": "🍋",
+      "topic": "actions"
+    },
+    {
+      "word": "toss",
+      "meaning": "to throw something lightly or gently through the air",
+      "example": "Toss the ball to me and I will catch it.",
+      "emoji": "🏐",
+      "topic": "actions"
+    },
+    {
+      "word": "polish",
+      "meaning": "to rub something until it is smooth and shiny",
+      "example": "We polished the old trophy until it gleamed.",
+      "emoji": "✨",
+      "topic": "actions"
+    },
+    {
+      "word": "decorate",
+      "meaning": "to make something prettier by adding nice things to it",
+      "example": "We decorated the classroom with paper snowflakes for winter.",
+      "emoji": "🎉",
+      "topic": "actions"
+    },
+    {
+      "word": "launch",
+      "meaning": "to send something off into the air or start it",
+      "example": "The students launched their paper rockets across the field.",
+      "emoji": "🚀",
+      "topic": "actions"
+    },
+    {
+      "word": "sketch",
+      "meaning": "to draw something quickly using simple lines, without much detail",
+      "example": "I sketched the tree before I painted it.",
+      "emoji": "✏️",
+      "topic": "actions"
+    },
+    {
+      "word": "stack",
+      "meaning": "to pile things neatly one on top of another",
+      "example": "We stacked the blocks into a tall tower.",
+      "emoji": "🧱",
+      "topic": "actions"
+    },
+    {
+      "word": "fetch",
+      "meaning": "to go and get something and bring it back",
+      "example": "Our dog loves to fetch the stick from the lake.",
+      "emoji": "🐕",
+      "topic": "actions"
+    },
+    {
+      "word": "glide",
+      "meaning": "to move smoothly and quietly, as if with no effort",
+      "example": "The eagle glided high above the treetops without flapping.",
+      "emoji": "🦅",
+      "topic": "actions"
+    },
+    {
+      "word": "pour",
+      "meaning": "to make a liquid flow out of a container",
+      "example": "Pour the milk slowly so it does not spill.",
+      "emoji": "🫗",
+      "topic": "actions"
+    },
+    {
+      "word": "rescue",
+      "meaning": "to save someone or something from danger or trouble",
+      "example": "The firefighter rescued a kitten from the tall tree.",
+      "emoji": "🛟",
+      "topic": "actions"
+    },
+    {
+      "word": "tumble",
+      "meaning": "to fall or roll over in a quick, clumsy way",
+      "example": "The puppies tumbled over each other in the grass.",
+      "emoji": "🐶",
+      "topic": "actions"
+    },
+    {
+      "word": "habitat",
+      "meaning": "the natural home where a plant or animal lives and grows",
+      "example": "A pond is the perfect habitat for frogs and ducks.",
+      "emoji": "🏞️",
+      "topic": "science"
+    },
+    {
+      "word": "evaporate",
+      "meaning": "to change from a liquid into a gas, like water drying up",
+      "example": "The puddle evaporated in the hot afternoon sun.",
+      "emoji": "☀️",
+      "topic": "science"
+    },
+    {
+      "word": "condense",
+      "meaning": "to change from a gas into tiny drops of liquid",
+      "example": "Steam condensed into drops on the cold bathroom mirror.",
+      "emoji": "💧",
+      "topic": "science"
+    },
+    {
+      "word": "gravity",
+      "meaning": "the invisible force that pulls things down toward the Earth",
+      "example": "Gravity makes a ball fall back down when you throw it up.",
+      "emoji": "🍎",
+      "topic": "science"
+    },
+    {
+      "word": "magnet",
+      "meaning": "an object that pulls iron or steel things toward it",
+      "example": "The magnet picked up all the paper clips at once.",
+      "emoji": "🧲",
+      "topic": "science"
+    },
+    {
+      "word": "energy",
+      "meaning": "the power that makes things move, grow, heat up or work",
+      "example": "Plants use energy from sunlight to make their own food.",
+      "emoji": "⚡",
+      "topic": "science"
+    },
+    {
+      "word": "experiment",
+      "meaning": "a careful test to find out what happens or what is true",
+      "example": "Our experiment showed that warm water melts ice faster.",
+      "emoji": "🧪",
+      "topic": "science"
+    },
+    {
+      "word": "observe",
+      "meaning": "to watch something carefully to learn about it",
+      "example": "We observed the caterpillar every day until it became a butterfly.",
+      "emoji": "👀",
+      "topic": "science"
+    },
+    {
+      "word": "mammal",
+      "meaning": "an animal with hair or fur that feeds its babies milk",
+      "example": "A whale is a mammal, even though it lives in the ocean.",
+      "emoji": "🐄",
+      "topic": "science"
+    },
+    {
+      "word": "reptile",
+      "meaning": "a cold-blooded animal with dry, scaly skin, like a turtle",
+      "example": "A snake is a reptile that sheds its skin as it grows.",
+      "emoji": "🦎",
+      "topic": "science"
+    },
+    {
+      "word": "amphibian",
+      "meaning": "an animal that lives both in water and on land, like a frog",
+      "example": "A salamander is an amphibian that starts its life in water.",
+      "emoji": "🐸",
+      "topic": "science"
+    },
+    {
+      "word": "fossil",
+      "meaning": "the hardened remains or print of a living thing from long ago",
+      "example": "We found a fossil of a tiny shell inside the rock.",
+      "emoji": "🦴",
+      "topic": "science"
+    },
+    {
+      "word": "solid",
+      "meaning": "matter that keeps its own shape, like ice or wood",
+      "example": "When water freezes, it turns into a solid called ice.",
+      "emoji": "🧊",
+      "topic": "science"
+    },
+    {
+      "word": "liquid",
+      "meaning": "matter that flows and takes the shape of its container",
+      "example": "Juice is a liquid, so it fills the shape of the glass.",
+      "emoji": "🥤",
+      "topic": "science"
+    },
+    {
+      "word": "gas",
+      "meaning": "matter that spreads out to fill any space, like air or steam",
+      "example": "The balloon floated because it was filled with a light gas.",
+      "emoji": "🎈",
+      "topic": "science"
+    },
+    {
+      "word": "temperature",
+      "meaning": "how hot or cold something is, measured in degrees",
+      "example": "The temperature dropped below zero, so the pond froze.",
+      "emoji": "🌡️",
+      "topic": "science"
+    },
+    {
+      "word": "orbit",
+      "meaning": "the curved path one object takes as it circles another in space",
+      "example": "The Moon travels in an orbit around the Earth.",
+      "emoji": "🌍",
+      "topic": "science"
+    },
+    {
+      "word": "planet",
+      "meaning": "a large, round object in space that circles a star",
+      "example": "Earth is the third planet from the Sun.",
+      "emoji": "🪐",
+      "topic": "science"
+    },
+    {
+      "word": "friction",
+      "meaning": "the force that slows things down when two surfaces rub together",
+      "example": "Friction from the snow helped stop my sled at the bottom.",
+      "emoji": "🛷",
+      "topic": "science"
+    },
+    {
+      "word": "vibrate",
+      "meaning": "to shake back and forth very quickly, often making a sound",
+      "example": "The guitar strings vibrate when you pluck them.",
+      "emoji": "🎸",
+      "topic": "science"
+    },
+    {
+      "word": "germinate",
+      "meaning": "when a seed begins to sprout and grow into a plant",
+      "example": "The bean seeds germinated after a week in the damp soil.",
+      "emoji": "🌱",
+      "topic": "science"
+    },
+    {
+      "word": "pollinate",
+      "meaning": "to carry pollen between flowers so they can make seeds",
+      "example": "Bees pollinate the apple blossoms in the spring.",
+      "emoji": "🐝",
+      "topic": "science"
+    },
+    {
+      "word": "adapt",
+      "meaning": "to change in order to live well in a new place or situation",
+      "example": "Arctic foxes adapt to winter by growing thick white fur.",
+      "emoji": "🦊",
+      "topic": "science"
+    },
+    {
+      "word": "telescope",
+      "meaning": "a tool with lenses that makes faraway things look closer",
+      "example": "We used a telescope to look at the craters on the Moon.",
+      "emoji": "🔭",
+      "topic": "science"
+    },
+    {
+      "word": "hypothesis",
+      "meaning": "a smart guess that a scientist tests with an experiment",
+      "example": "My hypothesis is that the heavier ball will roll faster.",
+      "emoji": "🔬",
+      "topic": "science"
+    },
+    {
+      "word": "estimate",
+      "meaning": "to make a careful guess about an amount or size",
+      "example": "I estimate there are about fifty jelly beans in the jar.",
+      "emoji": "🫙",
+      "topic": "math"
+    },
+    {
+      "word": "symmetry",
+      "meaning": "when one half of a shape matches the other half exactly",
+      "example": "A butterfly’s wings show symmetry because both sides match.",
+      "emoji": "🦋",
+      "topic": "math"
+    },
+    {
+      "word": "fraction",
+      "meaning": "a number that shows part of a whole, like one half",
+      "example": "If I eat two of eight slices, I ate a fraction of the pizza.",
+      "emoji": "🍕",
+      "topic": "math"
+    },
+    {
+      "word": "multiply",
+      "meaning": "to add the same number many times quickly, like 3 times 4",
+      "example": "If you multiply 3 by 4, you get 12.",
+      "emoji": "✖️",
+      "topic": "math"
+    },
+    {
+      "word": "divide",
+      "meaning": "to split something into equal parts or groups",
+      "example": "We divided the twelve cookies equally among four friends.",
+      "emoji": "➗",
+      "topic": "math"
+    },
+    {
+      "word": "sum",
+      "meaning": "the answer you get when you add numbers together",
+      "example": "When you add 5 and 7, the sum is 12.",
+      "emoji": "➕",
+      "topic": "math"
+    },
+    {
+      "word": "difference",
+      "meaning": "the answer you get when you subtract one number from another",
+      "example": "The difference between 10 and 4 is 6.",
+      "emoji": "➖",
+      "topic": "math"
+    },
+    {
+      "word": "product",
+      "meaning": "the answer you get when you multiply numbers together",
+      "example": "When you multiply 2 and 5, the product is 10.",
+      "emoji": "✖️",
+      "topic": "math"
+    },
+    {
+      "word": "equal",
+      "meaning": "exactly the same in amount, size or value",
+      "example": "Both teams have an equal number of players today.",
+      "emoji": "🟰",
+      "topic": "math"
+    },
+    {
+      "word": "pattern",
+      "meaning": "something that repeats in a regular way, like red, blue, red, blue",
+      "example": "Can you guess what comes next in this pattern of shapes?",
+      "emoji": "🔁",
+      "topic": "math"
+    },
+    {
+      "word": "perimeter",
+      "meaning": "the total distance all the way around the edge of a shape",
+      "example": "We measured the perimeter of the garden to buy enough fence.",
+      "emoji": "📏",
+      "topic": "math"
+    },
+    {
+      "word": "area",
+      "meaning": "the amount of space inside the edges of a flat shape",
+      "example": "The area of the rug is big enough to cover the floor.",
+      "emoji": "🟩",
+      "topic": "math"
+    },
+    {
+      "word": "digit",
+      "meaning": "any one of the number symbols from 0 to 9",
+      "example": "The number 385 has three digits: 3, 8 and 5.",
+      "emoji": "🔢",
+      "topic": "math"
+    },
+    {
+      "word": "even",
+      "meaning": "a number that can be split into two equal groups",
+      "example": "Four is an even number because 2 plus 2 makes 4.",
+      "emoji": "",
+      "topic": "math"
+    },
+    {
+      "word": "odd",
+      "meaning": "a number that cannot be split into two equal groups",
+      "example": "Seven is an odd number because one is always left over.",
+      "emoji": "",
+      "topic": "math"
+    },
+    {
+      "word": "measure",
+      "meaning": "to find the size, length or amount of something using a tool",
+      "example": "We used a ruler to measure how long our pencils were.",
+      "emoji": "📏",
+      "topic": "math"
+    },
+    {
+      "word": "angle",
+      "meaning": "the space between two lines that meet at a point",
+      "example": "A square has four corners, and each one is a right angle.",
+      "emoji": "📐",
+      "topic": "math"
+    },
+    {
+      "word": "array",
+      "meaning": "a set of objects arranged in equal rows and columns",
+      "example": "The eggs in the carton make an array of two rows of six.",
+      "emoji": "🥚",
+      "topic": "math"
+    },
+    {
+      "word": "remainder",
+      "meaning": "the amount left over when a number cannot be divided evenly",
+      "example": "When you share 7 apples between 2 friends, the remainder is 1.",
+      "emoji": "🍏",
+      "topic": "math"
+    },
+    {
+      "word": "double",
+      "meaning": "to make something two times as big or as many",
+      "example": "If you double 6 marbles, you will have 12 marbles.",
+      "emoji": "",
+      "topic": "math"
+    },
+    {
+      "word": "half",
+      "meaning": "one of two equal parts that together make a whole",
+      "example": "I gave my sister half of my sandwich at lunch.",
+      "emoji": "🌗",
+      "topic": "math"
+    },
+    {
+      "word": "centimetre",
+      "meaning": "a small unit for measuring length; 100 make one metre",
+      "example": "My pinky fingernail is about one centimetre wide.",
+      "emoji": "📏",
+      "topic": "math"
+    },
+    {
+      "word": "litre",
+      "meaning": "a unit for measuring how much liquid something holds",
+      "example": "We bought a litre of milk for breakfast this morning.",
+      "emoji": "🥛",
+      "topic": "math"
+    },
+    {
+      "word": "graph",
+      "meaning": "a drawing that uses bars, lines or pictures to show information",
+      "example": "Our class made a graph of everyone’s favourite fruit.",
+      "emoji": "📊",
+      "topic": "math"
+    },
+    {
+      "word": "tally",
+      "meaning": "a quick way of counting using small lines in groups of five",
+      "example": "We kept a tally of the birds we saw at the feeder.",
+      "emoji": "✏️",
+      "topic": "math"
+    },
+    {
+      "word": "previous",
+      "meaning": "coming just before the one you are talking about",
+      "example": "I finished the previous chapter, so now I can start the next one.",
+      "emoji": "⏮️",
+      "topic": "time and order"
+    },
+    {
+      "word": "eventually",
+      "meaning": "in the end, after a long time or many tries",
+      "example": "After many tries, I eventually learned how to whistle.",
+      "emoji": "⌛",
+      "topic": "time and order"
+    },
+    {
+      "word": "finally",
+      "meaning": "at last, after waiting or working for a long time",
+      "example": "The bus finally arrived after twenty minutes of waiting.",
+      "emoji": "🏁",
+      "topic": "time and order"
+    },
+    {
+      "word": "meanwhile",
+      "meaning": "at the same time that something else is happening",
+      "example": "I set the table; meanwhile, Dad finished cooking the pasta.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "afterward",
+      "meaning": "at a later time, after something else has happened",
+      "example": "We went skating, and afterward we drank hot chocolate.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "immediately",
+      "meaning": "right away, at once, without waiting even a moment",
+      "example": "When the bell rang, we immediately lined up at the door.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "recently",
+      "meaning": "not long ago; in the last few days or weeks",
+      "example": "We recently moved to a new apartment near the park.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "frequently",
+      "meaning": "often, or happening many times over and over again",
+      "example": "We frequently visit the library on Saturday mornings.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "seldom",
+      "meaning": "not very often; only once in a while, hardly ever",
+      "example": "It seldom snows here in May, so we were surprised.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "occasionally",
+      "meaning": "sometimes, now and then, but not very often",
+      "example": "We occasionally eat pancakes for dinner as a special treat.",
+      "emoji": "🥞",
+      "topic": "time and order"
+    },
+    {
+      "word": "annual",
+      "meaning": "happening once every year, at about the same time",
+      "example": "Our school holds an annual spring concert in May.",
+      "emoji": "📅",
+      "topic": "time and order"
+    },
+    {
+      "word": "century",
+      "meaning": "a period of time that lasts one hundred years",
+      "example": "That old farmhouse was built more than a century ago.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "decade",
+      "meaning": "a period of time that lasts ten years",
+      "example": "My parents have lived in this town for a decade.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "fortnight",
+      "meaning": "a period of two weeks, or fourteen days in a row",
+      "example": "We will stay with our cousins for a fortnight this summer.",
+      "emoji": "🗓️",
+      "topic": "time and order"
+    },
+    {
+      "word": "dawn",
+      "meaning": "the time early in the morning when the sky starts to get light",
+      "example": "The rooster started crowing at dawn, just as the sky turned pink.",
+      "emoji": "🌅",
+      "topic": "time and order"
+    },
+    {
+      "word": "dusk",
+      "meaning": "the time in the evening when the sky is getting dark",
+      "example": "The fireflies came out at dusk to light up the field.",
+      "emoji": "🌆",
+      "topic": "time and order"
+    },
+    {
+      "word": "midnight",
+      "meaning": "twelve o’clock at night, in the middle of the night",
+      "example": "On New Year’s Eve, we stayed up until midnight.",
+      "emoji": "🕛",
+      "topic": "time and order"
+    },
+    {
+      "word": "schedule",
+      "meaning": "a plan that shows what will happen and when",
+      "example": "Our class schedule says we have gym right after lunch.",
+      "emoji": "🗓️",
+      "topic": "time and order"
+    },
+    {
+      "word": "sequence",
+      "meaning": "the order in which things happen, one after another",
+      "example": "Put the pictures in the right sequence to tell the story.",
+      "emoji": "🔢",
+      "topic": "time and order"
+    },
+    {
+      "word": "following",
+      "meaning": "coming next, right after something else in time or order",
+      "example": "We planted seeds on Monday and watered them the following day.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "temporary",
+      "meaning": "lasting only for a short time, not forever",
+      "example": "We used a temporary classroom while the gym was being painted.",
+      "emoji": "",
+      "topic": "time and order"
+    },
+    {
+      "word": "permanent",
+      "meaning": "lasting forever or for a very long time without changing",
+      "example": "Use a permanent marker so the label will not wash off.",
+      "emoji": "🖊️",
+      "topic": "time and order"
+    },
+    {
+      "word": "punctual",
+      "meaning": "arriving exactly on time, not early and not late",
+      "example": "Our coach is always punctual, so practice starts right on time.",
+      "emoji": "⏰",
+      "topic": "time and order"
+    },
+    {
+      "word": "calendar",
+      "meaning": "a chart showing the days, weeks and months of a year",
+      "example": "I circled my birthday on the kitchen calendar.",
+      "emoji": "📆",
+      "topic": "time and order"
+    },
+    {
+      "word": "future",
+      "meaning": "the time that has not happened yet; what comes later",
+      "example": "In the future, I would like to become an astronaut.",
+      "emoji": "🔮",
+      "topic": "time and order"
+    },
+    {
+      "word": "community",
+      "meaning": "a group of people who live, work or play in the same area",
+      "example": "Our community planted a big garden behind the library.",
+      "emoji": "🏘️",
+      "topic": "people and places"
+    },
+    {
+      "word": "citizen",
+      "meaning": "a person who belongs to a country and has rights there",
+      "example": "Every citizen of Canada can help keep our parks clean.",
+      "emoji": "🧑‍🤝‍🧑",
+      "topic": "people and places"
+    },
+    {
+      "word": "neighbour",
+      "meaning": "a person who lives next to you or near you",
+      "example": "Our neighbour waters our plants when we go away.",
+      "emoji": "🏡",
+      "topic": "people and places"
+    },
+    {
+      "word": "volunteer",
+      "meaning": "a person who helps others for free, without being paid",
+      "example": "My mom is a volunteer who reads to kids at the library.",
+      "emoji": "🙋‍♀️",
+      "topic": "people and places"
+    },
+    {
+      "word": "librarian",
+      "meaning": "a person who takes care of a library and helps people find books",
+      "example": "The librarian helped me find a book about volcanoes.",
+      "emoji": "📚",
+      "topic": "people and places"
+    },
+    {
+      "word": "mayor",
+      "meaning": "the leader of a town or city government",
+      "example": "The mayor cut the ribbon to open the new playground.",
+      "emoji": "🏛️",
+      "topic": "people and places"
+    },
+    {
+      "word": "architect",
+      "meaning": "a person who designs buildings and draws plans for them",
+      "example": "The architect drew plans for a school with a rooftop garden.",
+      "emoji": "📐",
+      "topic": "people and places"
+    },
+    {
+      "word": "veterinarian",
+      "meaning": "an animal doctor who helps pets and other animals stay healthy",
+      "example": "We took our cat to the veterinarian for her checkup.",
+      "emoji": "🩺",
+      "topic": "people and places"
+    },
+    {
+      "word": "engineer",
+      "meaning": "a person who designs and builds things like bridges, machines or roads",
+      "example": "An engineer designed the bridge that crosses the river.",
+      "emoji": "🌉",
+      "topic": "people and places"
+    },
+    {
+      "word": "author",
+      "meaning": "a person who writes books, stories or articles",
+      "example": "The author signed my copy of her new book.",
+      "emoji": "✍️",
+      "topic": "people and places"
+    },
+    {
+      "word": "illustrator",
+      "meaning": "an artist who draws or paints the pictures for books",
+      "example": "The illustrator painted bright pictures of foxes for the story.",
+      "emoji": "🎨",
+      "topic": "people and places"
+    },
+    {
+      "word": "coach",
+      "meaning": "a person who trains and teaches a sports team or player",
+      "example": "Our soccer coach taught us how to pass the ball.",
+      "emoji": "📣",
+      "topic": "people and places"
+    },
+    {
+      "word": "firefighter",
+      "meaning": "a person whose job is to put out fires and keep people safe",
+      "example": "A firefighter visited our class to teach us about safety.",
+      "emoji": "🧑‍🚒",
+      "topic": "people and places"
+    },
+    {
+      "word": "village",
+      "meaning": "a small group of homes and buildings in the countryside",
+      "example": "My grandparents live in a quiet village by the sea.",
+      "emoji": "🏘️",
+      "topic": "people and places"
+    },
+    {
+      "word": "capital",
+      "meaning": "the city where a country’s or province’s government meets",
+      "example": "Ottawa is the capital of Canada, and Toronto is Ontario’s capital.",
+      "emoji": "🏛️",
+      "topic": "people and places"
+    },
+    {
+      "word": "country",
+      "meaning": "a land with its own borders, government and people",
+      "example": "Canada is the second largest country in the world.",
+      "emoji": "🗺️",
+      "topic": "people and places"
+    },
+    {
+      "word": "continent",
+      "meaning": "one of the seven huge areas of land on Earth",
+      "example": "Canada is part of the continent of North America.",
+      "emoji": "🌎",
+      "topic": "people and places"
+    },
+    {
+      "word": "island",
+      "meaning": "a piece of land with water all around it",
+      "example": "Prince Edward Island is the smallest province in Canada.",
+      "emoji": "🏝️",
+      "topic": "people and places"
+    },
+    {
+      "word": "harbour",
+      "meaning": "a sheltered area of water where boats and ships can stay safely",
+      "example": "The fishing boats rested in the harbour for the night.",
+      "emoji": "⚓",
+      "topic": "people and places"
+    },
+    {
+      "word": "museum",
+      "meaning": "a building where interesting objects from art, history or science are shown",
+      "example": "At the museum, we saw dinosaur skeletons and old canoes.",
+      "emoji": "🏛️",
+      "topic": "people and places"
+    },
+    {
+      "word": "factory",
+      "meaning": "a building where people and machines make things in large amounts",
+      "example": "We toured a factory where they make chocolate bars.",
+      "emoji": "🏭",
+      "topic": "people and places"
+    },
+    {
+      "word": "market",
+      "meaning": "a place where people buy and sell food and other goods",
+      "example": "We bought fresh corn and peaches at the farmers’ market.",
+      "emoji": "🧺",
+      "topic": "people and places"
+    },
+    {
+      "word": "stadium",
+      "meaning": "a large place with rows of seats around a field for sports",
+      "example": "Thousands of fans cheered in the stadium when our team scored.",
+      "emoji": "🏟️",
+      "topic": "people and places"
+    },
+    {
+      "word": "bakery",
+      "meaning": "a shop where bread, cakes and other treats are baked and sold",
+      "example": "The bakery on our street smells like warm cinnamon buns.",
+      "emoji": "🥐",
+      "topic": "people and places"
+    },
+    {
+      "word": "audience",
+      "meaning": "the group of people who watch or listen to a show",
+      "example": "The audience clapped loudly at the end of the school play.",
+      "emoji": "👏",
+      "topic": "people and places"
+    },
+    {
+      "word": "whispered",
+      "meaning": "said something in a very soft, quiet voice (another word for said)",
+      "example": "She whispered the secret so nobody else could hear it.",
+      "emoji": "🤫",
+      "topic": "synonyms"
+    },
+    {
+      "word": "exclaimed",
+      "meaning": "said something suddenly and loudly, with strong feeling (another word for said)",
+      "example": "Maya exclaimed with joy when she saw the double rainbow.",
+      "emoji": "🗣️",
+      "topic": "synonyms"
+    },
+    {
+      "word": "muttered",
+      "meaning": "said something quietly and unclearly, often while grumbling (another word for said)",
+      "example": "He muttered something about homework as he climbed the stairs.",
+      "emoji": "",
+      "topic": "synonyms"
+    },
+    {
+      "word": "replied",
+      "meaning": "said something as an answer (another word for answered)",
+      "example": "When the teacher asked a question, Liam replied right away.",
+      "emoji": "💬",
+      "topic": "synonyms"
+    },
+    {
+      "word": "shouted",
+      "meaning": "said something very loudly (another word for yelled or called out)",
+      "example": "The coach shouted instructions from across the field.",
+      "emoji": "📣",
+      "topic": "synonyms"
+    },
+    {
+      "word": "gigantic",
+      "meaning": "extremely big, like a giant (a stronger word for big)",
+      "example": "A gigantic pumpkin won first prize at the fall fair.",
+      "emoji": "🎃",
+      "topic": "synonyms"
+    },
+    {
+      "word": "massive",
+      "meaning": "very large, heavy and solid (another word for big)",
+      "example": "A massive rock blocked the path, so we walked around it.",
+      "emoji": "🪨",
+      "topic": "synonyms"
+    },
+    {
+      "word": "miniature",
+      "meaning": "a very small copy of something (another word for small)",
+      "example": "My sister built a miniature house for her toy mice.",
+      "emoji": "🏠",
+      "topic": "synonyms"
+    },
+    {
+      "word": "sprinted",
+      "meaning": "ran as fast as possible for a short distance (another word for ran)",
+      "example": "I sprinted to the finish line and won the race.",
+      "emoji": "🏃‍♀️",
+      "topic": "synonyms"
+    },
+    {
+      "word": "dashed",
+      "meaning": "ran or moved somewhere very quickly (another word for ran)",
+      "example": "We dashed inside when the rain started to pour.",
+      "emoji": "💨",
+      "topic": "synonyms"
+    },
+    {
+      "word": "gazed",
+      "meaning": "looked at something steadily for a long time (another word for looked)",
+      "example": "We lay on the grass and gazed at the stars.",
+      "emoji": "🌟",
+      "topic": "synonyms"
+    },
+    {
+      "word": "glanced",
+      "meaning": "looked at something quickly, just for a moment (another word for looked)",
+      "example": "She glanced at the clock to see if recess was soon.",
+      "emoji": "👀",
+      "topic": "synonyms"
+    },
+    {
+      "word": "peered",
+      "meaning": "looked closely and carefully, as if trying to see better (another word for looked)",
+      "example": "I peered through the fence to see the new puppies.",
+      "emoji": "🔎",
+      "topic": "synonyms"
+    },
+    {
+      "word": "strolled",
+      "meaning": "walked slowly and calmly, just for pleasure (another word for walked)",
+      "example": "We strolled along the boardwalk, eating ice cream cones.",
+      "emoji": "🚶‍♀️",
+      "topic": "synonyms"
+    },
+    {
+      "word": "wandered",
+      "meaning": "walked around slowly without going anywhere in particular (another word for walked)",
+      "example": "We wandered through the garden looking at all the flowers.",
+      "emoji": "🌷",
+      "topic": "synonyms"
+    },
+    {
+      "word": "giggled",
+      "meaning": "laughed in a light, silly way (another word for laughed)",
+      "example": "The kids giggled at the puppy chasing its own tail.",
+      "emoji": "🤭",
+      "topic": "synonyms"
+    },
+    {
+      "word": "chuckled",
+      "meaning": "laughed quietly, softly and happily to yourself (another word for laughed)",
+      "example": "Grandpa chuckled when I told him my knock-knock joke.",
+      "emoji": "😄",
+      "topic": "synonyms"
+    },
+    {
+      "word": "terrific",
+      "meaning": "extremely good, wonderful or exciting (a stronger word for good)",
+      "example": "We had a terrific time at the science centre.",
+      "emoji": "🌟",
+      "topic": "synonyms"
+    },
+    {
+      "word": "marvellous",
+      "meaning": "wonderful and amazing in a way that makes you smile (another word for great)",
+      "example": "The fireworks over the river on Canada Day were marvellous.",
+      "emoji": "🎆",
+      "topic": "synonyms"
+    },
+    {
+      "word": "scrumptious",
+      "meaning": "extremely tasty and delicious (a fun word for tasty)",
+      "example": "Grandma’s apple pie is the most scrumptious dessert ever.",
+      "emoji": "🥧",
+      "topic": "synonyms"
+    },
+    {
+      "word": "scorching",
+      "meaning": "extremely hot, like the burning summer sun (another word for hot)",
+      "example": "On the scorching afternoon, we cooled off in the sprinkler.",
+      "emoji": "🥵",
+      "topic": "synonyms"
+    },
+    {
+      "word": "frigid",
+      "meaning": "extremely cold, almost freezing (another word for very cold)",
+      "example": "The frigid wind made our cheeks turn bright red.",
+      "emoji": "🥶",
+      "topic": "synonyms"
+    },
+    {
+      "word": "swift",
+      "meaning": "moving very fast and smoothly (another word for fast)",
+      "example": "The swift fox raced across the snowy field.",
+      "emoji": "🦊",
+      "topic": "synonyms"
+    },
+    {
+      "word": "sluggish",
+      "meaning": "moving very slowly, with little energy (another word for slow)",
+      "example": "I felt sluggish after staying up too late.",
+      "emoji": "🐌",
+      "topic": "synonyms"
+    },
+    {
+      "word": "exhausted",
+      "meaning": "extremely tired, with no energy left (a stronger word for tired)",
+      "example": "After the long hike, we were exhausted and fell asleep quickly.",
+      "emoji": "😴",
+      "topic": "synonyms"
+    },
+    {
+      "word": "predict",
+      "meaning": "to say what you think will happen before it happens",
+      "example": "I predict the main character will find the missing key.",
+      "emoji": "🔮",
+      "topic": "thinking"
+    },
+    {
+      "word": "compare",
+      "meaning": "to look at how two or more things are alike or different",
+      "example": "Let’s compare the two maps to see which trail is shorter.",
+      "emoji": "⚖️",
+      "topic": "thinking"
+    },
+    {
+      "word": "contrast",
+      "meaning": "to show how two things are different from each other",
+      "example": "Contrast a frog and a toad by listing their differences.",
+      "emoji": "",
+      "topic": "thinking"
+    },
+    {
+      "word": "conclude",
+      "meaning": "to decide something is true after thinking about the facts",
+      "example": "From the wet streets, we can conclude that it rained overnight.",
+      "emoji": "🧠",
+      "topic": "thinking"
+    },
+    {
+      "word": "decide",
+      "meaning": "to make up your mind and choose what to do",
+      "example": "We decided to build a snow fort instead of a snowman.",
+      "emoji": "🤔",
+      "topic": "thinking"
+    },
+    {
+      "word": "imagine",
+      "meaning": "to picture something in your mind that is not really there",
+      "example": "Imagine you could fly over the city like a bird.",
+      "emoji": "💭",
+      "topic": "thinking"
+    },
+    {
+      "word": "wonder",
+      "meaning": "to think about something with curiosity and ask yourself questions",
+      "example": "I wonder how far away the stars really are.",
+      "emoji": "✨",
+      "topic": "thinking"
+    },
+    {
+      "word": "recall",
+      "meaning": "to bring something back into your mind; to remember",
+      "example": "Can you recall the name of the girl in the story?",
+      "emoji": "💭",
+      "topic": "thinking"
+    },
+    {
+      "word": "solve",
+      "meaning": "to find the answer to a problem or puzzle",
+      "example": "It took us ten minutes to solve the tricky riddle.",
+      "emoji": "🧩",
+      "topic": "thinking"
+    },
+    {
+      "word": "reason",
+      "meaning": "to think carefully and clearly to figure something out",
+      "example": "Detectives reason step by step to find out what happened.",
+      "emoji": "🕵️",
+      "topic": "thinking"
+    },
+    {
+      "word": "evidence",
+      "meaning": "facts or clues that help show something is true",
+      "example": "Muddy paw prints were evidence that the dog had come inside.",
+      "emoji": "🔍",
+      "topic": "thinking"
+    },
+    {
+      "word": "opinion",
+      "meaning": "what a person thinks or believes, which others may not share",
+      "example": "In my opinion, chocolate ice cream is the best flavour.",
+      "emoji": "💬",
+      "topic": "thinking"
+    },
+    {
+      "word": "fact",
+      "meaning": "something that is true and can be proven",
+      "example": "It is a fact that water freezes at zero degrees Celsius.",
+      "emoji": "✅",
+      "topic": "thinking"
+    },
+    {
+      "word": "infer",
+      "meaning": "to figure something out from clues, even if no one says it",
+      "example": "From her smile, I could infer that she liked the present.",
+      "emoji": "💡",
+      "topic": "thinking"
+    },
+    {
+      "word": "explain",
+      "meaning": "to make something clear so that others can understand it",
+      "example": "Can you explain how you got that answer?",
+      "emoji": "🗣️",
+      "topic": "thinking"
+    },
+    {
+      "word": "summarize",
+      "meaning": "to tell the most important parts in just a few words",
+      "example": "Summarize the story in three sentences for your partner.",
+      "emoji": "📝",
+      "topic": "thinking"
+    },
+    {
+      "word": "classify",
+      "meaning": "to sort things into groups by what they have in common",
+      "example": "We classified the rocks by colour, size and shape.",
+      "emoji": "🗂️",
+      "topic": "thinking"
+    },
+    {
+      "word": "organize",
+      "meaning": "to arrange things in a neat, sensible order",
+      "example": "I organized my markers by colour in a box.",
+      "emoji": "🗃️",
+      "topic": "thinking"
+    },
+    {
+      "word": "consider",
+      "meaning": "to think carefully about something before making a choice",
+      "example": "Consider both choices before you decide which club to join.",
+      "emoji": "",
+      "topic": "thinking"
+    },
+    {
+      "word": "investigate",
+      "meaning": "to search carefully for facts to find out the truth",
+      "example": "The class investigated why the plant by the window grew taller.",
+      "emoji": "🕵️",
+      "topic": "thinking"
+    },
+    {
+      "word": "notice",
+      "meaning": "to see, hear or become aware of something",
+      "example": "Did you notice the new painting in the hallway?",
+      "emoji": "👀",
+      "topic": "thinking"
+    },
+    {
+      "word": "realize",
+      "meaning": "to suddenly understand or become aware of something",
+      "example": "I realized I had my shoes on the wrong feet.",
+      "emoji": "💡",
+      "topic": "thinking"
+    },
+    {
+      "word": "memorize",
+      "meaning": "to learn something so well that you can remember it exactly",
+      "example": "I memorized all the words to our national anthem.",
+      "emoji": "🧠",
+      "topic": "thinking"
+    },
+    {
+      "word": "suppose",
+      "meaning": "to think something is probably true, or to imagine it might be",
+      "example": "I suppose we should bring umbrellas because the sky looks grey.",
+      "emoji": "",
+      "topic": "thinking"
+    },
+    {
+      "word": "strategy",
+      "meaning": "a careful plan for reaching a goal or winning a game",
+      "example": "Our strategy was to pass the ball to the open player.",
+      "emoji": "♟️",
+      "topic": "thinking"
+    },
+    {
+      "word": "meadow",
+      "meaning": "an open field covered with tall grass and wildflowers",
+      "example": "Butterflies fluttered over the meadow full of daisies.",
+      "emoji": "🌼",
+      "topic": "nature"
+    },
+    {
+      "word": "canyon",
+      "meaning": "a deep, narrow valley with steep rocky sides, often carved by a river",
+      "example": "We could hear our echo bounce off the canyon walls.",
+      "emoji": "🏜️",
+      "topic": "nature"
+    },
+    {
+      "word": "valley",
+      "meaning": "a low area of land between hills or mountains",
+      "example": "A river winds through the green valley below the mountains.",
+      "emoji": "🏞️",
+      "topic": "nature"
+    },
+    {
+      "word": "glacier",
+      "meaning": "a huge, slow-moving river of ice found in cold mountains",
+      "example": "Glaciers move so slowly that you cannot see them change.",
+      "emoji": "🏔️",
+      "topic": "nature"
+    },
+    {
+      "word": "waterfall",
+      "meaning": "a place where a river or stream falls over a cliff or rocks",
+      "example": "Niagara Falls is a famous waterfall between Ontario and New York.",
+      "emoji": "💦",
+      "topic": "nature"
+    },
+    {
+      "word": "stream",
+      "meaning": "a small, narrow river of water that keeps moving",
+      "example": "We hopped across the stones in the bubbling stream.",
+      "emoji": "🏞️",
+      "topic": "nature"
+    },
+    {
+      "word": "pond",
+      "meaning": "a small, still body of water, smaller than a lake",
+      "example": "Tadpoles swim in the pond behind our school.",
+      "emoji": "🦆",
+      "topic": "nature"
+    },
+    {
+      "word": "shore",
+      "meaning": "the land along the edge of a lake, river or ocean",
+      "example": "We collected smooth stones along the shore of Lake Huron.",
+      "emoji": "🏖️",
+      "topic": "nature"
+    },
+    {
+      "word": "tide",
+      "meaning": "the rising and falling of the ocean’s water, about twice a day",
+      "example": "When the tide went out, we found crabs in the rock pools.",
+      "emoji": "🌊",
+      "topic": "nature"
+    },
+    {
+      "word": "boulder",
+      "meaning": "a very large rock, much too heavy to lift",
+      "example": "We sat on a giant boulder to eat our picnic lunch.",
+      "emoji": "🪨",
+      "topic": "nature"
+    },
+    {
+      "word": "pebble",
+      "meaning": "a small, smooth stone, often found near water",
+      "example": "I skipped a flat pebble across the lake four times.",
+      "emoji": "🪨",
+      "topic": "nature"
+    },
+    {
+      "word": "seedling",
+      "meaning": "a very young plant that has just sprouted from a seed",
+      "example": "We moved the tomato seedlings into bigger pots.",
+      "emoji": "🌱",
+      "topic": "nature"
+    },
+    {
+      "word": "blossom",
+      "meaning": "a flower on a tree or bush, especially one that will become fruit",
+      "example": "Pink cherry blossoms covered the trees in the park.",
+      "emoji": "🌸",
+      "topic": "nature"
+    },
+    {
+      "word": "burrow",
+      "meaning": "a hole or tunnel in the ground that an animal digs to live in",
+      "example": "The rabbit disappeared into its burrow under the hedge.",
+      "emoji": "🐇",
+      "topic": "nature"
+    },
+    {
+      "word": "hibernate",
+      "meaning": "to spend the winter in a long, deep sleep",
+      "example": "Groundhogs hibernate in their burrows until spring arrives.",
+      "emoji": "🐻",
+      "topic": "nature"
+    },
+    {
+      "word": "migrate",
+      "meaning": "to move from one place to another when the seasons change",
+      "example": "Canada geese migrate south every fall to find warmer weather.",
+      "emoji": "🪿",
+      "topic": "nature"
+    },
+    {
+      "word": "evergreen",
+      "meaning": "a tree or plant that keeps its green leaves all year",
+      "example": "Pine and spruce are evergreen trees that stay green all winter.",
+      "emoji": "🌲",
+      "topic": "nature"
+    },
+    {
+      "word": "deciduous",
+      "meaning": "describing trees that lose all their leaves every fall",
+      "example": "Maple trees are deciduous, so their leaves drop in autumn.",
+      "emoji": "🍁",
+      "topic": "nature"
+    },
+    {
+      "word": "wildflower",
+      "meaning": "a flower that grows naturally without being planted by people",
+      "example": "We spotted purple wildflowers growing beside the hiking trail.",
+      "emoji": "🌷",
+      "topic": "nature"
+    },
+    {
+      "word": "horizon",
+      "meaning": "the line far away where the land or sea seems to meet the sky",
+      "example": "We watched the sun sink below the horizon over the lake.",
+      "emoji": "🌄",
+      "topic": "nature"
+    },
+    {
+      "word": "breeze",
+      "meaning": "a light, gentle wind that feels cool and pleasant",
+      "example": "A cool breeze blew in from the lake on the hot day.",
+      "emoji": "🍃",
+      "topic": "nature"
+    },
+    {
+      "word": "dew",
+      "meaning": "tiny drops of water that form on grass overnight",
+      "example": "In the morning, the grass sparkled with fresh dew.",
+      "emoji": "💧",
+      "topic": "nature"
+    },
+    {
+      "word": "moss",
+      "meaning": "a soft, green plant that grows in damp, shady places",
+      "example": "Soft green moss covered the rocks along the creek.",
+      "emoji": "🌿",
+      "topic": "nature"
+    },
+    {
+      "word": "marsh",
+      "meaning": "low, wet land where tall grasses and reeds grow",
+      "example": "Red-winged blackbirds sing among the cattails in the marsh.",
+      "emoji": "",
+      "topic": "nature"
+    },
+    {
+      "word": "canopy",
+      "meaning": "the top layer of a forest, made of leafy branches",
+      "example": "Monkeys swing through the rainforest canopy high above the ground.",
+      "emoji": "🌳",
+      "topic": "nature"
+    },
+    {
+      "word": "skeleton",
+      "meaning": "the frame of bones inside your body that holds you up",
+      "example": "Your skeleton has more than two hundred bones.",
+      "emoji": "🦴",
+      "topic": "body and health"
+    },
+    {
+      "word": "muscle",
+      "meaning": "a part of your body that tightens and relaxes to help you move",
+      "example": "Riding my bike makes the muscles in my legs stronger.",
+      "emoji": "💪",
+      "topic": "body and health"
+    },
+    {
+      "word": "heart",
+      "meaning": "the organ in your chest that pumps blood around your body",
+      "example": "Your heart beats faster when you run around the gym.",
+      "emoji": "❤️",
+      "topic": "body and health"
+    },
+    {
+      "word": "lungs",
+      "meaning": "two organs in your chest that fill with air when you breathe",
+      "example": "Your lungs fill with air when you take a deep breath.",
+      "emoji": "🫁",
+      "topic": "body and health"
+    },
+    {
+      "word": "brain",
+      "meaning": "the organ in your head that controls thinking, moving and feeling",
+      "example": "Your brain helps you solve puzzles and remember things.",
+      "emoji": "🧠",
+      "topic": "body and health"
+    },
+    {
+      "word": "stomach",
+      "meaning": "the organ that breaks down the food you swallow",
+      "example": "My stomach growled because it was almost lunchtime.",
+      "emoji": "",
+      "topic": "body and health"
+    },
+    {
+      "word": "spine",
+      "meaning": "the long row of bones down the middle of your back",
+      "example": "Sitting up straight is good for your spine.",
+      "emoji": "🦴",
+      "topic": "body and health"
+    },
+    {
+      "word": "joint",
+      "meaning": "a place in your body where two bones meet and bend",
+      "example": "Your knee is a joint that lets your leg bend.",
+      "emoji": "🦵",
+      "topic": "body and health"
+    },
+    {
+      "word": "pulse",
+      "meaning": "the beat you can feel in your wrist each time your heart pumps",
+      "example": "After jumping rope, I counted my pulse for ten seconds.",
+      "emoji": "💓",
+      "topic": "body and health"
+    },
+    {
+      "word": "senses",
+      "meaning": "the five ways your body notices the world: sight, hearing, smell, taste and touch",
+      "example": "We used all five senses to explore the orange.",
+      "emoji": "👃",
+      "topic": "body and health"
+    },
+    {
+      "word": "vision",
+      "meaning": "your ability to see things; another word for eyesight",
+      "example": "The eye doctor said my vision is perfect.",
+      "emoji": "👓",
+      "topic": "body and health"
+    },
+    {
+      "word": "breathe",
+      "meaning": "to take air into your lungs and let it out again",
+      "example": "Breathe in slowly through your nose to feel calm.",
+      "emoji": "🌬️",
+      "topic": "body and health"
+    },
+    {
+      "word": "digest",
+      "meaning": "to break down food in your body so it can use it",
+      "example": "Your body needs time to digest a big meal.",
+      "emoji": "",
+      "topic": "body and health"
+    },
+    {
+      "word": "nutrition",
+      "meaning": "the food your body takes in to grow and stay healthy",
+      "example": "Good nutrition gives you energy to learn and play.",
+      "emoji": "🥗",
+      "topic": "body and health"
+    },
+    {
+      "word": "nutritious",
+      "meaning": "full of the good things your body needs to grow strong",
+      "example": "Carrots, apples and yogurt make a nutritious after-school snack.",
+      "emoji": "🥕",
+      "topic": "body and health"
+    },
+    {
+      "word": "vitamin",
+      "meaning": "a natural substance in food that helps your body stay healthy",
+      "example": "Oranges have lots of vitamin C to help keep you healthy.",
+      "emoji": "🍊",
+      "topic": "body and health"
+    },
+    {
+      "word": "protein",
+      "meaning": "a nutrient in foods like eggs, beans and fish that builds muscles",
+      "example": "Beans, eggs and fish are all good sources of protein.",
+      "emoji": "🥚",
+      "topic": "body and health"
+    },
+    {
+      "word": "exercise",
+      "meaning": "moving your body in active ways to keep it strong and healthy",
+      "example": "We get exercise every day by walking to school.",
+      "emoji": "🏃",
+      "topic": "body and health"
+    },
+    {
+      "word": "fitness",
+      "meaning": "how strong, healthy and active your body is",
+      "example": "Swimming every week is a fun way to improve your fitness.",
+      "emoji": "🏊",
+      "topic": "body and health"
+    },
+    {
+      "word": "flexible",
+      "meaning": "able to bend and stretch easily without breaking or getting hurt",
+      "example": "Gymnasts are very flexible and can touch their toes easily.",
+      "emoji": "🤸",
+      "topic": "body and health"
+    },
+    {
+      "word": "stamina",
+      "meaning": "the energy to keep doing something active for a long time",
+      "example": "Running laps every day helped build my stamina for soccer.",
+      "emoji": "🔋",
+      "topic": "body and health"
+    },
+    {
+      "word": "hygiene",
+      "meaning": "keeping your body clean to stay healthy and stop germs spreading",
+      "example": "Washing your hands before meals is part of good hygiene.",
+      "emoji": "🧼",
+      "topic": "body and health"
+    },
+    {
+      "word": "posture",
+      "meaning": "the way you hold your body when you sit or stand",
+      "example": "Good posture means sitting tall with your feet flat on the floor.",
+      "emoji": "🪑",
+      "topic": "body and health"
+    },
+    {
+      "word": "germs",
+      "meaning": "tiny living things, too small to see, that can make you sick",
+      "example": "Sneeze into your elbow so you do not spread germs.",
+      "emoji": "🦠",
+      "topic": "body and health"
+    },
+    {
+      "word": "dentist",
+      "meaning": "a doctor who takes care of your teeth and gums",
+      "example": "The dentist said I do a great job brushing my teeth.",
+      "emoji": "🦷",
+      "topic": "body and health"
+    },
+    {
+      "word": "province",
+      "meaning": "one of the ten large areas that make up Canada",
+      "example": "Ontario is the province with the most people in Canada.",
+      "emoji": "🗺️",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "territory",
+      "meaning": "one of Canada’s three northern regions, like Nunavut or Yukon",
+      "example": "Yukon is a territory famous for its mountains and northern lights.",
+      "emoji": "🏔️",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "Ottawa",
+      "meaning": "the capital city of Canada, where Parliament meets",
+      "example": "We visited Parliament Hill when our family went to Ottawa.",
+      "emoji": "🏛️",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "bilingual",
+      "meaning": "able to speak two languages, such as English and French, well",
+      "example": "Canada has two official languages, so many Canadians are bilingual.",
+      "emoji": "🗣️",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "anthem",
+      "meaning": "a special song that honours a country, sung at big events",
+      "example": "We stand and sing our national anthem, O Canada, every morning.",
+      "emoji": "🎶",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "maple",
+      "meaning": "a tree known for its pointed leaves and sweet sap used for syrup",
+      "example": "The red maple leaf is on the flag of Canada.",
+      "emoji": "🍁",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "beaver",
+      "meaning": "a large furry animal with a flat tail that builds dams in rivers",
+      "example": "The beaver is one of Canada’s national symbols.",
+      "emoji": "🦫",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "loon",
+      "meaning": "a black-and-white water bird famous for its long, wavy call",
+      "example": "We heard a loon calling across the lake at sunset.",
+      "emoji": "🐦",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "loonie",
+      "meaning": "Canada’s one-dollar coin, which has a loon on it",
+      "example": "I saved a loonie from my allowance every week.",
+      "emoji": "🪙",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "toonie",
+      "meaning": "Canada’s two-dollar coin, which has a polar bear on it",
+      "example": "I used a toonie to buy a snack at the fair.",
+      "emoji": "🪙",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "hockey",
+      "meaning": "a game played on ice where players use sticks to shoot a puck",
+      "example": "We play hockey on the outdoor rink every Saturday.",
+      "emoji": "🏒",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "curling",
+      "meaning": "a winter sport where players slide heavy stones toward a target on ice",
+      "example": "In curling, players sweep the ice to help the stone glide.",
+      "emoji": "🥌",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "toboggan",
+      "meaning": "a long, flat sled for sliding down snowy hills",
+      "example": "Five of us squeezed onto the toboggan and zoomed down the hill.",
+      "emoji": "🛷",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "snowshoe",
+      "meaning": "a wide, flat frame worn on your boot for walking on deep snow",
+      "example": "We wore snowshoes to hike through the deep snow in the woods.",
+      "emoji": "🥾",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "poutine",
+      "meaning": "a Canadian dish of french fries topped with cheese curds and gravy",
+      "example": "We ate a big plate of poutine at the winter carnival.",
+      "emoji": "🍟",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "cottage",
+      "meaning": "a small house, often near a lake, used for holidays",
+      "example": "Every summer, we swim and fish at our cottage up north.",
+      "emoji": "🏡",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "portage",
+      "meaning": "carrying a canoe over land from one lake or river to another",
+      "example": "We had to portage our canoe around the rapids.",
+      "emoji": "🛶",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "tundra",
+      "meaning": "a cold, flat, treeless land in the far north",
+      "example": "Caribou travel across the tundra looking for moss and lichen to eat.",
+      "emoji": "❄️",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "prairie",
+      "meaning": "a large area of flat, grassy land with few trees",
+      "example": "Golden wheat fields stretch for kilometres across the Canadian prairie.",
+      "emoji": "🌾",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "Arctic",
+      "meaning": "the very cold region around the North Pole, at the top of the world",
+      "example": "Polar bears and narwhals live in the Canadian Arctic.",
+      "emoji": "🐻‍❄️",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "inuksuk",
+      "meaning": "a stone figure built by Inuit people as a guide or marker",
+      "example": "The inuksuk on the hill helped travellers find their way.",
+      "emoji": "🪨",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "Mountie",
+      "meaning": "a member of the Royal Canadian Mounted Police, Canada’s national police force",
+      "example": "A Mountie in a red uniform rode a horse in the parade.",
+      "emoji": "🐎",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "Thanksgiving",
+      "meaning": "a fall holiday in October when families share a meal and give thanks",
+      "example": "On Thanksgiving, we ate turkey and pumpkin pie with our cousins.",
+      "emoji": "🦃",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "sugar shack",
+      "meaning": "a cabin where maple sap is boiled into syrup in early spring",
+      "example": "At the sugar shack, we poured hot maple syrup on snow to make taffy.",
+      "emoji": "🍁",
+      "topic": "Canadian life"
+    },
+    {
+      "word": "parka",
+      "meaning": "a long, very warm winter coat with a hood",
+      "example": "Zip up your parka before we go outside to build a snowman.",
+      "emoji": "🧥",
+      "topic": "Canadian life"
+    }
+  ]
+}

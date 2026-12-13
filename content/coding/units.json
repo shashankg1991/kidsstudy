@@ -1,0 +1,86 @@
+[
+ {
+  "id": "k-seq",
+  "track": "k",
+  "title": "First steps",
+  "emoji": "👣",
+  "concept": "<p>Robo does <b>one step for each arrow</b>.</p><p>We do steps in order, like brushing teeth: get the brush, add toothpaste, brush!</p><p>Put the arrows in order to help Robo reach the flag.</p>"
+ },
+ {
+  "id": "k-path",
+  "track": "k",
+  "title": "Longer paths",
+  "emoji": "🧭",
+  "concept": "<p>Robo can't walk through <b>walls</b>.</p><p>When a wall is in the way, go <b>around</b> it, like walking around a puddle.</p>"
+ },
+ {
+  "id": "k-stars",
+  "track": "k",
+  "title": "Collect the stars",
+  "emoji": "⭐",
+  "concept": "<p>Robo must pick up <b>every star</b> before the flag counts.</p><p>Plan a path that walks over all the stars first!</p>"
+ },
+ {
+  "id": "k-debug",
+  "track": "k",
+  "title": "Fix the robot",
+  "emoji": "🔧",
+  "concept": "<p>Oops! These arrows have a <b>mistake</b>.</p><p>Press Go and watch where Robo goes wrong. Then fix that one arrow. Finding mistakes is called <b>debugging</b>.</p>"
+ },
+ {
+  "id": "k-repeat",
+  "track": "k",
+  "title": "Do it again",
+  "emoji": "🔁",
+  "concept": "<p>\"Clap 3 times\" is shorter than \"clap, clap, clap\".</p><p>A <b>repeat</b> block does the arrows inside it again and again. Put one arrow inside and choose how many times!</p>"
+ },
+ {
+  "id": "g3-seq",
+  "track": "g3",
+  "title": "Forward and turn",
+  "emoji": "🤖",
+  "concept": "<p>Now Robo has a <b>front</b>. <b>forward</b> moves one square the way Robo is facing. <b>turn left</b> and <b>turn right</b> spin Robo on the spot without moving.</p><p>A program is a <b>sequence</b>: steps done in order, like a recipe. If the order is wrong, the result is wrong!</p><p>Tip: pretend you are Robo. Which way is your nose pointing?</p>"
+ },
+ {
+  "id": "g3-debug",
+  "track": "g3",
+  "title": "Debugging",
+  "emoji": "🐞",
+  "concept": "<p>Every coder makes mistakes. Finding and fixing them is called <b>debugging</b>.</p><ul><li>Run the program and watch <b>where</b> Robo goes wrong.</li><li>Look for a <b>wrong turn</b>, steps in the <b>wrong order</b>, a <b>missing step</b> or a loop that runs the <b>wrong number of times</b>.</li><li>Change one thing, then test again.</li></ul>"
+ },
+ {
+  "id": "g3-loops",
+  "track": "g3",
+  "title": "Loops",
+  "emoji": "🔁",
+  "concept": "<p>Your coach says \"run 5 laps\" instead of \"run a lap, run a lap, run a lap...\". That is a <b>loop</b>.</p><p>A <b>repeat</b> block runs the blocks inside it a set number of times. Look for a <b>pattern</b> in the path, build it once, then repeat it.</p><p>These levels have a <b>block limit</b>, so you will need loops!</p>"
+ },
+ {
+  "id": "g3-nested",
+  "track": "g3",
+  "title": "Loops inside loops",
+  "emoji": "🪆",
+  "concept": "<p>A loop can go <b>inside</b> another loop. Think of a week: <b>repeat 5 school days</b>, and each day <b>repeat 6 classes</b>.</p><p>Find the small pattern (like \"forward 4 times\") and the big pattern (like \"do a side, then turn\"). Put the small loop inside the big one.</p>"
+ },
+ {
+  "id": "g3-func",
+  "track": "g3",
+  "title": "Functions",
+  "emoji": "🧩",
+  "concept": "<p>A <b>function</b> is like a recipe with a name. You write the steps for \"make a sandwich\" once, then just say \"make a sandwich\" whenever you are hungry.</p><p>Build the repeated chunk of the path in <b>F</b>. Then use the <b>F</b> block in your main program as many times as you need.</p>"
+ },
+ {
+  "id": "g3-if",
+  "track": "g3",
+  "title": "If a wall is ahead",
+  "emoji": "❓",
+  "concept": "<p><b>If</b> it is raining, take an umbrella. <b>Else</b>, wear your sunglasses. An <b>if</b> block checks something and then picks what to do.</p><p><b>Repeat until the flag</b> keeps running its blocks until Robo reaches the goal.</p><p>Put them together: <b>until the flag: if path ahead, go forward, else turn</b>. One short rule can solve a whole maze!</p>"
+ },
+ {
+  "id": "g3-challenge",
+  "track": "g3",
+  "title": "Challenges",
+  "emoji": "🏆",
+  "concept": "<p>Time to use <b>everything</b>: sequences, loops, loops inside loops, functions and if blocks.</p><ul><li>Look for <b>patterns</b> first.</li><li>Grab every <b>star</b>.</li><li>Test often and <b>debug</b> what goes wrong.</li></ul>"
+ }
+]

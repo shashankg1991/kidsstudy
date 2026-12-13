@@ -1,0 +1,3370 @@
+[
+  {
+    "id": "s3-plant-parts",
+    "grade": "g3",
+    "title": "Parts of a Plant and Their Jobs",
+    "emoji": "🌱",
+    "topic": "Plants",
+    "lesson": [
+      {
+        "emoji": "🌿",
+        "heading": "Plants are living things",
+        "text": "Plants grow, need food and water, and make new plants, just like other living things. Most plants have the same main parts: roots, a stem, leaves, and often flowers, fruits and seeds. Each part has a special job that helps the whole plant stay alive."
+      },
+      {
+        "emoji": "🥕",
+        "heading": "Roots hold on and drink",
+        "text": "Roots grow down into the soil and hold the plant in place so wind and rain don't knock it over. Tiny root hairs soak up water and minerals from the soil. Some roots, like carrots and beets, also store food for the plant."
+      },
+      {
+        "emoji": "🎋",
+        "heading": "Stems are the highway",
+        "text": "The stem holds the plant up so its leaves can reach the sunlight. Inside the stem are tiny tubes that carry water up from the roots and carry food to other parts of the plant. A tree trunk is a big, woody stem."
+      },
+      {
+        "emoji": "🍁",
+        "heading": "Leaves make food",
+        "text": "Leaves are the plant's food factories. They use sunlight, water and a gas from the air called carbon dioxide to make sugar for food. This is called photosynthesis, and while doing it, leaves give off oxygen that people and animals breathe."
+      },
+      {
+        "emoji": "🌸",
+        "heading": "Flowers, fruits and seeds",
+        "text": "Flowers are where seeds are made. After a flower is pollinated, part of it can grow into a fruit that holds and protects the seeds. Apples, maple keys and even pumpkins all carry seeds inside."
+      },
+      {
+        "emoji": "🔗",
+        "heading": "Working together",
+        "text": "No part can do its job alone. Leaves need water from the roots, and roots need food made by the leaves. If one part is hurt, the whole plant can become weak."
+      }
+    ],
+    "facts": [
+      "Celery strings are bundles of the tubes that carry water up the stalk.",
+      "A single large tree can have hundreds of thousands of leaves.",
+      "The leaves of a plant are green because of a substance called chlorophyll, which helps them catch sunlight."
+    ],
+    "tryIt": {
+      "title": "Thirsty Celery",
+      "materials": [
+        "2 stalks of celery with leaves",
+        "2 clear glasses",
+        "Water",
+        "Food colouring (red or blue)"
+      ],
+      "steps": [
+        "Ask an adult to cut a thin slice off the bottom of each celery stalk.",
+        "Fill both glasses halfway with water and add 10 drops of food colouring to one glass.",
+        "Stand one celery stalk in each glass.",
+        "Check the leaves after 2 hours and again the next day.",
+        "Ask an adult to cut a stalk across the middle so you can look at the inside."
+      ],
+      "whatHappens": "The leaves in the coloured water slowly change colour. This shows that the stem's tiny tubes carry water from the bottom of the plant all the way up to the leaves. You can see the coloured dots where the tubes are when the stalk is cut."
+    },
+    "words": [
+      {
+        "word": "Roots",
+        "meaning": "The parts of a plant that grow underground, hold it in place and take in water."
+      },
+      {
+        "word": "Stem",
+        "meaning": "The part that holds a plant up and carries water and food."
+      },
+      {
+        "word": "Photosynthesis",
+        "meaning": "How green plants use sunlight, water and air to make their own food."
+      },
+      {
+        "word": "Oxygen",
+        "meaning": "A gas in the air that people and animals need to breathe."
+      },
+      {
+        "word": "Seed",
+        "meaning": "A small part made by a plant that can grow into a new plant."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Which part of a plant usually takes in water from the soil?",
+        "answer": "The roots",
+        "wrong": [
+          "The flowers",
+          "The leaves",
+          "The seeds"
+        ],
+        "why": "<b>The roots</b> grow in the soil and soak up water with tiny root hairs."
+      },
+      {
+        "q": "What is the main job of the leaves?",
+        "answer": "To make food for the plant",
+        "wrong": [
+          "To hold the plant in the soil",
+          "To store seeds for winter",
+          "To soak up water from the ground"
+        ],
+        "why": "Leaves use sunlight, water and air <b>to make food for the plant</b>."
+      },
+      {
+        "q": "What do leaves need to make food?",
+        "answer": "Sunlight, water and carbon dioxide",
+        "wrong": [
+          "Soil, rocks and moonlight",
+          "Salt, sugar and oxygen",
+          "Wind, snow and darkness"
+        ],
+        "why": "Photosynthesis uses <b>sunlight, water and carbon dioxide</b> from the air."
+      },
+      {
+        "q": "What gas do leaves give off that we breathe?",
+        "answer": "Oxygen",
+        "wrong": [
+          "Smoke",
+          "Helium",
+          "Steam"
+        ],
+        "why": "While making food, leaves give off <b>oxygen</b>, which people and animals breathe."
+      },
+      {
+        "q": "Which part of a plant is like a highway for water?",
+        "answer": "The stem",
+        "wrong": [
+          "The flower",
+          "The seed",
+          "The fruit"
+        ],
+        "why": "Tiny tubes inside <b>the stem</b> carry water up and food around the plant."
+      },
+      {
+        "q": "A tree trunk is really a big, woody...",
+        "answer": "Stem",
+        "wrong": [
+          "Root",
+          "Leaf",
+          "Seed"
+        ],
+        "why": "A tree trunk holds the tree up and carries water, so it is a big <b>stem</b>."
+      },
+      {
+        "q": "Where are seeds made?",
+        "answer": "In the flowers",
+        "wrong": [
+          "In the roots",
+          "In the soil",
+          "In the tree bark"
+        ],
+        "why": "Seeds are made <b>in the flowers</b> after they are pollinated."
+      },
+      {
+        "q": "What would happen if a plant's roots were badly damaged?",
+        "answer": "It could not get enough water",
+        "wrong": [
+          "It would grow much faster",
+          "Its leaves would turn bright blue",
+          "It would make more flowers"
+        ],
+        "why": "Roots take in water, so with damaged roots the plant <b>could not get enough water</b> and would wilt."
+      },
+      {
+        "q": "Which of these is a root that stores food?",
+        "answer": "A carrot",
+        "wrong": [
+          "An apple",
+          "A maple key",
+          "A pumpkin"
+        ],
+        "why": "<b>A carrot</b> is a root that stores food for the plant."
+      },
+      {
+        "q": "What would happen to a plant kept in a dark closet for weeks?",
+        "answer": "It could not make its food",
+        "wrong": [
+          "It would make extra food",
+          "Its roots would turn into leaves",
+          "It would grow fruit quickly"
+        ],
+        "why": "Leaves need sunlight for photosynthesis, so in the dark the plant <b>could not make its food</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-plant-life-cycle",
+    "grade": "g3",
+    "title": "From Seed to Seed: A Plant's Life Cycle",
+    "emoji": "🌻",
+    "topic": "Plants",
+    "lesson": [
+      {
+        "emoji": "🔄",
+        "heading": "A circle of life",
+        "text": "A life cycle is the set of stages a living thing goes through as it grows and makes new living things. Many plants go from seed, to seedling, to adult plant, to flower, and back to seed. Then the cycle starts all over again."
+      },
+      {
+        "emoji": "🫘",
+        "heading": "Germination",
+        "text": "A seed holds a tiny baby plant and a store of food. When a seed gets water, air and the right warmth, it swells and splits open. A root grows down first and then a shoot grows up. This is called germination."
+      },
+      {
+        "emoji": "🌱",
+        "heading": "Seedling to adult",
+        "text": "Once the shoot pokes through the soil, the young plant is called a seedling. Its first leaves start making food from sunlight. As it grows, it becomes an adult plant that can make flowers."
+      },
+      {
+        "emoji": "🐝",
+        "heading": "Pollination",
+        "text": "Flowers make a yellow dust called pollen. Bees, butterflies, hummingbirds and the wind carry pollen from one flower to another. This is called pollination, and it lets the flower make seeds."
+      },
+      {
+        "emoji": "🍁",
+        "heading": "Seeds on the move",
+        "text": "Plants can't walk, so their seeds travel in clever ways. Maple keys spin like helicopters in the wind, dandelion seeds float on tiny parachutes, and burrs hitch a ride on animal fur. Birds eat berries and drop the seeds somewhere new."
+      },
+      {
+        "emoji": "⏳",
+        "heading": "Different lengths of life",
+        "text": "Some plants, like beans, finish their whole life cycle in one season. Others, like maple trees, live for many years and make seeds again and again. All of them depend on the cycle continuing."
+      }
+    ],
+    "facts": [
+      "Seeds can wait for years before they germinate; some very old seeds have still sprouted.",
+      "The idea for Velcro came from burdock burrs that stuck to a dog's fur.",
+      "Young sunflowers turn to follow the Sun across the sky during the day."
+    ],
+    "tryIt": {
+      "title": "Bean in a Bag",
+      "materials": [
+        "2 or 3 dry beans (lima or kidney beans)",
+        "A paper towel",
+        "A clear zip-top bag",
+        "Water",
+        "Tape"
+      ],
+      "steps": [
+        "Wet the paper towel so it is damp but not dripping.",
+        "Fold it and slide it into the bag, then put the beans between the towel and the side of the bag.",
+        "Close the bag partway so air can get in.",
+        "Tape the bag to a sunny window.",
+        "Look every day for a week and draw what you see. Add a few drops of water if the towel dries out."
+      ],
+      "whatHappens": "After a few days the beans swell, split open and send out a root that grows down. Then a shoot grows up toward the light. You are watching germination, the first stage of the plant's life cycle."
+    },
+    "words": [
+      {
+        "word": "Life cycle",
+        "meaning": "The stages a living thing goes through as it grows and makes new living things."
+      },
+      {
+        "word": "Germination",
+        "meaning": "When a seed starts to grow into a new plant."
+      },
+      {
+        "word": "Seedling",
+        "meaning": "A young plant that has just come up from a seed."
+      },
+      {
+        "word": "Pollen",
+        "meaning": "A fine powder made by flowers that is needed to make seeds."
+      },
+      {
+        "word": "Pollination",
+        "meaning": "Moving pollen from one flower to another so seeds can form."
+      },
+      {
+        "word": "Seed dispersal",
+        "meaning": "The ways seeds are spread to new places."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What does a seed need to germinate?",
+        "answer": "Water, air and warmth",
+        "wrong": [
+          "Salt, sand and darkness",
+          "Snow, ice and wind",
+          "Sugar, milk and light"
+        ],
+        "why": "A seed swells and sprouts when it gets <b>water, air and warmth</b>."
+      },
+      {
+        "q": "When a seed germinates, which part grows first?",
+        "answer": "The root",
+        "wrong": [
+          "The flower",
+          "The fruit",
+          "The leaves"
+        ],
+        "why": "<b>The root</b> grows down first, then the shoot grows up."
+      },
+      {
+        "q": "What is a young plant that just came up from a seed called?",
+        "answer": "A seedling",
+        "wrong": [
+          "A pollen",
+          "A fruit",
+          "A burr"
+        ],
+        "why": "A young plant is called <b>a seedling</b>."
+      },
+      {
+        "q": "What is pollination?",
+        "answer": "Moving pollen between flowers",
+        "wrong": [
+          "Planting seeds in the soil",
+          "Watering a plant every day",
+          "Cutting off old dead leaves"
+        ],
+        "why": "Pollination is <b>moving pollen between flowers</b> so seeds can form."
+      },
+      {
+        "q": "How do maple keys travel?",
+        "answer": "They spin in the wind",
+        "wrong": [
+          "They float on rivers only",
+          "They stick to animal fur",
+          "They roll along the ground"
+        ],
+        "why": "Maple keys have wings, so <b>they spin in the wind</b> like helicopters."
+      },
+      {
+        "q": "How do burrs spread their seeds?",
+        "answer": "They stick to animal fur",
+        "wrong": [
+          "They spin like helicopters",
+          "They float on parachutes",
+          "They explode into the air"
+        ],
+        "why": "Burrs have hooks, so <b>they stick to animal fur</b> and get carried away."
+      },
+      {
+        "q": "Which animal helps pollinate flowers?",
+        "answer": "A bee",
+        "wrong": [
+          "A worm",
+          "A fish",
+          "A snail"
+        ],
+        "why": "<b>A bee</b> carries pollen from flower to flower while it collects food."
+      },
+      {
+        "q": "What would happen if there were no bees or other pollinators?",
+        "answer": "Many plants would make fewer seeds",
+        "wrong": [
+          "Plants would grow taller and faster",
+          "Flowers would make more pollen",
+          "Seeds would sprout in the winter"
+        ],
+        "why": "Without pollinators, many flowers are not pollinated, so <b>many plants would make fewer seeds</b>."
+      },
+      {
+        "q": "Why is it helpful for seeds to travel away from the parent plant?",
+        "answer": "They get their own space and light",
+        "wrong": [
+          "They can learn to walk away",
+          "They need to find more pollen",
+          "They want to stay in the shade"
+        ],
+        "why": "Away from the parent, seeds <b>get their own space and light</b> to grow."
+      },
+      {
+        "q": "What comes right after the flower stage in a plant's life cycle?",
+        "answer": "Seeds are made",
+        "wrong": [
+          "The seed germinates",
+          "A seedling appears",
+          "The root grows down"
+        ],
+        "why": "After pollination, the flower stage leads to the stage where <b>seeds are made</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-plants-and-people",
+    "grade": "g3",
+    "title": "Plants and People",
+    "emoji": "🍎",
+    "topic": "Plants",
+    "lesson": [
+      {
+        "emoji": "🥗",
+        "heading": "Plants feed us",
+        "text": "Almost all our food comes from plants or from animals that eat plants. We eat roots like carrots, stems like celery, leaves like lettuce, seeds like wheat and corn, and fruits like apples. Even bread and pasta start as plants."
+      },
+      {
+        "emoji": "🍁",
+        "heading": "Canada's sweet tree",
+        "text": "In early spring, sap flows inside sugar maple trees. People collect the sap and boil it until most of the water is gone. It takes about 40 litres of sap to make 1 litre of maple syrup, and Canada makes most of the world's supply."
+      },
+      {
+        "emoji": "🏠",
+        "heading": "Wood, cloth and more",
+        "text": "Trees give us wood for houses, furniture and paper. Cotton plants give us cloth for T-shirts and jeans. Some medicines were first found in plants too."
+      },
+      {
+        "emoji": "🪶",
+        "heading": "Indigenous knowledge",
+        "text": "First Nations, Métis and Inuit peoples have known about plants for thousands of years. Corn, beans and squash, called the Three Sisters, are grown together because they help each other grow. Plants like sweetgrass, cedar and sage are important in many ceremonies."
+      },
+      {
+        "emoji": "🦌",
+        "heading": "Plants help the Earth",
+        "text": "Plants give off oxygen and give animals food and shelter. Their roots hold soil in place so wind and rain don't wash it away. Forests also help keep the air clean."
+      },
+      {
+        "emoji": "♻️",
+        "heading": "Taking care of plants",
+        "text": "When too many trees are cut down, animals lose their homes and soil can wash away. We can help by planting trees, using less paper and protecting parks and forests. Taking only what we need is a way to show respect for plants."
+      }
+    ],
+    "facts": [
+      "About 40 litres of maple sap are boiled down to make just 1 litre of syrup.",
+      "In the Three Sisters garden, bean plants climb up the corn stalks like a ladder.",
+      "Corn, potatoes and tomatoes were first grown by Indigenous peoples of the Americas."
+    ],
+    "tryIt": {
+      "title": "Regrow Your Green Onions",
+      "materials": [
+        "Green onions from the store",
+        "A small glass or jar",
+        "Water",
+        "A sunny windowsill"
+      ],
+      "steps": [
+        "Ask an adult to cut the green onions about 3 cm above the white roots. Use the green tops for cooking.",
+        "Stand the white root ends in the glass with the roots in about 2 cm of water.",
+        "Put the glass on a sunny windowsill.",
+        "Change the water every two days.",
+        "Measure the new green shoots each day with a ruler and record the numbers."
+      ],
+      "whatHappens": "New green leaves grow out of the top within a few days. The roots still take in water and the onion uses stored food and sunlight to grow new leaves. This shows how people can grow some food again from parts we might throw away."
+    },
+    "words": [
+      {
+        "word": "Sap",
+        "meaning": "The watery liquid that moves inside a plant or tree."
+      },
+      {
+        "word": "Crop",
+        "meaning": "A plant grown by farmers for food or other uses."
+      },
+      {
+        "word": "Three Sisters",
+        "meaning": "Corn, beans and squash grown together, a way of farming from Indigenous peoples."
+      },
+      {
+        "word": "Habitat",
+        "meaning": "The natural home of a plant or animal."
+      },
+      {
+        "word": "Sustainable",
+        "meaning": "Using things in a way that leaves enough for the future."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Which part of a plant are we eating when we eat lettuce?",
+        "answer": "The leaves",
+        "wrong": [
+          "The roots",
+          "The seeds",
+          "The stem"
+        ],
+        "why": "Lettuce is made of <b>the leaves</b> of the plant."
+      },
+      {
+        "q": "What is maple syrup made from?",
+        "answer": "Boiled maple tree sap",
+        "wrong": [
+          "Crushed maple leaves",
+          "Ground maple seeds",
+          "Melted maple bark"
+        ],
+        "why": "Maple syrup is <b>boiled maple tree sap</b> with most of the water removed."
+      },
+      {
+        "q": "About how much sap makes 1 litre of maple syrup?",
+        "answer": "About 40 litres",
+        "wrong": [
+          "About 2 litres",
+          "About 1 litre",
+          "About 1000 litres"
+        ],
+        "why": "It takes <b>about 40 litres</b> of sap to make 1 litre of syrup."
+      },
+      {
+        "q": "Which three plants are called the Three Sisters?",
+        "answer": "Corn, beans and squash",
+        "wrong": [
+          "Wheat, oats and rice",
+          "Apples, pears and plums",
+          "Cedar, sage and pine"
+        ],
+        "why": "The Three Sisters are <b>corn, beans and squash</b>, grown together."
+      },
+      {
+        "q": "Which of these comes from a plant?",
+        "answer": "A cotton T-shirt",
+        "wrong": [
+          "A glass window",
+          "A steel spoon",
+          "A plastic toy"
+        ],
+        "why": "<b>A cotton T-shirt</b> is made from fibres of the cotton plant."
+      },
+      {
+        "q": "How do plant roots help the land?",
+        "answer": "They hold soil in place",
+        "wrong": [
+          "They make the soil salty",
+          "They turn the soil to rock",
+          "They push the soil away"
+        ],
+        "why": "Roots grip the ground, so <b>they hold soil in place</b> during wind and rain."
+      },
+      {
+        "q": "What would happen to forest animals if a whole forest were cut down?",
+        "answer": "They would lose their homes",
+        "wrong": [
+          "They would get more food",
+          "They would grow thicker fur",
+          "They would have more shade"
+        ],
+        "why": "Forests give animals shelter, so <b>they would lose their homes</b>."
+      },
+      {
+        "q": "Which is one way you can help protect plants?",
+        "answer": "Plant a tree",
+        "wrong": [
+          "Pick every flower",
+          "Waste lots of paper",
+          "Pull up park plants"
+        ],
+        "why": "When you <b>plant a tree</b>, you add a new home and food source for living things."
+      },
+      {
+        "q": "Bread is made mostly from which plant part?",
+        "answer": "Wheat seeds",
+        "wrong": [
+          "Wheat roots",
+          "Apple leaves",
+          "Tree bark"
+        ],
+        "why": "Flour for bread is ground from <b>wheat seeds</b>."
+      },
+      {
+        "q": "Why does sugar maple sap get boiled?",
+        "answer": "To remove most of the water",
+        "wrong": [
+          "To make the tree grow more",
+          "To turn the sap into wood",
+          "To change it into maple leaves"
+        ],
+        "why": "Boiling is done <b>to remove most of the water</b>, leaving thick, sweet syrup."
+      }
+    ]
+  },
+  {
+    "id": "s3-pushes-and-pulls",
+    "grade": "g3",
+    "title": "Pushes, Pulls and Forces",
+    "emoji": "🛷",
+    "topic": "Forces",
+    "lesson": [
+      {
+        "emoji": "👐",
+        "heading": "What is a force?",
+        "text": "A force is a push or a pull. You use forces all day long when you open a door, kick a ball or pull on your boots. You can't see a force, but you can see what it does."
+      },
+      {
+        "emoji": "⚽",
+        "heading": "Forces make things move",
+        "text": "A force can start something moving, like kicking a soccer ball. It can also stop something, like a goalie catching the ball. Forces can make things speed up or slow down."
+      },
+      {
+        "emoji": "↩️",
+        "heading": "Changing direction and shape",
+        "text": "Forces can change the direction something is going, like a hockey stick sending the puck a new way. Forces can also change shape, like squeezing playdough or stretching an elastic band."
+      },
+      {
+        "emoji": "💪",
+        "heading": "Bigger force, bigger change",
+        "text": "A gentle push moves a toy car a short way, and a strong push sends it much farther. Heavier objects need a bigger force to move them the same amount. That's why an empty wagon is easier to pull than a full one."
+      },
+      {
+        "emoji": "🪢",
+        "heading": "Balanced and unbalanced",
+        "text": "In tug-of-war, if both teams pull equally hard, the rope doesn't move. The forces are balanced. If one team pulls harder, the forces are unbalanced and the rope moves toward the stronger team."
+      },
+      {
+        "emoji": "🛷",
+        "heading": "Forces in winter fun",
+        "text": "Pushing off at the top of a hill starts your sled moving. Dragging your boots in the snow makes it slow down. A skater pushes against the ice with each stride to keep gliding."
+      }
+    ],
+    "facts": [
+      "When you push on a wall, the wall pushes back on you with the same amount of force.",
+      "A rocket moves up by pushing hot gases down very hard.",
+      "A slapshot in pro hockey can send a puck faster than 150 kilometres per hour."
+    ],
+    "tryIt": {
+      "title": "Balloon Rocket",
+      "materials": [
+        "A balloon",
+        "A long piece of string (about 4 metres)",
+        "A drinking straw",
+        "Tape",
+        "2 chairs"
+      ],
+      "steps": [
+        "Thread the string through the straw.",
+        "Tie each end of the string to a chair and pull the chairs apart so the string is tight.",
+        "Blow up the balloon and pinch the end closed. Don't tie it.",
+        "Have a helper tape the balloon to the straw with the opening pointing toward one chair.",
+        "Let go and watch. Try again with less air and compare how far it goes."
+      ],
+      "whatHappens": "Air rushes out of the balloon one way, and the balloon is pushed the other way along the string. More air gives a bigger push, so the balloon travels farther. Rockets in space work the same way."
+    },
+    "words": [
+      {
+        "word": "Force",
+        "meaning": "A push or a pull."
+      },
+      {
+        "word": "Motion",
+        "meaning": "Moving from one place to another."
+      },
+      {
+        "word": "Direction",
+        "meaning": "The way something is going, like left, right, up or down."
+      },
+      {
+        "word": "Balanced forces",
+        "meaning": "Forces that are equal and cancel out, so nothing changes."
+      },
+      {
+        "word": "Unbalanced forces",
+        "meaning": "Forces that are not equal, so something starts, stops or changes how it moves."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is a force?",
+        "answer": "A push or a pull",
+        "wrong": [
+          "A kind of energy drink",
+          "A type of heavy rock",
+          "A colour of light"
+        ],
+        "why": "A force is simply <b>a push or a pull</b>."
+      },
+      {
+        "q": "Opening a drawer toward you is an example of a...",
+        "answer": "Pull",
+        "wrong": [
+          "Push",
+          "Twist only",
+          "Bounce"
+        ],
+        "why": "Moving something toward you is a <b>pull</b>."
+      },
+      {
+        "q": "Which can a force NOT do?",
+        "answer": "Make a thing invisible",
+        "wrong": [
+          "Start a thing moving",
+          "Change a thing's shape",
+          "Stop a moving thing"
+        ],
+        "why": "Forces start, stop, turn and squash things, but they cannot <b>make a thing invisible</b>."
+      },
+      {
+        "q": "Squeezing playdough shows that a force can...",
+        "answer": "Change an object's shape",
+        "wrong": [
+          "Change an object's colour",
+          "Make an object float",
+          "Make an object louder"
+        ],
+        "why": "Squeezing is a force that can <b>change an object's shape</b>."
+      },
+      {
+        "q": "When a goalie catches a puck, the force...",
+        "answer": "Stops the puck moving",
+        "wrong": [
+          "Makes the puck faster",
+          "Melts the puck",
+          "Turns the puck to ice"
+        ],
+        "why": "The goalie's catch is a force that <b>stops the puck moving</b>."
+      },
+      {
+        "q": "What happens in tug-of-war when both teams pull equally hard?",
+        "answer": "The rope stays still",
+        "wrong": [
+          "The rope snaps in two",
+          "The rope moves left",
+          "The rope moves right"
+        ],
+        "why": "Equal pulls are balanced forces, so <b>the rope stays still</b>."
+      },
+      {
+        "q": "Which wagon needs a bigger pull to move?",
+        "answer": "A wagon full of rocks",
+        "wrong": [
+          "An empty wagon",
+          "A wagon with a feather",
+          "A wagon with one leaf"
+        ],
+        "why": "Heavier things need more force, so <b>a wagon full of rocks</b> needs a bigger pull."
+      },
+      {
+        "q": "What would happen if you pushed a toy car much harder?",
+        "answer": "It would go farther",
+        "wrong": [
+          "It would go a shorter way",
+          "It would not move at all",
+          "It would roll backward"
+        ],
+        "why": "A bigger force makes a bigger change, so <b>it would go farther</b>."
+      },
+      {
+        "q": "A hockey stick hits a moving puck to the side. The force changes the puck's...",
+        "answer": "Direction",
+        "wrong": [
+          "Colour",
+          "Weight",
+          "Temperature"
+        ],
+        "why": "The stick sends the puck a new way, changing its <b>direction</b>."
+      },
+      {
+        "q": "How does a balloon rocket move along the string?",
+        "answer": "Air pushes out the back",
+        "wrong": [
+          "The string pulls it",
+          "Magnets inside move it",
+          "It is lighter than air"
+        ],
+        "why": "<b>Air pushes out the back</b>, so the balloon is pushed forward."
+      }
+    ]
+  },
+  {
+    "id": "s3-gravity-friction-magnets",
+    "grade": "g3",
+    "title": "Gravity, Friction and Magnets",
+    "emoji": "🧲",
+    "topic": "Forces",
+    "lesson": [
+      {
+        "emoji": "🌍",
+        "heading": "Gravity pulls down",
+        "text": "Gravity is a force that pulls things toward the Earth. It is why a dropped ball falls and why you come back down when you jump. Gravity works without touching, even from far away."
+      },
+      {
+        "emoji": "🧊",
+        "heading": "Friction slows things",
+        "text": "Friction is a force between two surfaces that rub together. Rough surfaces like sandpaper or carpet make lots of friction. Smooth surfaces like ice make very little, which is why we slide on a frozen pond."
+      },
+      {
+        "emoji": "👟",
+        "heading": "Friction can help",
+        "text": "Without friction, we couldn't walk because our shoes would slip. Winter tires and boot treads grip the snow using friction. Bike brakes use friction to slow the wheels down."
+      },
+      {
+        "emoji": "🧲",
+        "heading": "Magnets push and pull",
+        "text": "Magnets pull on things made of iron, like paper clips and steel nails. Not every metal sticks: aluminum foil and copper coins do not. Like gravity, magnets can work without touching."
+      },
+      {
+        "emoji": "🧭",
+        "heading": "Poles of a magnet",
+        "text": "Every magnet has a north pole and a south pole. Opposite poles pull together, which is called attract. Two of the same poles push apart, which is called repel."
+      },
+      {
+        "emoji": "🤝",
+        "heading": "Contact and non-contact",
+        "text": "Some forces need touching, like pushing a swing or friction from the ground. These are contact forces. Gravity and magnetism can act across a gap, so they are non-contact forces."
+      }
+    ],
+    "facts": [
+      "Earth itself acts like a giant magnet, which is why a compass needle points north.",
+      "On the Moon, gravity is weaker, so you could jump about six times higher than on Earth.",
+      "Curling players sweep the ice to help the stone slide farther and steer it."
+    ],
+    "tryIt": {
+      "title": "Ramp Race: Rough or Smooth?",
+      "materials": [
+        "A large book or board for a ramp",
+        "A few books to prop it up",
+        "A toy car",
+        "A towel",
+        "Aluminum foil",
+        "A ruler or measuring tape"
+      ],
+      "steps": [
+        "Prop one end of the board on books to make a ramp.",
+        "Let the car roll down from the top without pushing. Measure how far it goes past the bottom.",
+        "Cover the floor at the bottom with the towel and roll the car again from the same spot.",
+        "Now try it with foil on the floor instead.",
+        "Write down each distance and compare them."
+      ],
+      "whatHappens": "Gravity pulls the car down the ramp each time. The car rolls the shortest distance on the towel because its rough surface makes the most friction. The smooth surfaces have less friction, so the car rolls farther."
+    },
+    "words": [
+      {
+        "word": "Gravity",
+        "meaning": "A force that pulls objects toward the Earth."
+      },
+      {
+        "word": "Friction",
+        "meaning": "A force that slows things down when two surfaces rub together."
+      },
+      {
+        "word": "Magnet",
+        "meaning": "An object that pulls on iron and can push or pull other magnets."
+      },
+      {
+        "word": "Attract",
+        "meaning": "To pull toward each other."
+      },
+      {
+        "word": "Repel",
+        "meaning": "To push away from each other."
+      },
+      {
+        "word": "Non-contact force",
+        "meaning": "A force that can act without touching, like gravity."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does a dropped apple fall to the ground?",
+        "answer": "Gravity pulls it down",
+        "wrong": [
+          "Friction pushes it down",
+          "The wind pulls it down",
+          "Magnets pull it down"
+        ],
+        "why": "<b>Gravity pulls it down</b> toward the Earth."
+      },
+      {
+        "q": "Where is there the least friction?",
+        "answer": "On smooth ice",
+        "wrong": [
+          "On thick carpet",
+          "On sandpaper",
+          "On a gravel road"
+        ],
+        "why": "Smooth surfaces make little friction, so you slide easily <b>on smooth ice</b>."
+      },
+      {
+        "q": "How do boot treads help in winter?",
+        "answer": "They add friction to grip",
+        "wrong": [
+          "They melt the snow away",
+          "They make you lighter",
+          "They remove all friction"
+        ],
+        "why": "Treads are bumpy, so <b>they add friction to grip</b> the snow."
+      },
+      {
+        "q": "Which object will a magnet pick up?",
+        "answer": "A steel paper clip",
+        "wrong": [
+          "A piece of foil",
+          "A wooden pencil",
+          "A plastic spoon"
+        ],
+        "why": "Magnets pull on iron and steel, so it picks up <b>a steel paper clip</b>."
+      },
+      {
+        "q": "What happens when two north poles of magnets face each other?",
+        "answer": "They push apart",
+        "wrong": [
+          "They stick together",
+          "They lose their magnet",
+          "They spin in circles"
+        ],
+        "why": "Like poles repel, so <b>they push apart</b>."
+      },
+      {
+        "q": "Which is a non-contact force?",
+        "answer": "Gravity",
+        "wrong": [
+          "Pushing a swing",
+          "Kicking a ball",
+          "Rubbing your hands"
+        ],
+        "why": "<b>Gravity</b> pulls on things without touching them."
+      },
+      {
+        "q": "What would happen if there were no friction at all?",
+        "answer": "We would slip when walking",
+        "wrong": [
+          "We would walk much faster",
+          "Balls would stop at once",
+          "Ice would become sticky"
+        ],
+        "why": "Shoes need friction to grip, so <b>we would slip when walking</b>."
+      },
+      {
+        "q": "On a ramp test, a toy car rolls the shortest distance on which floor?",
+        "answer": "A rough towel",
+        "wrong": [
+          "Smooth foil",
+          "A polished floor",
+          "A sheet of ice"
+        ],
+        "why": "<b>A rough towel</b> makes the most friction, so the car stops sooner."
+      },
+      {
+        "q": "When a north pole and a south pole come close, they...",
+        "answer": "Attract each other",
+        "wrong": [
+          "Repel each other",
+          "Melt each other",
+          "Ignore each other"
+        ],
+        "why": "Opposite poles <b>attract each other</b>."
+      },
+      {
+        "q": "How do bike brakes slow down the wheels?",
+        "answer": "By using friction",
+        "wrong": [
+          "By using magnets",
+          "By adding gravity",
+          "By making wind"
+        ],
+        "why": "Brake pads rub on the wheel, slowing it <b>by using friction</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-strong-stable-structures",
+    "grade": "g3",
+    "title": "Strong and Stable Structures",
+    "emoji": "🏗️",
+    "topic": "Structures",
+    "lesson": [
+      {
+        "emoji": "🏠",
+        "heading": "What is a structure?",
+        "text": "A structure is anything built to hold something up, hold things in, or protect them. Houses, chairs, bridges and even birds' nests are structures. Some structures are made by people and some are found in nature, like spider webs and beaver lodges."
+      },
+      {
+        "emoji": "💪",
+        "heading": "Strong structures",
+        "text": "A strong structure can hold a load without breaking or bending too much. A load is the weight or force that a structure has to hold. A bookshelf must be strong enough to carry the load of all its books."
+      },
+      {
+        "emoji": "⚖️",
+        "heading": "Stable structures",
+        "text": "A stable structure stays steady and doesn't tip over. A wide base and weight near the bottom make things more stable. That's why a pyramid is very stable and a tall, thin tower is easier to knock over."
+      },
+      {
+        "emoji": "🔺",
+        "heading": "Super shapes",
+        "text": "Triangles are very strong shapes because they don't change shape when pushed. A square can squish into a slanted shape, but adding a diagonal piece makes two triangles and stops it. Look for triangles in bridges, cranes and roofs."
+      },
+      {
+        "emoji": "🌉",
+        "heading": "Arches and columns",
+        "text": "An arch spreads a load out to its sides and down into the ground. Columns are strong, upright supports. Rolling a flat sheet of paper into a tube makes it strong enough to hold up a book."
+      },
+      {
+        "emoji": "🧱",
+        "heading": "Choosing materials",
+        "text": "Builders pick materials that fit the job, like wood, steel, concrete or brick. Each material has different strengths. The material, the shape and how pieces are joined all decide how strong a structure is."
+      }
+    ],
+    "facts": [
+      "An eggshell is a natural arch shape, which makes it surprisingly hard to crush from the ends.",
+      "Beavers build lodges from sticks and mud that can stay standing for many years.",
+      "Many roller coasters and transmission towers are built from hundreds of triangles."
+    ],
+    "tryIt": {
+      "title": "Paper Column Challenge",
+      "materials": [
+        "3 sheets of paper",
+        "Tape",
+        "Several books of similar size"
+      ],
+      "steps": [
+        "Fold one sheet into a triangle tube, roll one into a round tube, and fold one into a square tube. Tape each closed.",
+        "Stand the first tube up on a table.",
+        "Gently stack books on top, one at a time, until the tube crushes. Count the books.",
+        "Repeat with the other two tubes.",
+        "Compare which column held the most books."
+      ],
+      "whatHappens": "Plain paper can hold a lot when it is shaped into a column. The round tube usually holds the most because the load spreads evenly all around it, with no weak corners. This shows that shape matters as much as material."
+    },
+    "words": [
+      {
+        "word": "Structure",
+        "meaning": "Something built to support, hold or protect something."
+      },
+      {
+        "word": "Load",
+        "meaning": "The weight or force that a structure must hold."
+      },
+      {
+        "word": "Stable",
+        "meaning": "Steady and not likely to tip over."
+      },
+      {
+        "word": "Arch",
+        "meaning": "A curved structure that spreads a load to its sides."
+      },
+      {
+        "word": "Column",
+        "meaning": "A tall, upright support."
+      },
+      {
+        "word": "Material",
+        "meaning": "What something is made of, like wood, steel or plastic."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is a load?",
+        "answer": "The weight a structure holds",
+        "wrong": [
+          "The colour of a structure",
+          "The age of a structure",
+          "The tools used to build it"
+        ],
+        "why": "A load is <b>the weight a structure holds</b>."
+      },
+      {
+        "q": "Which shape is the strongest for building frames?",
+        "answer": "A triangle",
+        "wrong": [
+          "A square",
+          "An oval",
+          "A rectangle"
+        ],
+        "why": "<b>A triangle</b> does not change shape when it is pushed."
+      },
+      {
+        "q": "Which of these is a structure found in nature?",
+        "answer": "A beaver lodge",
+        "wrong": [
+          "A school bus",
+          "A park bench",
+          "A garden shed"
+        ],
+        "why": "<b>A beaver lodge</b> is built by animals, not people."
+      },
+      {
+        "q": "What makes a structure more stable?",
+        "answer": "A wide base",
+        "wrong": [
+          "A narrow base",
+          "A heavy top",
+          "A wobbly bottom"
+        ],
+        "why": "<b>A wide base</b> helps a structure stay steady."
+      },
+      {
+        "q": "How can you make a square frame stronger?",
+        "answer": "Add a diagonal piece",
+        "wrong": [
+          "Remove one side",
+          "Paint it a new colour",
+          "Make the sides wobbly"
+        ],
+        "why": "If you <b>add a diagonal piece</b>, the square becomes two strong triangles."
+      },
+      {
+        "q": "What does an arch do with a load?",
+        "answer": "Spreads it to its sides",
+        "wrong": [
+          "Pushes it up to the sky",
+          "Makes it disappear",
+          "Keeps it all at the top"
+        ],
+        "why": "An arch <b>spreads it to its sides</b> and down into the ground."
+      },
+      {
+        "q": "What would happen if you put all the heavy books on the top shelf of a tall bookcase?",
+        "answer": "It would tip more easily",
+        "wrong": [
+          "It would be more stable",
+          "It would get much lighter",
+          "It would grow taller"
+        ],
+        "why": "Weight up high makes it less stable, so <b>it would tip more easily</b>."
+      },
+      {
+        "q": "What is a column?",
+        "answer": "A tall, upright support",
+        "wrong": [
+          "A flat, curved roof",
+          "A kind of building tool",
+          "A type of soft material"
+        ],
+        "why": "A column is <b>a tall, upright support</b>."
+      },
+      {
+        "q": "Why can a rolled paper tube hold up a book?",
+        "answer": "Its shape makes it strong",
+        "wrong": [
+          "Paper is heavier rolled",
+          "The tape is magnetic",
+          "Books are very light"
+        ],
+        "why": "The material is the same, but <b>its shape makes it strong</b>."
+      },
+      {
+        "q": "Which is the most stable shape to stand on its own?",
+        "answer": "A pyramid",
+        "wrong": [
+          "A thin pole",
+          "An upside-down cone",
+          "A ball on a pin"
+        ],
+        "why": "<b>A pyramid</b> has a wide base and most of its weight down low."
+      }
+    ]
+  },
+  {
+    "id": "s3-bridges-and-towers",
+    "grade": "g3",
+    "title": "Bridges and Towers",
+    "emoji": "🌉",
+    "topic": "Structures",
+    "lesson": [
+      {
+        "emoji": "↕️",
+        "heading": "Push and pull inside structures",
+        "text": "When a structure holds a load, its parts feel forces. Compression is a squeezing force, like when you stand on a can. Tension is a stretching force, like a rope in tug-of-war. Good builders plan for both."
+      },
+      {
+        "emoji": "🪵",
+        "heading": "Beam bridges",
+        "text": "The simplest bridge is a beam bridge, like a log across a creek. The beam is squeezed on top and stretched underneath. Beam bridges work well for short distances."
+      },
+      {
+        "emoji": "🌈",
+        "heading": "Arch and suspension bridges",
+        "text": "Arch bridges carry their load in a curve down into the ground at each end. Suspension bridges hang the road from huge cables held up by tall towers. Cables are good at handling tension, so suspension bridges can stretch very far."
+      },
+      {
+        "emoji": "🗼",
+        "heading": "Tall towers",
+        "text": "Towers need a strong, wide base and a firm foundation underground. Toronto's CN Tower is about 553 metres tall. Its base is shaped like a Y with three legs, which makes it stable."
+      },
+      {
+        "emoji": "🌬️",
+        "heading": "Wind and snow",
+        "text": "Structures in Canada must handle strong winds, heavy snow and freezing and thawing. Roofs in snowy places are often steep so snow slides off. Tall buildings are designed to sway a tiny bit in the wind instead of breaking."
+      },
+      {
+        "emoji": "🇨🇦",
+        "heading": "A record-breaking bridge",
+        "text": "The Confederation Bridge joins Prince Edward Island and New Brunswick. It is 12.9 kilometres long. It is the longest bridge in the world over water that freezes into ice."
+      }
+    ],
+    "facts": [
+      "The CN Tower was the world's tallest free-standing structure for more than 30 years.",
+      "The CN Tower has a glass floor 342 metres above the ground that people can stand on.",
+      "Steel bridges get a little longer on hot days and shorter on cold days, so they have gaps called expansion joints."
+    ],
+    "tryIt": {
+      "title": "Fold-a-Bridge",
+      "materials": [
+        "2 sheets of paper",
+        "2 stacks of books the same height",
+        "Coins or small washers",
+        "A small paper cup"
+      ],
+      "steps": [
+        "Make two stacks of books about 15 cm apart.",
+        "Lay a flat sheet of paper across the gap and set the cup in the middle.",
+        "Add coins one at a time until the bridge sags and the cup falls. Count the coins.",
+        "Fold the second sheet back and forth like a fan (accordion folds) and lay it across the gap.",
+        "Test it with the cup and coins again and compare."
+      ],
+      "whatHappens": "The flat paper bends almost right away. The folded paper holds many more coins because the folds act like many small walls that resist bending. Engineers use folded and ridged shapes in metal roofs and bridge decks for the same reason."
+    },
+    "words": [
+      {
+        "word": "Compression",
+        "meaning": "A squeezing or pushing-together force."
+      },
+      {
+        "word": "Tension",
+        "meaning": "A stretching or pulling-apart force."
+      },
+      {
+        "word": "Beam",
+        "meaning": "A long, strong piece that goes across a space."
+      },
+      {
+        "word": "Suspension bridge",
+        "meaning": "A bridge whose road hangs from cables held by towers."
+      },
+      {
+        "word": "Foundation",
+        "meaning": "The solid base under a building that holds it steady."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is compression?",
+        "answer": "A squeezing force",
+        "wrong": [
+          "A stretching force",
+          "A spinning force",
+          "A melting force"
+        ],
+        "why": "Compression is <b>a squeezing force</b>, like standing on a can."
+      },
+      {
+        "q": "What is tension?",
+        "answer": "A stretching force",
+        "wrong": [
+          "A squeezing force",
+          "A freezing force",
+          "A floating force"
+        ],
+        "why": "Tension is <b>a stretching force</b>, like a pulled rope."
+      },
+      {
+        "q": "A log lying across a creek is which kind of bridge?",
+        "answer": "A beam bridge",
+        "wrong": [
+          "An arch bridge",
+          "A suspension bridge",
+          "A floating bridge"
+        ],
+        "why": "A single log across a gap is <b>a beam bridge</b>."
+      },
+      {
+        "q": "What holds up the road on a suspension bridge?",
+        "answer": "Cables hung from towers",
+        "wrong": [
+          "Logs floating on water",
+          "Balloons tied to the road",
+          "Piles of loose sand"
+        ],
+        "why": "The road hangs from <b>cables hung from towers</b>."
+      },
+      {
+        "q": "About how tall is the CN Tower?",
+        "answer": "About 553 metres",
+        "wrong": [
+          "About 55 metres",
+          "About 5 metres",
+          "About 5000 metres"
+        ],
+        "why": "The CN Tower is <b>about 553 metres</b> tall."
+      },
+      {
+        "q": "Which bridge joins Prince Edward Island and New Brunswick?",
+        "answer": "The Confederation Bridge",
+        "wrong": [
+          "The Golden Gate Bridge",
+          "The London Tower Bridge",
+          "The Rainbow Bridge"
+        ],
+        "why": "<b>The Confederation Bridge</b> is 12.9 kilometres long."
+      },
+      {
+        "q": "Why do many roofs in snowy places have steep sides?",
+        "answer": "So snow slides off",
+        "wrong": [
+          "So snow stays on top",
+          "So the roof stays warm",
+          "So birds can nest there"
+        ],
+        "why": "Heavy snow is a big load, so steep roofs are built <b>so snow slides off</b>."
+      },
+      {
+        "q": "What would happen if a tall tower had no foundation?",
+        "answer": "It could tip or sink",
+        "wrong": [
+          "It would grow taller",
+          "It would be much stronger",
+          "It would float upward"
+        ],
+        "why": "The foundation holds a tower steady, so without one <b>it could tip or sink</b>."
+      },
+      {
+        "q": "Why does folded paper make a stronger bridge than flat paper?",
+        "answer": "The folds resist bending",
+        "wrong": [
+          "The paper gets heavier",
+          "The folds add glue",
+          "Flat paper is too stiff"
+        ],
+        "why": "<b>The folds resist bending</b>, like many small walls."
+      },
+      {
+        "q": "Cables are very good at handling which force?",
+        "answer": "Tension",
+        "wrong": [
+          "Compression",
+          "Friction",
+          "Magnetism"
+        ],
+        "why": "Cables can be pulled hard without breaking, so they handle <b>tension</b> well."
+      }
+    ]
+  },
+  {
+    "id": "s3-what-is-soil",
+    "grade": "g3",
+    "title": "What Is Soil Made Of?",
+    "emoji": "🟫",
+    "topic": "Soils",
+    "lesson": [
+      {
+        "emoji": "🪨",
+        "heading": "Soil is a mixture",
+        "text": "Soil is not just dirt. It is a mixture of tiny bits of rock, water, air and humus. Humus is the dark, rich part made from dead plants and animals that have broken down."
+      },
+      {
+        "emoji": "⏳",
+        "heading": "Soil takes a long time to make",
+        "text": "Rain, ice, wind and plant roots slowly break big rocks into tiny pieces. Dead leaves and animals rot and mix in. It can take hundreds of years to make just a few centimetres of new soil."
+      },
+      {
+        "emoji": "🏖️",
+        "heading": "Sand, silt and clay",
+        "text": "Sand has big, gritty bits and water drains through it quickly. Clay has very tiny bits that stick together, feel sticky when wet and hold lots of water. Silt is in between and feels smooth like flour."
+      },
+      {
+        "emoji": "🌾",
+        "heading": "Loam is best for growing",
+        "text": "Loam is a mix of sand, silt and clay with plenty of humus. It holds enough water but still drains, and it has room for air. Farmers and gardeners love loam because most plants grow well in it."
+      },
+      {
+        "emoji": "🍰",
+        "heading": "Layers of soil",
+        "text": "If you dig a deep hole, you can see soil in layers. Topsoil is dark and full of humus and life. Under it is subsoil with more rock bits, and below that is solid rock called bedrock."
+      },
+      {
+        "emoji": "🇨🇦",
+        "heading": "Soils across Canada",
+        "text": "The prairies have deep, dark soils that are great for growing wheat and canola. Much of the Canadian Shield has thin soil over hard rock, so forests grow there instead of big farms. Different soils make different places good for different plants."
+      }
+    ],
+    "facts": [
+      "A spoonful of healthy soil can hold more tiny living things than there are people on Earth.",
+      "Clay soil can be used to make pots and bricks.",
+      "The prairie provinces grow most of Canada's wheat in their rich, dark soil."
+    ],
+    "tryIt": {
+      "title": "Soil Shake Jar",
+      "materials": [
+        "A clear jar with a lid",
+        "A few scoops of soil from outside",
+        "Water",
+        "A spoon"
+      ],
+      "steps": [
+        "With an adult, dig a few scoops of soil from a garden or yard.",
+        "Fill the jar about one third full with soil.",
+        "Add water until the jar is almost full. Close the lid tightly.",
+        "Shake the jar hard for one minute.",
+        "Set it down and leave it for a day. Then look at the layers from the side."
+      ],
+      "whatHappens": "The heaviest bits, like sand and small stones, sink to the bottom first. Silt settles on top of the sand, and tiny clay bits settle last, sometimes after many hours. Bits of humus float on top, showing that soil is a mixture of many parts."
+    },
+    "words": [
+      {
+        "word": "Soil",
+        "meaning": "A mixture of rock bits, humus, water and air that covers much of the land."
+      },
+      {
+        "word": "Humus",
+        "meaning": "The dark part of soil made from rotted plants and animals."
+      },
+      {
+        "word": "Clay",
+        "meaning": "Soil with very tiny, sticky bits that holds a lot of water."
+      },
+      {
+        "word": "Sand",
+        "meaning": "Soil with big, gritty bits that lets water drain quickly."
+      },
+      {
+        "word": "Loam",
+        "meaning": "A rich mix of sand, silt, clay and humus that is good for growing."
+      },
+      {
+        "word": "Bedrock",
+        "meaning": "The solid rock found deep under the soil."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is humus?",
+        "answer": "Rotted plants and animals",
+        "wrong": [
+          "Tiny pieces of glass",
+          "Melted snow and ice",
+          "Small round pebbles"
+        ],
+        "why": "Humus is the dark part of soil made of <b>rotted plants and animals</b>."
+      },
+      {
+        "q": "Which soil lets water drain through the fastest?",
+        "answer": "Sandy soil",
+        "wrong": [
+          "Clay soil",
+          "Wet clay",
+          "Packed clay"
+        ],
+        "why": "<b>Sandy soil</b> has big bits with large gaps, so water drains quickly."
+      },
+      {
+        "q": "Which soil feels sticky when it is wet?",
+        "answer": "Clay",
+        "wrong": [
+          "Sand",
+          "Gravel",
+          "Pebbles"
+        ],
+        "why": "<b>Clay</b> has tiny bits that stick together when wet."
+      },
+      {
+        "q": "Which soil is best for growing most plants?",
+        "answer": "Loam",
+        "wrong": [
+          "Pure sand",
+          "Pure clay",
+          "Bedrock"
+        ],
+        "why": "<b>Loam</b> holds water, drains well and has lots of humus."
+      },
+      {
+        "q": "Which soil layer is darkest and has the most living things?",
+        "answer": "Topsoil",
+        "wrong": [
+          "Subsoil",
+          "Bedrock",
+          "Deep rock"
+        ],
+        "why": "<b>Topsoil</b> is full of humus and tiny living things."
+      },
+      {
+        "q": "What breaks big rocks into the tiny bits in soil?",
+        "answer": "Rain, ice, wind and roots",
+        "wrong": [
+          "Sunlight turning them to sand",
+          "Rocks melting each summer",
+          "Animals eating the rocks"
+        ],
+        "why": "Over a long time, <b>rain, ice, wind and roots</b> break rocks apart."
+      },
+      {
+        "q": "In a soil shake jar, what settles at the bottom first?",
+        "answer": "Sand and small stones",
+        "wrong": [
+          "Floating bits of humus",
+          "Tiny pieces of clay",
+          "Clear water"
+        ],
+        "why": "The heaviest bits, <b>sand and small stones</b>, sink first."
+      },
+      {
+        "q": "What would happen if you planted a garden in pure sand?",
+        "answer": "Water would drain away fast",
+        "wrong": [
+          "Water would stay in puddles",
+          "Plants would grow fastest",
+          "The sand would turn to clay"
+        ],
+        "why": "Sand has big gaps, so <b>water would drain away fast</b> and plants would dry out."
+      },
+      {
+        "q": "Why does much of the Canadian Shield have forests instead of big farms?",
+        "answer": "Its soil is thin over rock",
+        "wrong": [
+          "It never gets any rain",
+          "Its soil is too deep",
+          "It is always covered in sand"
+        ],
+        "why": "<b>Its soil is thin over rock</b>, so it is hard to farm."
+      },
+      {
+        "q": "About how long can it take to make a few centimetres of soil?",
+        "answer": "Hundreds of years",
+        "wrong": [
+          "One afternoon",
+          "About one week",
+          "About one month"
+        ],
+        "why": "Soil forms very slowly, taking <b>hundreds of years</b> for a few centimetres."
+      }
+    ]
+  },
+  {
+    "id": "s3-living-soil",
+    "grade": "g3",
+    "title": "Living Soil: Worms, Compost and Erosion",
+    "emoji": "🪱",
+    "topic": "Soils",
+    "lesson": [
+      {
+        "emoji": "🪱",
+        "heading": "Soil is alive",
+        "text": "Healthy soil is home to earthworms, beetles, ants, fungi and billions of tiny living things too small to see. These living things help break down dead leaves and turn them into humus. They are nature's clean-up crew."
+      },
+      {
+        "emoji": "🕳️",
+        "heading": "Earthworms, the soil helpers",
+        "text": "Earthworms tunnel through the soil, making spaces for air and water to reach plant roots. They eat dead plant bits and leave behind castings, which are rich in food for plants. Earthworms breathe through their skin, which is why they come up when the ground is soaked."
+      },
+      {
+        "emoji": "🍂",
+        "heading": "Decomposers",
+        "text": "Decomposers are living things that break down dead plants and animals. Worms, fungi like mushrooms, and tiny bacteria are all decomposers. Without them, dead leaves would pile up forever."
+      },
+      {
+        "emoji": "🥕",
+        "heading": "Composting",
+        "text": "Composting is a way to turn food scraps and yard waste into rich soil. Fruit and vegetable peels, coffee grounds and dry leaves go in a bin, and decomposers do the rest. Many Ontario towns collect food scraps in green bins for composting."
+      },
+      {
+        "emoji": "🌧️",
+        "heading": "Erosion",
+        "text": "Erosion is when wind or water carries soil away. Bare soil with no plants washes away easily in heavy rain. Plant roots act like a net that holds soil in place."
+      },
+      {
+        "emoji": "🛡️",
+        "heading": "Protecting our soil",
+        "text": "Farmers protect soil by planting rows of trees to block wind and by leaving old stalks on the fields. At home, we can compost and keep plants growing on bare ground. Healthy soil grows the food we eat."
+      }
+    ],
+    "facts": [
+      "Earthworms have no eyes, but they can sense light through their skin.",
+      "Earthworms are not originally from most of Canada; the ice age glaciers wiped them out, and many came later with settlers from Europe.",
+      "Fungi under a forest floor can spread out in thread-like networks that stretch a very long way."
+    ],
+    "tryIt": {
+      "title": "Erosion Rainstorm",
+      "materials": [
+        "2 baking pans or plastic trays",
+        "Soil",
+        "Grass sod, moss or a thick layer of leaves",
+        "A watering can or cup with water",
+        "2 books"
+      ],
+      "steps": [
+        "Do this outside with an adult. Fill both trays with soil.",
+        "Leave one tray bare. Cover the other with grass sod, moss or a thick layer of leaves.",
+        "Prop one end of each tray on a book so they slope.",
+        "Pour the same amount of water slowly on the high end of each tray, like rain.",
+        "Look at the water that runs off the bottom of each tray. Which is muddier?"
+      ],
+      "whatHappens": "Water running off the bare soil is brown and carries lots of soil away. The covered tray loses much less soil because plants and leaves slow the water and roots hold the soil. This is why plants help stop erosion."
+    },
+    "words": [
+      {
+        "word": "Decomposer",
+        "meaning": "A living thing that breaks down dead plants and animals."
+      },
+      {
+        "word": "Compost",
+        "meaning": "Rich soil made when food scraps and leaves break down."
+      },
+      {
+        "word": "Erosion",
+        "meaning": "When wind or water carries soil or rock away."
+      },
+      {
+        "word": "Castings",
+        "meaning": "Worm droppings that are full of food for plants."
+      },
+      {
+        "word": "Fungi",
+        "meaning": "Living things like mushrooms and moulds that help break down dead material."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is a decomposer?",
+        "answer": "A living thing that breaks down dead things",
+        "wrong": [
+          "A machine that digs up deep soil",
+          "A plant that grows very tall trees",
+          "A rock that slowly turns into sand"
+        ],
+        "why": "A decomposer is <b>a living thing that breaks down dead things</b>."
+      },
+      {
+        "q": "Which is a decomposer?",
+        "answer": "A mushroom",
+        "wrong": [
+          "A rock",
+          "A robin",
+          "A rabbit"
+        ],
+        "why": "<b>A mushroom</b> is a fungus that breaks down dead material."
+      },
+      {
+        "q": "How do earthworm tunnels help plants?",
+        "answer": "They let air and water in",
+        "wrong": [
+          "They keep all water out",
+          "They make the soil harder",
+          "They block the plant roots"
+        ],
+        "why": "Tunnels <b>let air and water in</b> to reach roots."
+      },
+      {
+        "q": "How do earthworms breathe?",
+        "answer": "Through their skin",
+        "wrong": [
+          "Through their gills",
+          "Through their nose",
+          "Through their mouth"
+        ],
+        "why": "Earthworms breathe <b>through their skin</b>."
+      },
+      {
+        "q": "Which can go in a compost bin?",
+        "answer": "Banana peels",
+        "wrong": [
+          "Glass jars",
+          "Plastic bags",
+          "Metal cans"
+        ],
+        "why": "<b>Banana peels</b> rot and become compost; glass, plastic and metal do not."
+      },
+      {
+        "q": "What is erosion?",
+        "answer": "Wind or water carrying soil away",
+        "wrong": [
+          "Worms making new soil",
+          "Rocks growing in the ground",
+          "Seeds sprouting in spring"
+        ],
+        "why": "Erosion is <b>wind or water carrying soil away</b>."
+      },
+      {
+        "q": "Why do plants help stop erosion?",
+        "answer": "Their roots hold soil",
+        "wrong": [
+          "They make it rain less",
+          "They eat the extra soil",
+          "They turn soil into rock"
+        ],
+        "why": "<b>Their roots hold soil</b> like a net."
+      },
+      {
+        "q": "What would happen if all the decomposers disappeared?",
+        "answer": "Dead leaves would pile up",
+        "wrong": [
+          "Plants would grow faster",
+          "Soil would get much richer",
+          "Leaves would never fall"
+        ],
+        "why": "No one would break them down, so <b>dead leaves would pile up</b>."
+      },
+      {
+        "q": "In the erosion test, which tray loses more soil?",
+        "answer": "The bare tray",
+        "wrong": [
+          "The tray with grass",
+          "The tray with leaves",
+          "The tray with moss"
+        ],
+        "why": "Nothing protects it, so <b>the bare tray</b> loses more soil."
+      },
+      {
+        "q": "Why do earthworms come up after heavy rain?",
+        "answer": "Soaked soil makes it hard to breathe",
+        "wrong": [
+          "They want to drink the rain",
+          "They are looking for the Sun",
+          "They need to lay eggs on top"
+        ],
+        "why": "Worms breathe through their skin, and <b>soaked soil makes it hard to breathe</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-solar-system",
+    "grade": "g3",
+    "title": "Our Solar System",
+    "emoji": "🪐",
+    "topic": "Space",
+    "lesson": [
+      {
+        "emoji": "☀️",
+        "heading": "The Sun is a star",
+        "text": "The Sun is a star, a giant ball of very hot gas. It gives us light and heat. It is so big that more than a million Earths could fit inside it."
+      },
+      {
+        "emoji": "🪐",
+        "heading": "Eight planets",
+        "text": "Eight planets travel around the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. The path a planet takes around the Sun is called its orbit. Gravity from the Sun keeps the planets in their orbits."
+      },
+      {
+        "emoji": "🪨",
+        "heading": "Rocky planets",
+        "text": "The four planets closest to the Sun are small and rocky. Mercury is closest to the Sun. Venus is the hottest planet because its thick clouds trap heat. Mars is called the red planet because of its rusty, red dust."
+      },
+      {
+        "emoji": "🌀",
+        "heading": "Giant planets",
+        "text": "The four outer planets are giants made mostly of gas or ice. Jupiter is the biggest planet of all. Saturn has bright rings made of ice and rock, and Uranus and Neptune are icy blue giants far from the Sun."
+      },
+      {
+        "emoji": "🌗",
+        "heading": "Day, night and years",
+        "text": "Earth spins like a top. When your side faces the Sun it is day, and when it faces away it is night. One full spin takes about 24 hours, and one trip around the Sun takes about 365 days, which is one year."
+      },
+      {
+        "emoji": "🌍",
+        "heading": "Our special home",
+        "text": "Earth is the only planet we know of with liquid water on its surface and living things. It is not too hot and not too cold. Its air protects us and gives us oxygen to breathe."
+      }
+    ],
+    "facts": [
+      "Venus is hotter than Mercury, even though Mercury is closer to the Sun.",
+      "Sunlight takes about 8 minutes to travel from the Sun to Earth.",
+      "Saturn is so light for its size that it would float in a giant enough bathtub of water."
+    ],
+    "tryIt": {
+      "title": "Make Day and Night",
+      "materials": [
+        "A flashlight",
+        "A ball or orange",
+        "A sticker or small piece of tape",
+        "A dark room"
+      ],
+      "steps": [
+        "Put a sticker on the ball to show where you live.",
+        "Ask a helper to hold the flashlight still and shine it at the ball. The flashlight is the Sun.",
+        "Turn off the room lights.",
+        "Slowly spin the ball in place, the same way each time.",
+        "Watch when the sticker is in the light and when it is in the dark."
+      ],
+      "whatHappens": "Only one half of the ball is lit at a time. As the ball spins, the sticker moves from the light side (day) to the dark side (night). Earth's spinning, not the Sun moving around us, is what gives us day and night."
+    },
+    "words": [
+      {
+        "word": "Star",
+        "meaning": "A huge ball of hot, glowing gas in space, like our Sun."
+      },
+      {
+        "word": "Planet",
+        "meaning": "A large, round object that travels around a star."
+      },
+      {
+        "word": "Orbit",
+        "meaning": "The path an object takes around another object in space."
+      },
+      {
+        "word": "Solar system",
+        "meaning": "The Sun and everything that travels around it."
+      },
+      {
+        "word": "Rotate",
+        "meaning": "To spin around like a top."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is the Sun?",
+        "answer": "A star",
+        "wrong": [
+          "A planet",
+          "A moon",
+          "A comet"
+        ],
+        "why": "The Sun is <b>a star</b>, a giant ball of hot gas."
+      },
+      {
+        "q": "How many planets travel around our Sun?",
+        "answer": "Eight",
+        "wrong": [
+          "Five",
+          "Ten",
+          "Twelve"
+        ],
+        "why": "There are <b>eight</b> planets in our solar system."
+      },
+      {
+        "q": "Which planet is the biggest?",
+        "answer": "Jupiter",
+        "wrong": [
+          "Earth",
+          "Mars",
+          "Mercury"
+        ],
+        "why": "<b>Jupiter</b> is the largest planet."
+      },
+      {
+        "q": "Which planet is the hottest?",
+        "answer": "Venus",
+        "wrong": [
+          "Mercury",
+          "Mars",
+          "Neptune"
+        ],
+        "why": "<b>Venus</b> is hottest because its thick clouds trap heat."
+      },
+      {
+        "q": "Which planet is closest to the Sun?",
+        "answer": "Mercury",
+        "wrong": [
+          "Venus",
+          "Earth",
+          "Saturn"
+        ],
+        "why": "<b>Mercury</b> is the closest planet to the Sun."
+      },
+      {
+        "q": "Why is Mars called the red planet?",
+        "answer": "It has rusty red dust",
+        "wrong": [
+          "It is covered in lava",
+          "It is very, very hot",
+          "It has red oceans"
+        ],
+        "why": "Mars looks red because <b>it has rusty red dust</b>."
+      },
+      {
+        "q": "What causes day and night on Earth?",
+        "answer": "Earth spinning",
+        "wrong": [
+          "The Sun turning off",
+          "The Moon blocking light",
+          "Clouds covering the Sun"
+        ],
+        "why": "<b>Earth spinning</b> turns our side toward and away from the Sun."
+      },
+      {
+        "q": "How long does Earth take to go once around the Sun?",
+        "answer": "About 365 days",
+        "wrong": [
+          "About 24 hours",
+          "About 7 days",
+          "About 30 days"
+        ],
+        "why": "One orbit takes <b>about 365 days</b>, which is a year."
+      },
+      {
+        "q": "What keeps the planets moving in orbit around the Sun?",
+        "answer": "The Sun's gravity",
+        "wrong": [
+          "Strong space winds",
+          "Giant magnets",
+          "Friction in space"
+        ],
+        "why": "<b>The Sun's gravity</b> holds the planets in their orbits."
+      },
+      {
+        "q": "What would happen if Earth stopped spinning?",
+        "answer": "Days and nights would be very long",
+        "wrong": [
+          "It would always be noon everywhere",
+          "The Sun would go dark",
+          "We would get more seasons"
+        ],
+        "why": "Each side would face the Sun for a very long time, so <b>days and nights would be very long</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-moon-and-canada-in-space",
+    "grade": "g3",
+    "title": "The Moon and Canada in Space",
+    "emoji": "🌙",
+    "topic": "Space",
+    "lesson": [
+      {
+        "emoji": "🌕",
+        "heading": "Our Moon",
+        "text": "The Moon travels around Earth, taking about a month for each trip. It is about 384,000 kilometres away. The Moon doesn't make its own light; it shines because sunlight bounces off it."
+      },
+      {
+        "emoji": "🌓",
+        "heading": "Phases of the Moon",
+        "text": "As the Moon goes around Earth, we see different amounts of its sunlit side. That's why it seems to change shape from a thin crescent to a full, round Moon and back again. These shapes are called phases."
+      },
+      {
+        "emoji": "🕳️",
+        "heading": "Craters",
+        "text": "The Moon is covered in round holes called craters. They were made when space rocks crashed into it. The Moon has no wind or rain to wear them away, so craters last for a very long time."
+      },
+      {
+        "emoji": "🦾",
+        "heading": "The Canadarm",
+        "text": "Canada built the Canadarm, a robotic arm first used on a space shuttle in 1981. It grabbed satellites and helped astronauts work in space. Canadarm2 helped build the International Space Station and still works there today."
+      },
+      {
+        "emoji": "👨‍🚀",
+        "heading": "Canadian astronauts",
+        "text": "Marc Garneau became the first Canadian in space in 1984. Roberta Bondar was the first Canadian woman in space, and Chris Hadfield was the first Canadian to command the International Space Station. Jeremy Hansen was chosen as the first Canadian to fly around the Moon on NASA's Artemis II mission."
+      },
+      {
+        "emoji": "🛰️",
+        "heading": "Living in space",
+        "text": "On the space station, astronauts float because they are falling around Earth together with the station. They strap themselves into sleeping bags so they don't drift away. Water is carefully recycled because there's no tap in space."
+      }
+    ],
+    "facts": [
+      "Footprints left on the Moon by astronauts can last for millions of years because there is no wind to blow them away.",
+      "We always see the same side of the Moon from Earth.",
+      "The International Space Station circles Earth about 16 times a day."
+    ],
+    "tryIt": {
+      "title": "Make Moon Craters",
+      "materials": [
+        "A baking pan",
+        "Flour (about 4 cups)",
+        "Cocoa powder or chocolate drink mix",
+        "Marbles, small balls and pebbles of different sizes",
+        "Newspaper"
+      ],
+      "steps": [
+        "Spread newspaper on the floor and set the pan on it.",
+        "Fill the pan with about 3 cm of flour and smooth the top.",
+        "Sprinkle a thin layer of cocoa powder on top.",
+        "Drop a marble from waist height and look at the hole. Then drop it from higher up.",
+        "Try bigger and smaller objects and compare the craters."
+      ],
+      "whatHappens": "Each object makes a round crater and throws white flour out over the cocoa, just like rays around real Moon craters. Bigger and faster objects make bigger craters. Space rocks hit the Moon at very high speeds, which is why some craters are huge."
+    },
+    "words": [
+      {
+        "word": "Moon",
+        "meaning": "A natural object that travels around a planet."
+      },
+      {
+        "word": "Phases",
+        "meaning": "The different shapes the Moon seems to have as we see more or less of its lit side."
+      },
+      {
+        "word": "Crater",
+        "meaning": "A round hole made when a space rock crashes into a surface."
+      },
+      {
+        "word": "Astronaut",
+        "meaning": "A person trained to travel and work in space."
+      },
+      {
+        "word": "Canadarm",
+        "meaning": "A robotic arm built in Canada to work in space."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Why does the Moon shine?",
+        "answer": "Sunlight bounces off it",
+        "wrong": [
+          "It makes its own fire",
+          "It is full of light bulbs",
+          "It is a giant star"
+        ],
+        "why": "The Moon shines because <b>sunlight bounces off it</b>."
+      },
+      {
+        "q": "About how long does the Moon take to go around Earth?",
+        "answer": "About a month",
+        "wrong": [
+          "About a day",
+          "About a year",
+          "About an hour"
+        ],
+        "why": "Each trip around Earth takes <b>about a month</b>."
+      },
+      {
+        "q": "What are the Moon's changing shapes called?",
+        "answer": "Phases",
+        "wrong": [
+          "Craters",
+          "Orbits",
+          "Seasons"
+        ],
+        "why": "The Moon's shapes are called <b>phases</b>."
+      },
+      {
+        "q": "How were the Moon's craters made?",
+        "answer": "Space rocks crashed into it",
+        "wrong": [
+          "Rain wore holes in it",
+          "Astronauts dug them out",
+          "Rivers washed it away"
+        ],
+        "why": "Craters formed when <b>space rocks crashed into it</b>."
+      },
+      {
+        "q": "What is the Canadarm?",
+        "answer": "A robotic arm for space",
+        "wrong": [
+          "A Canadian rocket ship",
+          "A telescope on a mountain",
+          "A space station kitchen"
+        ],
+        "why": "The Canadarm is <b>a robotic arm for space</b>, built in Canada."
+      },
+      {
+        "q": "Who was the first Canadian in space?",
+        "answer": "Marc Garneau",
+        "wrong": [
+          "Chris Hadfield",
+          "Jeremy Hansen",
+          "Roberta Bondar"
+        ],
+        "why": "<b>Marc Garneau</b> went to space in 1984."
+      },
+      {
+        "q": "Who was the first Canadian woman in space?",
+        "answer": "Roberta Bondar",
+        "wrong": [
+          "Marc Garneau",
+          "Chris Hadfield",
+          "Jeremy Hansen"
+        ],
+        "why": "<b>Roberta Bondar</b> was the first Canadian woman in space."
+      },
+      {
+        "q": "Why do Moon craters last so long?",
+        "answer": "No wind or rain wears them away",
+        "wrong": [
+          "The Moon is made of steel",
+          "Astronauts fix them each year",
+          "They are filled with ice"
+        ],
+        "why": "<b>No wind or rain wears them away</b> on the Moon."
+      },
+      {
+        "q": "What would happen if you dropped a marble from higher up onto flour?",
+        "answer": "It would make a bigger crater",
+        "wrong": [
+          "It would make a smaller crater",
+          "It would make no crater",
+          "It would bounce out"
+        ],
+        "why": "A faster fall hits harder, so <b>it would make a bigger crater</b>."
+      },
+      {
+        "q": "Why do astronauts strap into their sleeping bags in space?",
+        "answer": "So they don't float away",
+        "wrong": [
+          "To keep out space bugs",
+          "Because beds are too cold",
+          "So they wake up early"
+        ],
+        "why": "Everything floats on the station, so they strap in <b>so they don't float away</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-bones-muscles-heart",
+    "grade": "g3",
+    "title": "Your Amazing Body: Bones, Muscles and Heart",
+    "emoji": "🦴",
+    "topic": "Human body",
+    "lesson": [
+      {
+        "emoji": "🦴",
+        "heading": "Your skeleton",
+        "text": "Your skeleton is the frame of bones inside your body. It holds you up, gives you your shape and protects soft parts. Your skull protects your brain, and your ribs protect your heart and lungs."
+      },
+      {
+        "emoji": "🔢",
+        "heading": "Counting bones",
+        "text": "A baby is born with about 300 bones. As children grow, some bones join together. An adult has 206 bones, and more than half of them are in the hands and feet."
+      },
+      {
+        "emoji": "💪",
+        "heading": "Muscles move you",
+        "text": "You have more than 600 muscles. Muscles can only pull, not push, so they often work in pairs. When you bend your arm, one muscle pulls and the muscle on the other side relaxes."
+      },
+      {
+        "emoji": "❤️",
+        "heading": "Your heart is a pump",
+        "text": "Your heart is a muscle about the size of your fist. It pumps blood all around your body through tubes called blood vessels. Blood carries oxygen and food to every part of you."
+      },
+      {
+        "emoji": "🫁",
+        "heading": "Lungs and breathing",
+        "text": "When you breathe in, your lungs fill with air. Oxygen from the air goes into your blood, and a waste gas called carbon dioxide comes out when you breathe out. When you run, you breathe faster and your heart beats faster to get more oxygen to your muscles."
+      },
+      {
+        "emoji": "🥦",
+        "heading": "Keeping your body strong",
+        "text": "Exercise makes your muscles, heart and bones stronger. Foods with calcium, like milk and yogurt, help build strong bones. Sleep, water and wearing a helmet when you bike or skate also help keep your body safe."
+      }
+    ],
+    "facts": [
+      "The smallest bone in your body is in your ear and is about the size of a grain of rice.",
+      "Your thigh bone, the femur, is the longest bone in your body.",
+      "Your heart beats about 100,000 times every day."
+    ],
+    "tryIt": {
+      "title": "Find Your Pulse",
+      "materials": [
+        "A clock or timer with seconds",
+        "Paper and pencil"
+      ],
+      "steps": [
+        "Put two fingers (not your thumb) gently on the inside of your wrist, below your thumb.",
+        "Feel for a small, steady beat. That's your pulse.",
+        "Count the beats for 15 seconds while sitting still. Write the number down.",
+        "Do 30 jumping jacks, then count your pulse for 15 seconds again.",
+        "Compare the two numbers."
+      ],
+      "whatHappens": "Your pulse is much faster after exercise. Your working muscles need more oxygen, so your heart pumps faster to send more blood to them. After a few minutes of rest, your pulse slows down again."
+    },
+    "words": [
+      {
+        "word": "Skeleton",
+        "meaning": "The frame of bones that holds up and protects your body."
+      },
+      {
+        "word": "Muscle",
+        "meaning": "A body part that pulls on bones to make you move."
+      },
+      {
+        "word": "Heart",
+        "meaning": "The muscle that pumps blood around your body."
+      },
+      {
+        "word": "Lungs",
+        "meaning": "The organs you use to breathe air in and out."
+      },
+      {
+        "word": "Pulse",
+        "meaning": "The beat you can feel as your heart pumps blood."
+      }
+    ],
+    "questions": [
+      {
+        "q": "How many bones does an adult have?",
+        "answer": "206",
+        "wrong": [
+          "100",
+          "52",
+          "500"
+        ],
+        "why": "An adult skeleton has <b>206</b> bones."
+      },
+      {
+        "q": "Why does a baby have more bones than an adult?",
+        "answer": "Some bones join as you grow",
+        "wrong": [
+          "Adults lose bones each year",
+          "Babies grow extra bones",
+          "Bones melt away with age"
+        ],
+        "why": "<b>Some bones join as you grow</b>, so the total goes down."
+      },
+      {
+        "q": "What protects your brain?",
+        "answer": "Your skull",
+        "wrong": [
+          "Your ribs",
+          "Your spine",
+          "Your kneecap"
+        ],
+        "why": "<b>Your skull</b> is a hard bone case around your brain."
+      },
+      {
+        "q": "Muscles move your bones by...",
+        "answer": "Pulling on them",
+        "wrong": [
+          "Pushing on them",
+          "Melting them",
+          "Spinning them"
+        ],
+        "why": "Muscles can only pull, so they move bones by <b>pulling on them</b>."
+      },
+      {
+        "q": "What does your heart do?",
+        "answer": "Pumps blood around your body",
+        "wrong": [
+          "Helps you digest your food",
+          "Moves air into your body",
+          "Holds your skeleton together"
+        ],
+        "why": "Your heart <b>pumps blood around your body</b>."
+      },
+      {
+        "q": "What gas does your blood pick up in your lungs?",
+        "answer": "Oxygen",
+        "wrong": [
+          "Carbon dioxide",
+          "Helium",
+          "Smoke"
+        ],
+        "why": "Your lungs put <b>oxygen</b> into your blood."
+      },
+      {
+        "q": "Which bone is the longest in your body?",
+        "answer": "The femur",
+        "wrong": [
+          "The skull",
+          "A rib",
+          "A toe bone"
+        ],
+        "why": "<b>The femur</b>, your thigh bone, is the longest."
+      },
+      {
+        "q": "What would happen to your pulse after you run a race?",
+        "answer": "It would get faster",
+        "wrong": [
+          "It would get slower",
+          "It would stop for a while",
+          "It would stay exactly the same"
+        ],
+        "why": "Muscles need more oxygen, so your pulse <b>would get faster</b>."
+      },
+      {
+        "q": "Which food helps build strong bones?",
+        "answer": "Milk and yogurt",
+        "wrong": [
+          "Candy and pop",
+          "Chips and fries",
+          "Gum and lollipops"
+        ],
+        "why": "<b>Milk and yogurt</b> have calcium, which builds bones."
+      },
+      {
+        "q": "About how big is your heart?",
+        "answer": "About the size of your fist",
+        "wrong": [
+          "About the size of a pea",
+          "About the size of your head",
+          "About the size of a car tire"
+        ],
+        "why": "Your heart is <b>about the size of your fist</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-animal-adaptations",
+    "grade": "g3",
+    "title": "Animal Adaptations",
+    "emoji": "🦫",
+    "topic": "Animals",
+    "lesson": [
+      {
+        "emoji": "🧬",
+        "heading": "What is an adaptation?",
+        "text": "An adaptation is a body part or behaviour that helps an animal survive in its home. Thick fur, sharp claws, webbed feet and moving south for winter are all adaptations. Animals in different places have different adaptations."
+      },
+      {
+        "emoji": "🦫",
+        "heading": "The busy beaver",
+        "text": "Beavers have strong orange front teeth that never stop growing, so they can chew through trees. Their flat tail helps them steer when swimming and slap the water to warn others. Webbed back feet make them strong swimmers."
+      },
+      {
+        "emoji": "🐻‍❄️",
+        "heading": "Built for the cold",
+        "text": "Polar bears have thick fur and a layer of fat called blubber that keeps them warm. Under their white fur, their skin is black, which helps soak up heat. Snowshoe hares grow white fur in winter to hide in the snow."
+      },
+      {
+        "emoji": "🦇",
+        "heading": "Finding food in the dark",
+        "text": "Bats are not blind; they can see. Many bats also use echolocation: they make high sounds and listen for the echoes to find insects in the dark. Owls have big eyes and super hearing to hunt at night."
+      },
+      {
+        "emoji": "🐸",
+        "heading": "Winter survival plans",
+        "text": "Some animals migrate, like Canada geese flying south. Some hibernate, like groundhogs, sleeping deeply through the winter. The wood frog can partly freeze in winter and thaw out again in spring."
+      },
+      {
+        "emoji": "🦎",
+        "heading": "Hide and seek",
+        "text": "Camouflage is colouring that helps an animal blend in with its home. A fawn's spots look like sunlight on the forest floor. Camouflage helps animals hide from predators or sneak up on prey."
+      }
+    ],
+    "facts": [
+      "Beaver teeth are orange because they contain iron, which makes them extra strong.",
+      "A polar bear's fur hairs are not really white; they are see-through and hollow.",
+      "Wood frogs can survive with much of their body frozen during the winter."
+    ],
+    "tryIt": {
+      "title": "Blubber Glove",
+      "materials": [
+        "A bowl of ice water",
+        "4 zip-top bags",
+        "Vegetable shortening (about 1 cup)",
+        "Duct tape",
+        "A spoon"
+      ],
+      "steps": [
+        "Fill one bag with shortening. Turn a second bag inside out and push it inside the first, so the shortening is sandwiched between the bags.",
+        "Tape the tops of the two bags together. This is your blubber glove.",
+        "Put one hand in an empty bag (no blubber) and the other hand in the blubber glove.",
+        "Dip both hands into the ice water at the same time.",
+        "Compare how cold each hand feels after 30 seconds. Take your hands out if they get too cold."
+      ],
+      "whatHappens": "The hand in the blubber glove stays much warmer. The fat is an insulator, which means it slows heat from leaving your hand. Whales, seals and polar bears have thick blubber that works the same way in icy water."
+    },
+    "words": [
+      {
+        "word": "Adaptation",
+        "meaning": "A body part or behaviour that helps a living thing survive."
+      },
+      {
+        "word": "Camouflage",
+        "meaning": "Colours or patterns that help an animal blend in."
+      },
+      {
+        "word": "Hibernate",
+        "meaning": "To sleep deeply through the winter."
+      },
+      {
+        "word": "Migrate",
+        "meaning": "To travel to a new place when the seasons change."
+      },
+      {
+        "word": "Echolocation",
+        "meaning": "Finding things by making sounds and listening for echoes."
+      },
+      {
+        "word": "Blubber",
+        "meaning": "A thick layer of fat that keeps some animals warm."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is an adaptation?",
+        "answer": "Something that helps an animal survive",
+        "wrong": [
+          "A kind of food animals eat",
+          "A place where all animals live",
+          "A game that young animals play"
+        ],
+        "why": "An adaptation is <b>something that helps an animal survive</b>."
+      },
+      {
+        "q": "Why do beavers' teeth never wear away?",
+        "answer": "They keep growing",
+        "wrong": [
+          "They are made of rock",
+          "Beavers never chew wood",
+          "They fall out each week"
+        ],
+        "why": "Beaver teeth <b>keep growing</b> all their lives."
+      },
+      {
+        "q": "Are bats blind?",
+        "answer": "No, bats can see",
+        "wrong": [
+          "Yes, all bats are blind",
+          "Yes, but only in winter",
+          "Only baby bats can see"
+        ],
+        "why": "<b>No, bats can see</b>; many also use echolocation."
+      },
+      {
+        "q": "How does echolocation work?",
+        "answer": "Making sounds and hearing echoes",
+        "wrong": [
+          "Smelling flowers from far away",
+          "Seeing colours in the dark",
+          "Feeling the wind with wings"
+        ],
+        "why": "Bats find food by <b>making sounds and hearing echoes</b>."
+      },
+      {
+        "q": "What colour is a polar bear's skin?",
+        "answer": "Black",
+        "wrong": [
+          "White",
+          "Pink",
+          "Orange"
+        ],
+        "why": "Under its fur, a polar bear's skin is <b>black</b>."
+      },
+      {
+        "q": "What do groundhogs do in winter?",
+        "answer": "Hibernate",
+        "wrong": [
+          "Migrate",
+          "Fly south",
+          "Grow wings"
+        ],
+        "why": "Groundhogs <b>hibernate</b>, sleeping deeply all winter."
+      },
+      {
+        "q": "Why does a snowshoe hare turn white in winter?",
+        "answer": "To hide in the snow",
+        "wrong": [
+          "To stay cooler",
+          "To scare away bears",
+          "To find more food"
+        ],
+        "why": "White fur is camouflage <b>to hide in the snow</b>."
+      },
+      {
+        "q": "Canada geese flying south for winter is an example of...",
+        "answer": "Migration",
+        "wrong": [
+          "Hibernation",
+          "Camouflage",
+          "Echolocation"
+        ],
+        "why": "Travelling when seasons change is <b>migration</b>."
+      },
+      {
+        "q": "What would happen to a white snowshoe hare if the snow melted early?",
+        "answer": "It would be easier to spot",
+        "wrong": [
+          "It would be harder to see",
+          "It would hibernate at once",
+          "It would grow blubber"
+        ],
+        "why": "White fur on brown ground stands out, so <b>it would be easier to spot</b>."
+      },
+      {
+        "q": "How does blubber help a seal?",
+        "answer": "It keeps the seal warm",
+        "wrong": [
+          "It helps the seal see",
+          "It makes the seal fly",
+          "It keeps the seal cool"
+        ],
+        "why": "Blubber is a fat layer that <b>keeps the seal warm</b> in icy water."
+      }
+    ]
+  },
+  {
+    "id": "s3-canadian-ecosystems",
+    "grade": "g3",
+    "title": "Canada's Wild Places",
+    "emoji": "🌲",
+    "topic": "Animals",
+    "lesson": [
+      {
+        "emoji": "🗺️",
+        "heading": "What is an ecosystem?",
+        "text": "An ecosystem is a community of living things, like plants and animals, together with the non-living things around them, like water, soil and sunlight. Everything in an ecosystem is connected. Canada has many different ecosystems."
+      },
+      {
+        "emoji": "🌲",
+        "heading": "The boreal forest",
+        "text": "The boreal forest is a huge band of evergreen trees like spruce, pine and fir that stretches across Canada. Moose, black bears, lynx and many songbirds live there. Winters are long and cold."
+      },
+      {
+        "emoji": "❄️",
+        "heading": "The Arctic tundra",
+        "text": "In the far north, the tundra has no tall trees. Under the top layer the ground stays frozen all year; this is called permafrost. Caribou, Arctic foxes, snowy owls and polar bears live in and near the tundra."
+      },
+      {
+        "emoji": "🌾",
+        "heading": "The prairies",
+        "text": "The prairies of Alberta, Saskatchewan and Manitoba were once a sea of tall grasses. Bison, prairie dogs and burrowing owls are prairie animals. Today much of this land is used to grow crops."
+      },
+      {
+        "emoji": "🦆",
+        "heading": "Wetlands, lakes and oceans",
+        "text": "Canada has more lakes than any other country. Wetlands like marshes and bogs are homes for frogs, ducks and turtles, and they clean water like a sponge. Canada also touches three oceans: the Atlantic, Pacific and Arctic."
+      },
+      {
+        "emoji": "🔗",
+        "heading": "Food chains",
+        "text": "A food chain shows who eats whom. Grass is eaten by a snowshoe hare, and the hare may be eaten by a lynx. If one part of the chain disappears, the other living things are affected."
+      }
+    ],
+    "facts": [
+      "Canada has the longest coastline of any country in the world.",
+      "Wood Buffalo National Park in Alberta and the Northwest Territories is one of the largest national parks in the world.",
+      "Caribou travel very long distances each year, and the caribou is on the Canadian 25-cent coin."
+    ],
+    "tryIt": {
+      "title": "Build a Jar Ecosystem",
+      "materials": [
+        "A large clear jar with a lid",
+        "Small pebbles",
+        "Potting soil",
+        "Small plants or moss",
+        "A spray bottle of water"
+      ],
+      "steps": [
+        "Put a layer of pebbles about 2 cm deep in the bottom of the jar.",
+        "Add a layer of soil about 5 cm deep on top.",
+        "Plant the small plants or moss gently in the soil.",
+        "Spray the plants with water a few times and close the lid.",
+        "Set the jar in bright light but not direct hot sun. Watch it every day for two weeks."
+      ],
+      "whatHappens": "Water drops form on the inside of the jar, run back down and water the plants again. The plants, soil, water, air and light all work together in a tiny ecosystem. This shows how living and non-living things in an ecosystem depend on each other."
+    },
+    "words": [
+      {
+        "word": "Ecosystem",
+        "meaning": "Living things and their surroundings, all connected together."
+      },
+      {
+        "word": "Boreal forest",
+        "meaning": "A large northern forest of mostly evergreen trees."
+      },
+      {
+        "word": "Tundra",
+        "meaning": "A cold, treeless land in the far north."
+      },
+      {
+        "word": "Permafrost",
+        "meaning": "Ground that stays frozen all year round."
+      },
+      {
+        "word": "Wetland",
+        "meaning": "Land covered by shallow water, like a marsh or bog."
+      },
+      {
+        "word": "Food chain",
+        "meaning": "A path that shows how energy passes from one living thing to another by eating."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is an ecosystem?",
+        "answer": "Living things and their surroundings",
+        "wrong": [
+          "A kind of tall evergreen tree",
+          "A map of every Canadian city",
+          "A large rock deep underground"
+        ],
+        "why": "An ecosystem is <b>living things and their surroundings</b>, all connected."
+      },
+      {
+        "q": "Which trees mostly grow in the boreal forest?",
+        "answer": "Spruce, pine and fir",
+        "wrong": [
+          "Palm and banana",
+          "Cactus and yucca",
+          "Mango and coconut"
+        ],
+        "why": "The boreal forest is mostly evergreens: <b>spruce, pine and fir</b>."
+      },
+      {
+        "q": "What is permafrost?",
+        "answer": "Ground frozen all year",
+        "wrong": [
+          "Ice on a lake in spring",
+          "Snow on a mountain top",
+          "Frost on a car window"
+        ],
+        "why": "Permafrost is <b>ground frozen all year</b>."
+      },
+      {
+        "q": "Which animal lives on the tundra?",
+        "answer": "Caribou",
+        "wrong": [
+          "Raccoon",
+          "Alligator",
+          "Chipmunk"
+        ],
+        "why": "<b>Caribou</b> live on the Arctic tundra."
+      },
+      {
+        "q": "Which provinces are known as the prairies?",
+        "answer": "Alberta, Saskatchewan and Manitoba",
+        "wrong": [
+          "Ontario, Quebec and Nova Scotia",
+          "British Columbia, Yukon and Nunavut",
+          "PEI, New Brunswick and Newfoundland"
+        ],
+        "why": "The prairie provinces are <b>Alberta, Saskatchewan and Manitoba</b>."
+      },
+      {
+        "q": "How do wetlands help the environment?",
+        "answer": "They clean water",
+        "wrong": [
+          "They melt glaciers",
+          "They make deserts",
+          "They stop all rain"
+        ],
+        "why": "Wetlands soak up and <b>clean water</b> like a sponge."
+      },
+      {
+        "q": "Which three oceans does Canada touch?",
+        "answer": "Atlantic, Pacific and Arctic",
+        "wrong": [
+          "Indian, Pacific and Southern",
+          "Atlantic, Indian and Arctic",
+          "Southern, Arctic and Indian"
+        ],
+        "why": "Canada touches the <b>Atlantic, Pacific and Arctic</b> oceans."
+      },
+      {
+        "q": "In the food chain grass, hare, lynx, what does the hare eat?",
+        "answer": "Grass",
+        "wrong": [
+          "Lynx",
+          "Insects",
+          "Fish"
+        ],
+        "why": "The hare eats <b>grass</b>, and the lynx eats the hare."
+      },
+      {
+        "q": "What would happen to lynx if most snowshoe hares disappeared?",
+        "answer": "Lynx would have less food",
+        "wrong": [
+          "Lynx would have more food",
+          "Lynx would start eating grass",
+          "Nothing would change for lynx"
+        ],
+        "why": "Hares are a main food for lynx, so <b>lynx would have less food</b>."
+      },
+      {
+        "q": "Why are there no tall trees on the tundra?",
+        "answer": "It is very cold with frozen ground",
+        "wrong": [
+          "It is too hot and sunny there",
+          "Animals eat every tree there",
+          "It rains too much every day"
+        ],
+        "why": "<b>It is very cold with frozen ground</b>, so tall trees can't grow deep roots."
+      }
+    ]
+  },
+  {
+    "id": "s3-water-cycle-weather",
+    "grade": "g3",
+    "title": "Weather and the Water Cycle",
+    "emoji": "🌦️",
+    "topic": "Earth and weather",
+    "lesson": [
+      {
+        "emoji": "💧",
+        "heading": "Water on the move",
+        "text": "The water on Earth keeps moving in a big loop called the water cycle. The same water has been going around and around for millions of years. The water you drink today might once have been part of a dinosaur's puddle!"
+      },
+      {
+        "emoji": "☀️",
+        "heading": "Evaporation",
+        "text": "When the Sun warms lakes, oceans and puddles, some water turns into an invisible gas called water vapour. It rises into the air. This is evaporation, and it's why puddles dry up on sunny days."
+      },
+      {
+        "emoji": "☁️",
+        "heading": "Condensation",
+        "text": "High in the sky, the air is cooler, so water vapour turns back into tiny drops of water. Billions of these drops together make clouds. You see condensation on a cold glass of water on a hot day too."
+      },
+      {
+        "emoji": "🌧️",
+        "heading": "Precipitation and collection",
+        "text": "When drops in a cloud join and get too heavy, they fall as precipitation: rain, snow, sleet or hail. The water collects in lakes, rivers, oceans and underground. Then the Sun warms it, and the cycle starts again."
+      },
+      {
+        "emoji": "🌡️",
+        "heading": "Measuring weather",
+        "text": "Weather is what the air is like outside right now. A thermometer measures temperature in degrees Celsius, and a rain gauge measures how much rain falls. Water freezes at 0 degrees Celsius."
+      },
+      {
+        "emoji": "⛈️",
+        "heading": "Wild weather safety",
+        "text": "Thunderstorms, blizzards and tornadoes can be dangerous. When thunder roars, go indoors. In a blizzard stay inside, and in very cold weather cover your skin to prevent frostbite."
+      }
+    ],
+    "facts": [
+      "About 97 percent of Earth's water is salty ocean water.",
+      "A bolt of lightning is several times hotter than the surface of the Sun.",
+      "Every snowflake has six sides or six points."
+    ],
+    "tryIt": {
+      "title": "Water Cycle in a Bag",
+      "materials": [
+        "A clear zip-top bag",
+        "Water",
+        "Blue food colouring (optional)",
+        "A permanent marker",
+        "Tape"
+      ],
+      "steps": [
+        "Draw a sun, clouds and waves on the bag with the marker.",
+        "Pour about 100 mL of water into the bag and add a drop of food colouring.",
+        "Seal the bag tightly.",
+        "Tape the bag to a sunny window.",
+        "Check it every few hours and the next day."
+      ],
+      "whatHappens": "Sunlight warms the water, and some of it evaporates. The vapour cools on the top of the bag and condenses into drops, like a cloud. When the drops get big, they run down the sides like rain, showing the whole water cycle in a bag."
+    },
+    "words": [
+      {
+        "word": "Water cycle",
+        "meaning": "The way water moves between land, sea and sky over and over."
+      },
+      {
+        "word": "Evaporation",
+        "meaning": "When liquid water turns into a gas called water vapour."
+      },
+      {
+        "word": "Condensation",
+        "meaning": "When water vapour cools and turns back into drops of water."
+      },
+      {
+        "word": "Precipitation",
+        "meaning": "Water that falls from clouds as rain, snow, sleet or hail."
+      },
+      {
+        "word": "Thermometer",
+        "meaning": "A tool that measures temperature."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is evaporation?",
+        "answer": "Water turning into a gas",
+        "wrong": [
+          "Water turning into ice",
+          "Water falling as rain",
+          "Water soaking into soil"
+        ],
+        "why": "Evaporation is <b>water turning into a gas</b> called water vapour."
+      },
+      {
+        "q": "What makes clouds form?",
+        "answer": "Water vapour cooling into drops",
+        "wrong": [
+          "Smoke rising from fires",
+          "Wind blowing up dust",
+          "Snow melting in spring"
+        ],
+        "why": "Clouds form from <b>water vapour cooling into drops</b>, which is condensation."
+      },
+      {
+        "q": "Which of these is precipitation?",
+        "answer": "Snow",
+        "wrong": [
+          "Fog on a window",
+          "A puddle",
+          "A lake"
+        ],
+        "why": "<b>Snow</b> falls from clouds, so it is precipitation."
+      },
+      {
+        "q": "Why does a puddle dry up on a sunny day?",
+        "answer": "The water evaporates",
+        "wrong": [
+          "The water freezes",
+          "Birds drink it all",
+          "The water condenses"
+        ],
+        "why": "The Sun's heat makes <b>the water evaporate</b>."
+      },
+      {
+        "q": "Water drops on the outside of a cold glass are an example of...",
+        "answer": "Condensation",
+        "wrong": [
+          "Evaporation",
+          "Precipitation",
+          "Erosion"
+        ],
+        "why": "Vapour in the air cools on the glass, which is <b>condensation</b>."
+      },
+      {
+        "q": "What tool measures temperature?",
+        "answer": "A thermometer",
+        "wrong": [
+          "A rain gauge",
+          "A ruler",
+          "A compass"
+        ],
+        "why": "<b>A thermometer</b> measures temperature."
+      },
+      {
+        "q": "At what temperature does water freeze?",
+        "answer": "0 degrees Celsius",
+        "wrong": [
+          "10 degrees Celsius",
+          "100 degrees Celsius",
+          "50 degrees Celsius"
+        ],
+        "why": "Water freezes at <b>0 degrees Celsius</b>."
+      },
+      {
+        "q": "What should you do when you hear thunder outside?",
+        "answer": "Go indoors",
+        "wrong": [
+          "Stand under a tall tree",
+          "Go swimming in a lake",
+          "Fly a kite"
+        ],
+        "why": "Lightning can strike when thunder is near, so <b>go indoors</b>."
+      },
+      {
+        "q": "What would happen in the water cycle if the Sun stopped warming the Earth?",
+        "answer": "Much less water would evaporate",
+        "wrong": [
+          "More clouds would form",
+          "It would rain much more",
+          "Oceans would get warmer"
+        ],
+        "why": "The Sun drives evaporation, so <b>much less water would evaporate</b>."
+      },
+      {
+        "q": "Most of Earth's water is found in...",
+        "answer": "Salty oceans",
+        "wrong": [
+          "Fresh lakes",
+          "Clouds",
+          "Rivers"
+        ],
+        "why": "About 97 percent of Earth's water is in <b>salty oceans</b>."
+      }
+    ]
+  },
+  {
+    "id": "s3-simple-machines",
+    "grade": "g3",
+    "title": "Simple Machines",
+    "emoji": "⚙️",
+    "topic": "Forces",
+    "lesson": [
+      {
+        "emoji": "🛠️",
+        "heading": "Machines make work easier",
+        "text": "A simple machine is a tool with few or no moving parts that makes work easier. It can change how much force you need or the direction you push or pull. There are six simple machines."
+      },
+      {
+        "emoji": "⚖️",
+        "heading": "Lever",
+        "text": "A lever is a stiff bar that rests on a point called a fulcrum. A seesaw, a bottle opener and a shovel are levers. Pushing down on a long end can lift a heavy load on the short end."
+      },
+      {
+        "emoji": "🛞",
+        "heading": "Wheel and axle",
+        "text": "A wheel and axle is a wheel joined to a rod that turns with it. Doorknobs, wagons and bicycle wheels use them. Turning the big wheel makes it easy to turn the small axle."
+      },
+      {
+        "emoji": "🏗️",
+        "heading": "Pulley",
+        "text": "A pulley is a wheel with a rope around it. Pulling down on the rope lifts a load up. Flagpoles and cranes use pulleys."
+      },
+      {
+        "emoji": "⛰️",
+        "heading": "Ramp, wedge and screw",
+        "text": "A ramp, also called an inclined plane, is a slope that makes it easier to move things up. A wedge, like an axe or a doorstop, pushes things apart. A screw is a ramp wrapped around a pole, like the lid of a jar."
+      },
+      {
+        "emoji": "🚲",
+        "heading": "Machines working together",
+        "text": "A compound machine is made of two or more simple machines. A bicycle uses wheels and axles, levers for the brakes and screws holding it together. Scissors are two levers with wedge-shaped blades."
+      }
+    ],
+    "facts": [
+      "Ancient Egyptians probably used ramps and levers to move giant stones to build the pyramids.",
+      "Your arm works like a lever, with your elbow as the fulcrum.",
+      "Your front teeth are wedges that help you bite into an apple."
+    ],
+    "tryIt": {
+      "title": "Ruler Lever Lift",
+      "materials": [
+        "A 30 cm ruler",
+        "A thick marker or round pencil",
+        "A small paper cup",
+        "10 coins",
+        "Tape"
+      ],
+      "steps": [
+        "Tape the cup to one end of the ruler and put 5 coins in it.",
+        "Put the marker under the ruler as a fulcrum, close to the cup.",
+        "Press down on the other end with one finger. How hard is it?",
+        "Move the fulcrum near the middle and try again, then near your finger.",
+        "Notice where the fulcrum makes lifting easiest."
+      ],
+      "whatHappens": "When the fulcrum is close to the load, the cup lifts with only a small push. When the fulcrum is close to your finger, you have to push much harder. A long lever arm on your side lets a small force lift a bigger load."
+    },
+    "words": [
+      {
+        "word": "Simple machine",
+        "meaning": "A tool with few or no moving parts that makes work easier."
+      },
+      {
+        "word": "Lever",
+        "meaning": "A bar that turns on a fixed point to lift or move things."
+      },
+      {
+        "word": "Fulcrum",
+        "meaning": "The point a lever rests and turns on."
+      },
+      {
+        "word": "Pulley",
+        "meaning": "A wheel with a rope used to lift things."
+      },
+      {
+        "word": "Inclined plane",
+        "meaning": "A ramp; a flat, sloped surface."
+      },
+      {
+        "word": "Wedge",
+        "meaning": "A shape with a thin edge used to split or hold things."
+      }
+    ],
+    "questions": [
+      {
+        "q": "How many simple machines are there?",
+        "answer": "Six",
+        "wrong": [
+          "Two",
+          "Ten",
+          "Twenty"
+        ],
+        "why": "There are <b>six</b> simple machines."
+      },
+      {
+        "q": "What is the point a lever turns on called?",
+        "answer": "The fulcrum",
+        "wrong": [
+          "The axle",
+          "The wedge",
+          "The pulley"
+        ],
+        "why": "A lever rests and turns on <b>the fulcrum</b>."
+      },
+      {
+        "q": "A seesaw is an example of which simple machine?",
+        "answer": "A lever",
+        "wrong": [
+          "A pulley",
+          "A screw",
+          "A wedge"
+        ],
+        "why": "A seesaw is a bar on a fulcrum, so it is <b>a lever</b>."
+      },
+      {
+        "q": "Which simple machine helps raise a flag up a flagpole?",
+        "answer": "A pulley",
+        "wrong": [
+          "A wedge",
+          "A ramp",
+          "A screw"
+        ],
+        "why": "Pulling down on the rope of <b>a pulley</b> raises the flag."
+      },
+      {
+        "q": "What is another name for a ramp?",
+        "answer": "An inclined plane",
+        "wrong": [
+          "A wheel and axle",
+          "A fulcrum",
+          "A pulley"
+        ],
+        "why": "A ramp is also called <b>an inclined plane</b>."
+      },
+      {
+        "q": "An axe splitting wood is which simple machine?",
+        "answer": "A wedge",
+        "wrong": [
+          "A lever",
+          "A pulley",
+          "A wheel"
+        ],
+        "why": "An axe blade is <b>a wedge</b> that pushes wood apart."
+      },
+      {
+        "q": "A jar lid that twists on uses which simple machine?",
+        "answer": "A screw",
+        "wrong": [
+          "A pulley",
+          "A wedge",
+          "A lever"
+        ],
+        "why": "The lid's threads are <b>a screw</b>, a ramp wrapped around."
+      },
+      {
+        "q": "What is a compound machine?",
+        "answer": "Two or more simple machines together",
+        "wrong": [
+          "A machine with no parts",
+          "A machine that runs on gas",
+          "A very tiny simple machine"
+        ],
+        "why": "A compound machine is <b>two or more simple machines together</b>."
+      },
+      {
+        "q": "Where should the fulcrum be to lift a heavy load most easily?",
+        "answer": "Close to the load",
+        "wrong": [
+          "Close to your hand",
+          "Far from the load",
+          "Off the end of the bar"
+        ],
+        "why": "Putting the fulcrum <b>close to the load</b> lets a small push lift it."
+      },
+      {
+        "q": "What would happen if you pushed a heavy box up a longer, gentler ramp?",
+        "answer": "It would take less force",
+        "wrong": [
+          "It would take more force",
+          "It would not move at all",
+          "It would get heavier"
+        ],
+        "why": "A gentler slope spreads the work out, so <b>it would take less force</b>, though you go farther."
+      }
+    ]
+  },
+  {
+    "id": "s3-electricity-safety",
+    "grade": "g3",
+    "title": "Electricity and Staying Safe",
+    "emoji": "⚡",
+    "topic": "Energy",
+    "lesson": [
+      {
+        "emoji": "💡",
+        "heading": "What is electricity?",
+        "text": "Electricity is a kind of energy that powers lights, fridges, computers and many other things. It flows along wires like water flows through a hose. Most of our electricity comes from power plants and reaches our homes through power lines."
+      },
+      {
+        "emoji": "🎈",
+        "heading": "Static electricity",
+        "text": "Static electricity builds up when some things rub together, like a balloon on your hair or socks on a carpet. It can make your hair stand up or give you a tiny shock when you touch a doorknob. Lightning is a giant spark of static electricity."
+      },
+      {
+        "emoji": "🔋",
+        "heading": "Batteries and circuits",
+        "text": "A battery stores energy that turns into electricity. Electricity needs a complete loop, called a circuit, to flow. A light switch opens and closes the circuit to turn a light off and on."
+      },
+      {
+        "emoji": "🔌",
+        "heading": "Conductors and insulators",
+        "text": "Electricity flows easily through conductors, like metal and water. It does not flow well through insulators, like plastic, rubber and wood. Wires are made of metal covered in plastic so the electricity stays inside."
+      },
+      {
+        "emoji": "⚠️",
+        "heading": "Electricity safety rules",
+        "text": "Never put anything except a plug into an outlet, and never touch outlets or switches with wet hands. Stay far away from fallen power lines and tell an adult right away. Never fly kites near power lines or climb towers."
+      },
+      {
+        "emoji": "🌊",
+        "heading": "Where our power comes from",
+        "text": "In Ontario, much electricity comes from nuclear power, from water at dams like those near Niagara Falls, and from wind and the Sun. Saving electricity by turning off lights helps protect the environment."
+      }
+    ],
+    "facts": [
+      "Lightning is a giant spark of static electricity, and it can be hotter than the surface of the Sun.",
+      "Two inventors from Toronto, Henry Woodward and Mathew Evans, patented a light bulb in 1874 and later sold their patent to Thomas Edison.",
+      "Some fish, like the electric eel, can make their own electricity."
+    ],
+    "tryIt": {
+      "title": "Static Electricity Magic",
+      "materials": [
+        "A balloon",
+        "Your hair or a wool sweater",
+        "Small bits of tissue paper",
+        "A tap with a thin stream of water"
+      ],
+      "steps": [
+        "Tear tissue paper into tiny bits and put them on a table.",
+        "Blow up the balloon and tie it.",
+        "Rub the balloon quickly on your dry hair or a wool sweater for 20 seconds.",
+        "Hold the balloon just above the paper bits and watch.",
+        "Rub it again, then hold it close to (not touching) a thin stream of water from a tap."
+      ],
+      "whatHappens": "The paper bits jump up to the balloon, and the stream of water bends toward it. Rubbing moves tiny charged bits from your hair onto the balloon, giving it static electricity that pulls on other things. This is safe because it is a very small amount of charge; never experiment with outlets or wall plugs."
+    },
+    "words": [
+      {
+        "word": "Electricity",
+        "meaning": "A form of energy that can flow through wires and power things."
+      },
+      {
+        "word": "Static electricity",
+        "meaning": "Electricity that builds up on something, often by rubbing."
+      },
+      {
+        "word": "Circuit",
+        "meaning": "A complete loop that electricity flows around."
+      },
+      {
+        "word": "Conductor",
+        "meaning": "A material that lets electricity flow easily, like metal."
+      },
+      {
+        "word": "Insulator",
+        "meaning": "A material that does not let electricity flow easily, like plastic."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is lightning?",
+        "answer": "A giant spark of static electricity",
+        "wrong": [
+          "A beam of light from the Sun",
+          "A cloud catching on fire",
+          "A ray of moonlight on rain"
+        ],
+        "why": "Lightning is <b>a giant spark of static electricity</b>."
+      },
+      {
+        "q": "How can you make static electricity?",
+        "answer": "Rub a balloon on your hair",
+        "wrong": [
+          "Put a balloon in water",
+          "Leave a balloon in the fridge",
+          "Pop a balloon with a pin"
+        ],
+        "why": "If you <b>rub a balloon on your hair</b>, charge builds up on it."
+      },
+      {
+        "q": "What does electricity need to flow?",
+        "answer": "A complete circuit",
+        "wrong": [
+          "A broken wire",
+          "A plastic cup",
+          "A wooden box"
+        ],
+        "why": "Electricity flows only around <b>a complete circuit</b>."
+      },
+      {
+        "q": "Which material is a good conductor?",
+        "answer": "Metal",
+        "wrong": [
+          "Rubber",
+          "Plastic",
+          "Wood"
+        ],
+        "why": "<b>Metal</b> lets electricity flow easily."
+      },
+      {
+        "q": "Why are wires covered in plastic?",
+        "answer": "Plastic is an insulator",
+        "wrong": [
+          "Plastic is a conductor",
+          "Plastic makes it faster",
+          "Plastic adds more power"
+        ],
+        "why": "<b>Plastic is an insulator</b>, so it keeps electricity inside the wire."
+      },
+      {
+        "q": "What should you do if you see a fallen power line?",
+        "answer": "Stay far away and tell an adult",
+        "wrong": [
+          "Pick it up and move it aside",
+          "Poke it with a long stick",
+          "Step over it very carefully"
+        ],
+        "why": "Fallen lines are very dangerous, so <b>stay far away and tell an adult</b>."
+      },
+      {
+        "q": "Where is it safe to fly a kite?",
+        "answer": "In an open field",
+        "wrong": [
+          "Near power lines",
+          "Beside a power tower",
+          "On a busy road"
+        ],
+        "why": "Fly kites <b>in an open field</b>, far from power lines."
+      },
+      {
+        "q": "What does a light switch do?",
+        "answer": "Opens and closes the circuit",
+        "wrong": [
+          "Makes the bulb hotter",
+          "Stores power for later",
+          "Changes the light's colour"
+        ],
+        "why": "A switch <b>opens and closes the circuit</b>."
+      },
+      {
+        "q": "What would happen if you touched an outlet with wet hands?",
+        "answer": "You could get a dangerous shock",
+        "wrong": [
+          "Your hands would dry faster",
+          "The lights would get brighter",
+          "Nothing at all would happen"
+        ],
+        "why": "Water is a conductor, so <b>you could get a dangerous shock</b>."
+      },
+      {
+        "q": "Why do paper bits jump to a rubbed balloon?",
+        "answer": "Static electricity pulls them",
+        "wrong": [
+          "Gravity pushes them up",
+          "The balloon is sticky",
+          "Wind blows them up"
+        ],
+        "why": "<b>Static electricity pulls them</b> toward the charged balloon."
+      }
+    ]
+  },
+  {
+    "id": "s3-how-scientists-work",
+    "grade": "g3",
+    "title": "Thinking Like a Scientist and Inventor",
+    "emoji": "🔬",
+    "topic": "How science works",
+    "lesson": [
+      {
+        "emoji": "❓",
+        "heading": "Start with a question",
+        "text": "Scientists are curious people who ask questions about the world. A good science question can be tested, like 'Which paper towel soaks up the most water?' Anyone can be a scientist, including you."
+      },
+      {
+        "emoji": "🤔",
+        "heading": "Make a prediction",
+        "text": "Next, you make a prediction, a smart guess about what will happen. A prediction is sometimes called a hypothesis. It's okay if your prediction turns out to be wrong; that's how we learn."
+      },
+      {
+        "emoji": "⚖️",
+        "heading": "Do a fair test",
+        "text": "In a fair test, you change only one thing and keep everything else the same. If you are testing paper towels, use the same amount of water and the same size of towel each time. That way you know what caused the result."
+      },
+      {
+        "emoji": "📋",
+        "heading": "Observe and record",
+        "text": "Scientists watch carefully and write down what they see, often in charts or tables. They measure with tools like rulers, scales and thermometers. Repeating a test helps make sure the result is right."
+      },
+      {
+        "emoji": "💡",
+        "heading": "Canadian inventors",
+        "text": "Inventors use science to solve problems. Frederick Banting and Charles Best helped discover insulin in Toronto in 1921, which saves the lives of people with diabetes. James Naismith, a Canadian, invented basketball in 1891, and Joseph-Armand Bombardier of Quebec invented snow vehicles."
+      },
+      {
+        "emoji": "🔁",
+        "heading": "Design, test, improve",
+        "text": "Inventors and engineers build a model, test it, see what goes wrong and make it better. Most inventions take many tries. Mistakes give clues about what to change next."
+      }
+    ],
+    "facts": [
+      "Alexander Graham Bell worked on early ideas for the telephone at his family's home in Brantford, Ontario.",
+      "The paint roller was invented by Norman Breakey in Toronto in the 1940s.",
+      "James Naismith's first basketball game used peach baskets as hoops."
+    ],
+    "tryIt": {
+      "title": "Paper Towel Fair Test",
+      "materials": [
+        "3 different kinds of paper towel",
+        "Scissors",
+        "A measuring cup or spoon",
+        "3 small bowls",
+        "Water",
+        "A ruler"
+      ],
+      "steps": [
+        "Write your prediction: which towel will soak up the most water?",
+        "Cut a 10 cm by 10 cm square from each kind of towel (ask an adult for help with scissors).",
+        "Put exactly 50 mL of water in each bowl.",
+        "Dip one square in each bowl for 10 seconds, then lift it out and let it drip over the bowl for 10 seconds.",
+        "Measure how much water is left in each bowl. Least water left means the towel soaked up the most.",
+        "Repeat the test to check your results."
+      ],
+      "whatHappens": "Some towels soak up more water because they are thicker or have more tiny spaces between their fibres. Because the towel size, water amount and time were the same, the only thing that changed was the kind of towel. That makes it a fair test."
+    },
+    "words": [
+      {
+        "word": "Prediction",
+        "meaning": "A smart guess about what will happen."
+      },
+      {
+        "word": "Hypothesis",
+        "meaning": "An idea a scientist tests with an experiment."
+      },
+      {
+        "word": "Fair test",
+        "meaning": "A test where only one thing is changed and everything else stays the same."
+      },
+      {
+        "word": "Observe",
+        "meaning": "To watch carefully and notice details."
+      },
+      {
+        "word": "Inventor",
+        "meaning": "A person who creates something new to solve a problem."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What is a prediction?",
+        "answer": "A smart guess about what will happen",
+        "wrong": [
+          "A list of all your materials",
+          "The last step of every test",
+          "A drawing of what you built"
+        ],
+        "why": "A prediction is <b>a smart guess about what will happen</b>."
+      },
+      {
+        "q": "In a fair test, how many things do you change?",
+        "answer": "Only one",
+        "wrong": [
+          "All of them",
+          "At least three",
+          "None at all"
+        ],
+        "why": "You change <b>only one</b> thing so you know what caused the result."
+      },
+      {
+        "q": "You are testing paper towels. What should stay the same?",
+        "answer": "The amount of water",
+        "wrong": [
+          "The kind of paper towel",
+          "Your prediction",
+          "The answer you want"
+        ],
+        "why": "To be fair, keep <b>the amount of water</b> the same each time."
+      },
+      {
+        "q": "Why do scientists repeat a test?",
+        "answer": "To check that results are right",
+        "wrong": [
+          "To make the test more fun",
+          "To use up more materials",
+          "To change their prediction"
+        ],
+        "why": "Repeating helps <b>to check that results are right</b>."
+      },
+      {
+        "q": "Who helped discover insulin in Toronto?",
+        "answer": "Banting and Best",
+        "wrong": [
+          "Naismith and Bell",
+          "Garneau and Bondar",
+          "Breakey and Bombardier"
+        ],
+        "why": "<b>Banting and Best</b> helped discover insulin in 1921."
+      },
+      {
+        "q": "Which sport did Canadian James Naismith invent?",
+        "answer": "Basketball",
+        "wrong": [
+          "Hockey",
+          "Soccer",
+          "Baseball"
+        ],
+        "why": "James Naismith invented <b>basketball</b> in 1891."
+      },
+      {
+        "q": "What should you do if your prediction was wrong?",
+        "answer": "Learn from it and test again",
+        "wrong": [
+          "Change the results you wrote",
+          "Hide the results from others",
+          "Stop asking any questions"
+        ],
+        "why": "Wrong predictions teach us, so <b>learn from it and test again</b>."
+      },
+      {
+        "q": "Which is a question you can test?",
+        "answer": "Which ball bounces highest?",
+        "wrong": [
+          "What is the prettiest colour?",
+          "Which song is the best?",
+          "Who is the nicest friend?"
+        ],
+        "why": "<b>Which ball bounces highest?</b> can be measured; the others are opinions."
+      },
+      {
+        "q": "What would happen if you used more water for one towel than the others?",
+        "answer": "The test would not be fair",
+        "wrong": [
+          "The test would be more fair",
+          "All towels would soak the same",
+          "The results would be perfect"
+        ],
+        "why": "Two things would change, so <b>the test would not be fair</b>."
+      },
+      {
+        "q": "What do inventors do after a model fails a test?",
+        "answer": "Improve it and try again",
+        "wrong": [
+          "Throw away the whole idea",
+          "Pretend that it worked",
+          "Never build anything again"
+        ],
+        "why": "Inventors <b>improve it and try again</b>; most inventions take many tries."
+      }
+    ]
+  }
+]

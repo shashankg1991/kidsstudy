@@ -1,0 +1,1322 @@
+[
+ {
+  "a": "puppy",
+  "b": "dog",
+  "c": "kitten",
+  "answer": "cat",
+  "wrong": [
+   "milk",
+   "mouse",
+   "cow"
+  ],
+  "why": "A puppy grows up to be a dog. A kitten grows up to be a <b>cat</b>."
+ },
+ {
+  "a": "hot",
+  "b": "cold",
+  "c": "up",
+  "answer": "down",
+  "wrong": [
+   "top",
+   "high",
+   "sky"
+  ],
+  "why": "Hot is the opposite of cold. Up is the opposite of <b>down</b>."
+ },
+ {
+  "a": "bird",
+  "b": "nest",
+  "c": "bee",
+  "answer": "hive",
+  "wrong": [
+   "honey",
+   "flower",
+   "sting"
+  ],
+  "why": "A bird lives in a nest. A bee lives in a <b>hive</b>. (Bees make honey, but they don't live in it!)"
+ },
+ {
+  "a": "glove",
+  "b": "hand",
+  "c": "sock",
+  "answer": "foot",
+  "wrong": [
+   "shoe",
+   "leg",
+   "wool"
+  ],
+  "why": "A glove goes on your hand. A sock goes on your <b>foot</b>."
+ },
+ {
+  "a": "pen",
+  "b": "write",
+  "c": "scissors",
+  "answer": "cut",
+  "wrong": [
+   "paper",
+   "sharp",
+   "glue"
+  ],
+  "why": "You use a pen to write. You use scissors to <b>cut</b>."
+ },
+ {
+  "a": "doctor",
+  "b": "hospital",
+  "c": "teacher",
+  "answer": "school",
+  "wrong": [
+   "student",
+   "book",
+   "lesson"
+  ],
+  "why": "A doctor works in a hospital. A teacher works in a <b>school</b>."
+ },
+ {
+  "a": "day",
+  "b": "night",
+  "c": "summer",
+  "answer": "winter",
+  "wrong": [
+   "sun",
+   "spring",
+   "hot"
+  ],
+  "why": "Day and night are opposites. Summer and <b>winter</b> are opposite seasons."
+ },
+ {
+  "a": "fish",
+  "b": "swim",
+  "c": "bird",
+  "answer": "fly",
+  "wrong": [
+   "feather",
+   "egg",
+   "wing"
+  ],
+  "why": "A fish moves by swimming. A bird moves by <b>flying</b>."
+ },
+ {
+  "a": "caterpillar",
+  "b": "butterfly",
+  "c": "tadpole",
+  "answer": "frog",
+  "wrong": [
+   "pond",
+   "fish",
+   "egg"
+  ],
+  "why": "A caterpillar changes into a butterfly. A tadpole changes into a <b>frog</b>."
+ },
+ {
+  "a": "page",
+  "b": "book",
+  "c": "brick",
+  "answer": "wall",
+  "wrong": [
+   "red",
+   "heavy",
+   "builder"
+  ],
+  "why": "Pages are put together to make a book. Bricks are put together to make a <b>wall</b>."
+ },
+ {
+  "a": "one",
+  "b": "two",
+  "c": "first",
+  "answer": "second",
+  "wrong": [
+   "third",
+   "last",
+   "number"
+  ],
+  "why": "One comes just before two. First comes just before <b>second</b>."
+ },
+ {
+  "a": "mouse",
+  "b": "small",
+  "c": "elephant",
+  "answer": "big",
+  "wrong": [
+   "trunk",
+   "zoo",
+   "peanut"
+  ],
+  "why": "A mouse is small. An elephant is <b>big</b>."
+ },
+ {
+  "a": "apple",
+  "b": "fruit",
+  "c": "carrot",
+  "answer": "vegetable",
+  "wrong": [
+   "orange",
+   "rabbit",
+   "garden"
+  ],
+  "why": "An apple is a kind of fruit. A carrot is a kind of <b>vegetable</b>."
+ },
+ {
+  "a": "eat",
+  "b": "ate",
+  "c": "run",
+  "answer": "ran",
+  "wrong": [
+   "running",
+   "runs",
+   "walk"
+  ],
+  "why": "\"Ate\" is how we say eat when it already happened. \"<b>Ran</b>\" is how we say run when it already happened."
+ },
+ {
+  "a": "happy",
+  "b": "sad",
+  "c": "wet",
+  "answer": "dry",
+  "wrong": [
+   "rain",
+   "water",
+   "cold"
+  ],
+  "why": "Happy is the opposite of sad. Wet is the opposite of <b>dry</b>."
+ },
+ {
+  "a": "foot",
+  "b": "shoe",
+  "c": "head",
+  "answer": "hat",
+  "wrong": [
+   "hair",
+   "neck",
+   "face"
+  ],
+  "why": "A shoe is worn on your foot. A <b>hat</b> is worn on your head."
+ },
+ {
+  "a": "cow",
+  "b": "milk",
+  "c": "hen",
+  "answer": "egg",
+  "wrong": [
+   "farm",
+   "feather",
+   "barn"
+  ],
+  "why": "We get milk from a cow. We get an <b>egg</b> from a hen."
+ },
+ {
+  "a": "library",
+  "b": "books",
+  "c": "garage",
+  "answer": "cars",
+  "wrong": [
+   "oil",
+   "house",
+   "road"
+  ],
+  "why": "A library is where books are kept. A garage is where <b>cars</b> are kept."
+ },
+ {
+  "a": "painter",
+  "b": "brush",
+  "c": "writer",
+  "answer": "pencil",
+  "wrong": [
+   "book",
+   "story",
+   "letter"
+  ],
+  "why": "A painter uses a brush as a tool. A writer uses a <b>pencil</b> as a tool."
+ },
+ {
+  "a": "ice",
+  "b": "cold",
+  "c": "fire",
+  "answer": "hot",
+  "wrong": [
+   "smoke",
+   "wood",
+   "camp"
+  ],
+  "why": "Ice feels cold. Fire feels <b>hot</b>."
+ },
+ {
+  "a": "lamb",
+  "b": "sheep",
+  "c": "foal",
+  "answer": "horse",
+  "wrong": [
+   "hay",
+   "saddle",
+   "farm"
+  ],
+  "why": "A lamb is a baby sheep. A foal is a baby <b>horse</b>."
+ },
+ {
+  "a": "clock",
+  "b": "time",
+  "c": "ruler",
+  "answer": "length",
+  "wrong": [
+   "straight",
+   "line",
+   "school"
+  ],
+  "why": "A clock measures time. A ruler measures <b>length</b>."
+ },
+ {
+  "a": "hungry",
+  "b": "eat",
+  "c": "tired",
+  "answer": "sleep",
+  "wrong": [
+   "bed",
+   "pillow",
+   "night"
+  ],
+  "why": "When you are hungry, you eat. When you are tired, you <b>sleep</b>."
+ },
+ {
+  "a": "three",
+  "b": "triangle",
+  "c": "four",
+  "answer": "square",
+  "wrong": [
+   "circle",
+   "corner",
+   "five"
+  ],
+  "why": "A triangle has three sides. A <b>square</b> has four sides."
+ },
+ {
+  "a": "big",
+  "b": "bigger",
+  "c": "small",
+  "answer": "smaller",
+  "wrong": [
+   "smallest",
+   "tiny",
+   "little"
+  ],
+  "why": "\"Bigger\" means more big. \"<b>Smaller</b>\" means more small. (\"Smallest\" means the most small of all.)"
+ },
+ {
+  "a": "moon",
+  "b": "night",
+  "c": "sun",
+  "answer": "day",
+  "wrong": [
+   "hot",
+   "star",
+   "sky"
+  ],
+  "why": "We see the moon at night. We see the sun during the <b>day</b>."
+ },
+ {
+  "a": "January",
+  "b": "February",
+  "c": "Monday",
+  "answer": "Tuesday",
+  "wrong": [
+   "Sunday",
+   "week",
+   "March"
+  ],
+  "why": "February comes right after January. <b>Tuesday</b> comes right after Monday."
+ },
+ {
+  "a": "eye",
+  "b": "see",
+  "c": "ear",
+  "answer": "hear",
+  "wrong": [
+   "sound",
+   "head",
+   "loud"
+  ],
+  "why": "You see with your eyes. You <b>hear</b> with your ears."
+ },
+ {
+  "a": "snail",
+  "b": "slow",
+  "c": "cheetah",
+  "answer": "fast",
+  "wrong": [
+   "spots",
+   "jungle",
+   "cat"
+  ],
+  "why": "A snail is slow. A cheetah is <b>fast</b>."
+ },
+ {
+  "a": "seed",
+  "b": "plant",
+  "c": "egg",
+  "answer": "chick",
+  "wrong": [
+   "nest",
+   "shell",
+   "yolk"
+  ],
+  "why": "A seed grows into a plant. An egg hatches into a <b>chick</b>."
+ },
+ {
+  "a": "calf",
+  "b": "cow",
+  "c": "duckling",
+  "answer": "duck",
+  "wrong": [
+   "pond",
+   "feather",
+   "egg"
+  ],
+  "why": "A calf grows up to be a cow. A duckling grows up to be a <b>duck</b>."
+ },
+ {
+  "a": "lamb",
+  "b": "sheep",
+  "c": "cub",
+  "answer": "bear",
+  "wrong": [
+   "honey",
+   "den",
+   "claw"
+  ],
+  "why": "A lamb grows up to be a sheep. A cub grows up to be a <b>bear</b>. (A bear lives in a den, but a cub does not grow into one!)"
+ },
+ {
+  "a": "kitten",
+  "b": "cat",
+  "c": "joey",
+  "answer": "kangaroo",
+  "wrong": [
+   "pouch",
+   "hop",
+   "Australia"
+  ],
+  "why": "A kitten grows up to be a cat. A joey grows up to be a <b>kangaroo</b>."
+ },
+ {
+  "a": "foal",
+  "b": "horse",
+  "c": "calf",
+  "answer": "cow",
+  "wrong": [
+   "milk",
+   "barn",
+   "grass"
+  ],
+  "why": "A foal is a baby horse. A calf is a baby <b>cow</b>."
+ },
+ {
+  "a": "puppy",
+  "b": "dog",
+  "c": "piglet",
+  "answer": "pig",
+  "wrong": [
+   "mud",
+   "barn",
+   "pink"
+  ],
+  "why": "A puppy grows up to be a dog. A piglet grows up to be a <b>pig</b>."
+ },
+ {
+  "a": "open",
+  "b": "close",
+  "c": "push",
+  "answer": "pull",
+  "wrong": [
+   "door",
+   "shove",
+   "press"
+  ],
+  "why": "Open is the opposite of close. Push is the opposite of <b>pull</b>. (Shove and press mean almost the same as push, not the opposite.)"
+ },
+ {
+  "a": "loud",
+  "b": "quiet",
+  "c": "fast",
+  "answer": "slow",
+  "wrong": [
+   "quick",
+   "run",
+   "race"
+  ],
+  "why": "Loud is the opposite of quiet. Fast is the opposite of <b>slow</b>. (Quick means the same as fast.)"
+ },
+ {
+  "a": "full",
+  "b": "empty",
+  "c": "heavy",
+  "answer": "light",
+  "wrong": [
+   "big",
+   "strong",
+   "rock"
+  ],
+  "why": "Full is the opposite of empty. Heavy is the opposite of <b>light</b>."
+ },
+ {
+  "a": "young",
+  "b": "old",
+  "c": "tall",
+  "answer": "short",
+  "wrong": [
+   "big",
+   "giraffe",
+   "high"
+  ],
+  "why": "Young is the opposite of old. Tall is the opposite of <b>short</b>. (High means almost the same as tall.)"
+ },
+ {
+  "a": "laugh",
+  "b": "cry",
+  "c": "win",
+  "answer": "lose",
+  "wrong": [
+   "play",
+   "game",
+   "beat"
+  ],
+  "why": "Laugh is the opposite of cry. Win is the opposite of <b>lose</b>. (Beat means almost the same as win.)"
+ },
+ {
+  "a": "rabbit",
+  "b": "burrow",
+  "c": "bear",
+  "answer": "den",
+  "wrong": [
+   "honey",
+   "cub",
+   "claw"
+  ],
+  "why": "A rabbit lives in a burrow. A bear lives in a <b>den</b>."
+ },
+ {
+  "a": "fish",
+  "b": "ocean",
+  "c": "camel",
+  "answer": "desert",
+  "wrong": [
+   "hump",
+   "thirsty",
+   "ride"
+  ],
+  "why": "A fish lives in the ocean. A camel lives in the <b>desert</b>."
+ },
+ {
+  "a": "monkey",
+  "b": "jungle",
+  "c": "whale",
+  "answer": "ocean",
+  "wrong": [
+   "fish",
+   "big",
+   "boat"
+  ],
+  "why": "A monkey lives in the jungle. A whale lives in the <b>ocean</b>."
+ },
+ {
+  "a": "horse",
+  "b": "stable",
+  "c": "dog",
+  "answer": "kennel",
+  "wrong": [
+   "bone",
+   "leash",
+   "bark"
+  ],
+  "why": "A horse sleeps in a stable. A dog sleeps in a <b>kennel</b>."
+ },
+ {
+  "a": "ant",
+  "b": "anthill",
+  "c": "spider",
+  "answer": "web",
+  "wrong": [
+   "fly",
+   "legs",
+   "silk"
+  ],
+  "why": "An ant lives in an anthill. A spider lives in a <b>web</b>. (A web is made of silk, but the spider lives in the web.)"
+ },
+ {
+  "a": "broom",
+  "b": "sweep",
+  "c": "shovel",
+  "answer": "dig",
+  "wrong": [
+   "dirt",
+   "snow",
+   "garden"
+  ],
+  "why": "You use a broom to sweep. You use a shovel to <b>dig</b>."
+ },
+ {
+  "a": "soap",
+  "b": "wash",
+  "c": "towel",
+  "answer": "dry",
+  "wrong": [
+   "wet",
+   "bath",
+   "fold"
+  ],
+  "why": "You use soap to wash. You use a towel to <b>dry</b>. (Wet is the opposite of what a towel does!)"
+ },
+ {
+  "a": "crayon",
+  "b": "colour",
+  "c": "eraser",
+  "answer": "erase",
+  "wrong": [
+   "pencil",
+   "mistake",
+   "pink"
+  ],
+  "why": "You use a crayon to colour. You use an eraser to <b>erase</b>."
+ },
+ {
+  "a": "oven",
+  "b": "bake",
+  "c": "freezer",
+  "answer": "freeze",
+  "wrong": [
+   "ice",
+   "cold",
+   "food"
+  ],
+  "why": "You use an oven to bake food. You use a freezer to <b>freeze</b> food."
+ },
+ {
+  "a": "petal",
+  "b": "flower",
+  "c": "leaf",
+  "answer": "tree",
+  "wrong": [
+   "green",
+   "root",
+   "autumn"
+  ],
+  "why": "A petal is part of a flower. A leaf is part of a <b>tree</b>. (A root is part of a tree too, not the whole thing.)"
+ },
+ {
+  "a": "finger",
+  "b": "hand",
+  "c": "toe",
+  "answer": "foot",
+  "wrong": [
+   "shoe",
+   "sock",
+   "nail"
+  ],
+  "why": "A finger is part of your hand. A toe is part of your <b>foot</b>."
+ },
+ {
+  "a": "key",
+  "b": "piano",
+  "c": "button",
+  "answer": "shirt",
+  "wrong": [
+   "hole",
+   "sew",
+   "round"
+  ],
+  "why": "A key is part of a piano. A button is part of a <b>shirt</b>."
+ },
+ {
+  "a": "crust",
+  "b": "bread",
+  "c": "peel",
+  "answer": "banana",
+  "wrong": [
+   "yellow",
+   "monkey",
+   "split"
+  ],
+  "why": "The crust is the outside part of bread. The peel is the outside part of a <b>banana</b>."
+ },
+ {
+  "a": "roof",
+  "b": "house",
+  "c": "lid",
+  "answer": "jar",
+  "wrong": [
+   "jam",
+   "glass",
+   "open"
+  ],
+  "why": "A roof is the top part of a house. A lid is the top part of a <b>jar</b>."
+ },
+ {
+  "a": "farmer",
+  "b": "farm",
+  "c": "baker",
+  "answer": "bakery",
+  "wrong": [
+   "bread",
+   "cake",
+   "oven"
+  ],
+  "why": "A farmer works on a farm. A baker works in a <b>bakery</b>."
+ },
+ {
+  "a": "chef",
+  "b": "kitchen",
+  "c": "librarian",
+  "answer": "library",
+  "wrong": [
+   "book",
+   "read",
+   "quiet"
+  ],
+  "why": "A chef works in a kitchen. A librarian works in a <b>library</b>."
+ },
+ {
+  "a": "firefighter",
+  "b": "hose",
+  "c": "gardener",
+  "answer": "rake",
+  "wrong": [
+   "flower",
+   "garden",
+   "grow"
+  ],
+  "why": "A firefighter uses a hose. A gardener uses a <b>rake</b>. (A garden is where a gardener works, not a tool.)"
+ },
+ {
+  "a": "pilot",
+  "b": "airplane",
+  "c": "captain",
+  "answer": "ship",
+  "wrong": [
+   "sea",
+   "sailor",
+   "anchor"
+  ],
+  "why": "A pilot is in charge of an airplane. A captain is in charge of a <b>ship</b>."
+ },
+ {
+  "a": "zookeeper",
+  "b": "zoo",
+  "c": "lifeguard",
+  "answer": "pool",
+  "wrong": [
+   "swim",
+   "whistle",
+   "towel"
+  ],
+  "why": "A zookeeper works at a zoo. A lifeguard works at a <b>pool</b>."
+ },
+ {
+  "a": "ring",
+  "b": "finger",
+  "c": "belt",
+  "answer": "waist",
+  "wrong": [
+   "buckle",
+   "leather",
+   "tight"
+  ],
+  "why": "A ring is worn on your finger. A belt is worn around your <b>waist</b>."
+ },
+ {
+  "a": "earring",
+  "b": "ear",
+  "c": "necklace",
+  "answer": "neck",
+  "wrong": [
+   "chain",
+   "gold",
+   "chin"
+  ],
+  "why": "An earring is worn on your ear. A necklace is worn around your <b>neck</b>."
+ },
+ {
+  "a": "crown",
+  "b": "head",
+  "c": "watch",
+  "answer": "wrist",
+  "wrong": [
+   "time",
+   "clock",
+   "tick"
+  ],
+  "why": "A crown is worn on your head. A watch is worn on your <b>wrist</b>."
+ },
+ {
+  "a": "skate",
+  "b": "ice",
+  "c": "ski",
+  "answer": "snow",
+  "wrong": [
+   "pole",
+   "cold",
+   "winter"
+  ],
+  "why": "You use skates on ice. You use skis on <b>snow</b>."
+ },
+ {
+  "a": "tablecloth",
+  "b": "table",
+  "c": "rug",
+  "answer": "floor",
+  "wrong": [
+   "carpet",
+   "soft",
+   "vacuum"
+  ],
+  "why": "A tablecloth covers a table. A rug covers the <b>floor</b>. (A carpet is like a rug, not what it covers.)"
+ },
+ {
+  "a": "robin",
+  "b": "bird",
+  "c": "salmon",
+  "answer": "fish",
+  "wrong": [
+   "river",
+   "pink",
+   "swim"
+  ],
+  "why": "A robin is a kind of bird. A salmon is a kind of <b>fish</b>."
+ },
+ {
+  "a": "oak",
+  "b": "tree",
+  "c": "rose",
+  "answer": "flower",
+  "wrong": [
+   "red",
+   "thorn",
+   "smell"
+  ],
+  "why": "An oak is a kind of tree. A rose is a kind of <b>flower</b>."
+ },
+ {
+  "a": "hockey",
+  "b": "sport",
+  "c": "piano",
+  "answer": "instrument",
+  "wrong": [
+   "song",
+   "play",
+   "keys"
+  ],
+  "why": "Hockey is a kind of sport. A piano is a kind of musical <b>instrument</b>."
+ },
+ {
+  "a": "circle",
+  "b": "shape",
+  "c": "red",
+  "answer": "colour",
+  "wrong": [
+   "paint",
+   "apple",
+   "bright"
+  ],
+  "why": "A circle is a kind of shape. Red is a kind of <b>colour</b>."
+ },
+ {
+  "a": "ant",
+  "b": "insect",
+  "c": "snake",
+  "answer": "reptile",
+  "wrong": [
+   "slither",
+   "hiss",
+   "lizard"
+  ],
+  "why": "An ant is a kind of insect. A snake is a kind of <b>reptile</b>. (A lizard is a reptile too, but it is not the name of the group.)"
+ },
+ {
+  "a": "sing",
+  "b": "sang",
+  "c": "swim",
+  "answer": "swam",
+  "wrong": [
+   "swims",
+   "swimming",
+   "splash"
+  ],
+  "why": "\"Sang\" is how we say sing when it already happened. \"<b>Swam</b>\" is how we say swim when it already happened."
+ },
+ {
+  "a": "jump",
+  "b": "jumped",
+  "c": "play",
+  "answer": "played",
+  "wrong": [
+   "playing",
+   "plays",
+   "game"
+  ],
+  "why": "\"Jumped\" means jump already happened. \"<b>Played</b>\" means play already happened."
+ },
+ {
+  "a": "go",
+  "b": "went",
+  "c": "see",
+  "answer": "saw",
+  "wrong": [
+   "looked",
+   "seeing",
+   "sees"
+  ],
+  "why": "\"Went\" is the past of go. \"<b>Saw</b>\" is the past of see. (Looked is the past of a different word, look.)"
+ },
+ {
+  "a": "write",
+  "b": "wrote",
+  "c": "drive",
+  "answer": "drove",
+  "wrong": [
+   "driving",
+   "car",
+   "drives"
+  ],
+  "why": "\"Wrote\" is the past of write. \"<b>Drove</b>\" is the past of drive."
+ },
+ {
+  "a": "catch",
+  "b": "caught",
+  "c": "teach",
+  "answer": "taught",
+  "wrong": [
+   "teacher",
+   "teaching",
+   "teaches"
+  ],
+  "why": "\"Caught\" is how we say catch when it already happened. \"<b>Taught</b>\" is how we say teach when it already happened."
+ },
+ {
+  "a": "fast",
+  "b": "faster",
+  "c": "tall",
+  "answer": "taller",
+  "wrong": [
+   "tallest",
+   "short",
+   "high"
+  ],
+  "why": "\"Faster\" means more fast. \"<b>Taller</b>\" means more tall. (\"Tallest\" means the most tall of all.)"
+ },
+ {
+  "a": "good",
+  "b": "better",
+  "c": "bad",
+  "answer": "worse",
+  "wrong": [
+   "worst",
+   "sad",
+   "mean"
+  ],
+  "why": "\"Better\" means more good. \"<b>Worse</b>\" means more bad. (\"Worst\" means the most bad of all.)"
+ },
+ {
+  "a": "small",
+  "b": "smallest",
+  "c": "happy",
+  "answer": "happiest",
+  "wrong": [
+   "happier",
+   "glad",
+   "smile"
+  ],
+  "why": "\"Smallest\" means the most small of all. \"<b>Happiest</b>\" means the most happy of all. (\"Happier\" only means more happy.)"
+ },
+ {
+  "a": "funny",
+  "b": "funnier",
+  "c": "silly",
+  "answer": "sillier",
+  "wrong": [
+   "silliest",
+   "clown",
+   "joke"
+  ],
+  "why": "\"Funnier\" means more funny. \"<b>Sillier</b>\" means more silly. (\"Silliest\" means the most silly of all.)"
+ },
+ {
+  "a": "spring",
+  "b": "summer",
+  "c": "autumn",
+  "answer": "winter",
+  "wrong": [
+   "fall",
+   "snow",
+   "cold"
+  ],
+  "why": "Summer comes right after spring. <b>Winter</b> comes right after autumn. (Fall is just another name for autumn!)"
+ },
+ {
+  "a": "morning",
+  "b": "afternoon",
+  "c": "evening",
+  "answer": "night",
+  "wrong": [
+   "moon",
+   "dark",
+   "breakfast"
+  ],
+  "why": "Afternoon comes right after morning. <b>Night</b> comes right after evening."
+ },
+ {
+  "a": "April",
+  "b": "May",
+  "c": "October",
+  "answer": "November",
+  "wrong": [
+   "September",
+   "December",
+   "Halloween"
+  ],
+  "why": "May comes right after April. <b>November</b> comes right after October. (September comes before October, not after.)"
+ },
+ {
+  "a": "Thursday",
+  "b": "Friday",
+  "c": "Saturday",
+  "answer": "Sunday",
+  "wrong": [
+   "Monday",
+   "weekend",
+   "Tuesday"
+  ],
+  "why": "Friday comes right after Thursday. <b>Sunday</b> comes right after Saturday."
+ },
+ {
+  "a": "ten",
+  "b": "twenty",
+  "c": "thirty",
+  "answer": "forty",
+  "wrong": [
+   "fifty",
+   "thirteen",
+   "four"
+  ],
+  "why": "Counting by tens, twenty comes after ten. <b>Forty</b> comes after thirty."
+ },
+ {
+  "a": "eyes",
+  "b": "look",
+  "c": "tongue",
+  "answer": "taste",
+  "wrong": [
+   "mouth",
+   "sweet",
+   "teeth"
+  ],
+  "why": "You look with your eyes. You <b>taste</b> with your tongue."
+ },
+ {
+  "a": "hand",
+  "b": "feel",
+  "c": "nose",
+  "answer": "smell",
+  "wrong": [
+   "face",
+   "flower",
+   "skunk"
+  ],
+  "why": "You feel things with your hand. You <b>smell</b> things with your nose."
+ },
+ {
+  "a": "sweater",
+  "b": "wool",
+  "c": "window",
+  "answer": "glass",
+  "wrong": [
+   "clear",
+   "door",
+   "clean"
+  ],
+  "why": "A sweater is made of wool. A window is made of <b>glass</b>."
+ },
+ {
+  "a": "table",
+  "b": "wood",
+  "c": "snowman",
+  "answer": "snow",
+  "wrong": [
+   "carrot",
+   "winter",
+   "cold"
+  ],
+  "why": "A table is made of wood. A snowman is made of <b>snow</b>. (A carrot is only the nose!)"
+ },
+ {
+  "a": "sandcastle",
+  "b": "sand",
+  "c": "candle",
+  "answer": "wax",
+  "wrong": [
+   "fire",
+   "light",
+   "flame"
+  ],
+  "why": "A sandcastle is made of sand. A candle is made of <b>wax</b>."
+ },
+ {
+  "a": "bread",
+  "b": "flour",
+  "c": "cheese",
+  "answer": "milk",
+  "wrong": [
+   "mouse",
+   "pizza",
+   "yellow"
+  ],
+  "why": "Bread is made from flour. Cheese is made from <b>milk</b>."
+ },
+ {
+  "a": "joke",
+  "b": "laugh",
+  "c": "onion",
+  "answer": "cry",
+  "wrong": [
+   "chop",
+   "smell",
+   "soup"
+  ],
+  "why": "A funny joke makes you laugh. Cutting an onion makes you <b>cry</b>."
+ },
+ {
+  "a": "heat",
+  "b": "melt",
+  "c": "cold",
+  "answer": "freeze",
+  "wrong": [
+   "ice",
+   "snow",
+   "winter"
+  ],
+  "why": "Heat makes things melt. Cold makes things <b>freeze</b>."
+ },
+ {
+  "a": "dust",
+  "b": "sneeze",
+  "c": "tickle",
+  "answer": "laugh",
+  "wrong": [
+   "feather",
+   "toes",
+   "finger"
+  ],
+  "why": "Dust can make you sneeze. A tickle can make you <b>laugh</b>."
+ },
+ {
+  "a": "honey",
+  "b": "sticky",
+  "c": "ice",
+  "answer": "slippery",
+  "wrong": [
+   "cube",
+   "water",
+   "skate"
+  ],
+  "why": "Honey is sticky. Ice is <b>slippery</b>."
+ },
+ {
+  "a": "lemon",
+  "b": "sour",
+  "c": "sugar",
+  "answer": "sweet",
+  "wrong": [
+   "cake",
+   "candy",
+   "spoon"
+  ],
+  "why": "A lemon tastes sour. Sugar tastes <b>sweet</b>."
+ },
+ {
+  "a": "pillow",
+  "b": "soft",
+  "c": "brick",
+  "answer": "hard",
+  "wrong": [
+   "wall",
+   "build",
+   "house"
+  ],
+  "why": "A pillow feels soft. A brick feels <b>hard</b>."
+ },
+ {
+  "a": "sandpaper",
+  "b": "rough",
+  "c": "silk",
+  "answer": "smooth",
+  "wrong": [
+   "worm",
+   "dress",
+   "scarf"
+  ],
+  "why": "Sandpaper feels rough. Silk feels <b>smooth</b>."
+ },
+ {
+  "a": "acorn",
+  "b": "oak",
+  "c": "bulb",
+  "answer": "tulip",
+  "wrong": [
+   "tree",
+   "light",
+   "spring"
+  ],
+  "why": "An acorn grows into an oak tree. A bulb grows into a <b>tulip</b>. (This bulb is a plant bulb, not a light bulb!)"
+ },
+ {
+  "a": "sapling",
+  "b": "tree",
+  "c": "bud",
+  "answer": "flower",
+  "wrong": [
+   "leaf",
+   "bee",
+   "stem"
+  ],
+  "why": "A sapling grows into a tree. A bud opens into a <b>flower</b>."
+ },
+ {
+  "a": "bee",
+  "b": "swarm",
+  "c": "wolf",
+  "answer": "pack",
+  "wrong": [
+   "howl",
+   "den",
+   "cub"
+  ],
+  "why": "A group of bees is a swarm. A group of wolves is a <b>pack</b>."
+ },
+ {
+  "a": "bird",
+  "b": "flock",
+  "c": "fish",
+  "answer": "school",
+  "wrong": [
+   "ocean",
+   "swim",
+   "fin"
+  ],
+  "why": "A group of birds is a flock. A group of fish is a <b>school</b>."
+ },
+ {
+  "a": "player",
+  "b": "team",
+  "c": "singer",
+  "answer": "choir",
+  "wrong": [
+   "song",
+   "stage",
+   "music"
+  ],
+  "why": "Players together make a team. Singers together make a <b>choir</b>."
+ },
+ {
+  "a": "sheep",
+  "b": "flock",
+  "c": "cow",
+  "answer": "herd",
+  "wrong": [
+   "barn",
+   "milk",
+   "calf"
+  ],
+  "why": "A group of sheep is a flock. A group of cows is a <b>herd</b>."
+ },
+ {
+  "a": "wallet",
+  "b": "money",
+  "c": "vase",
+  "answer": "flowers",
+  "wrong": [
+   "glass",
+   "table",
+   "pretty"
+  ],
+  "why": "A wallet holds money. A vase holds <b>flowers</b>."
+ },
+ {
+  "a": "envelope",
+  "b": "letter",
+  "c": "aquarium",
+  "answer": "fish",
+  "wrong": [
+   "glass",
+   "tank",
+   "net"
+  ],
+  "why": "An envelope holds a letter. An aquarium holds <b>fish</b>. (A tank is another name for an aquarium.)"
+ },
+ {
+  "a": "lunchbox",
+  "b": "lunch",
+  "c": "toolbox",
+  "answer": "tools",
+  "wrong": [
+   "box",
+   "garage",
+   "fix"
+  ],
+  "why": "A lunchbox holds your lunch. A toolbox holds <b>tools</b>."
+ },
+ {
+  "a": "warm",
+  "b": "hot",
+  "c": "cool",
+  "answer": "cold",
+  "wrong": [
+   "ice",
+   "winter",
+   "warm"
+  ],
+  "why": "Hot is more than warm. <b>Cold</b> is more than cool."
+ },
+ {
+  "a": "wet",
+  "b": "soaked",
+  "c": "hungry",
+  "answer": "starving",
+  "wrong": [
+   "thirsty",
+   "eat",
+   "food"
+  ],
+  "why": "Soaked means very, very wet. <b>Starving</b> means very, very hungry."
+ },
+ {
+  "a": "tired",
+  "b": "exhausted",
+  "c": "happy",
+  "answer": "thrilled",
+  "wrong": [
+   "sad",
+   "sleepy",
+   "smile"
+  ],
+  "why": "Exhausted means very, very tired. <b>Thrilled</b> means very, very happy."
+ },
+ {
+  "a": "cold",
+  "b": "freezing",
+  "c": "hot",
+  "answer": "boiling",
+  "wrong": [
+   "warm",
+   "fire",
+   "steam"
+  ],
+  "why": "Freezing means very, very cold. <b>Boiling</b> means very, very hot. (Warm is only a little hot.)"
+ },
+ {
+  "a": "talk",
+  "b": "shout",
+  "c": "walk",
+  "answer": "run",
+  "wrong": [
+   "legs",
+   "park",
+   "shoes"
+  ],
+  "why": "Shouting is a bigger, louder way to talk. <b>Running</b> is a bigger, faster way to walk."
+ }
+]

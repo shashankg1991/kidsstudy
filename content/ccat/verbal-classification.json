@@ -1,0 +1,1542 @@
+[
+ {
+  "words": [
+   "apple",
+   "banana",
+   "grape"
+  ],
+  "answer": "cherry",
+  "wrong": [
+   "carrot",
+   "bread",
+   "potato"
+  ],
+  "why": "They are all <b>fruits</b>. A <b>cherry</b> is a fruit too. A carrot and a potato are vegetables."
+ },
+ {
+  "words": [
+   "red",
+   "blue",
+   "green"
+  ],
+  "answer": "yellow",
+  "wrong": [
+   "paint",
+   "crayon",
+   "bright"
+  ],
+  "why": "They are all <b>colors</b>. <b>Yellow</b> is a color too. You can paint with colors, but \"paint\" is not a color."
+ },
+ {
+  "words": [
+   "cow",
+   "pig",
+   "sheep"
+  ],
+  "answer": "goat",
+  "wrong": [
+   "lion",
+   "shark",
+   "eagle"
+  ],
+  "why": "They are all <b>farm animals</b>. A <b>goat</b> lives on a farm too."
+ },
+ {
+  "words": [
+   "hammer",
+   "saw",
+   "screwdriver"
+  ],
+  "answer": "wrench",
+  "wrong": [
+   "nail",
+   "wood",
+   "carpenter"
+  ],
+  "why": "They are all <b>tools</b>. A <b>wrench</b> is a tool too. A nail is something a hammer hits, not a tool."
+ },
+ {
+  "words": [
+   "circle",
+   "square",
+   "triangle"
+  ],
+  "answer": "rectangle",
+  "wrong": [
+   "line",
+   "corner",
+   "round"
+  ],
+  "why": "They are all <b>shapes</b>. A <b>rectangle</b> is a shape too."
+ },
+ {
+  "words": [
+   "happy",
+   "glad",
+   "cheerful"
+  ],
+  "answer": "joyful",
+  "wrong": [
+   "sad",
+   "angry",
+   "smile"
+  ],
+  "why": "They all <b>mean the same thing</b>: feeling good. <b>Joyful</b> means that too."
+ },
+ {
+  "words": [
+   "Monday",
+   "Friday",
+   "Sunday"
+  ],
+  "answer": "Wednesday",
+  "wrong": [
+   "May",
+   "week",
+   "morning"
+  ],
+  "why": "They are all <b>days of the week</b>. <b>Wednesday</b> is a day of the week too. May is a month."
+ },
+ {
+  "words": [
+   "car",
+   "bus",
+   "truck"
+  ],
+  "answer": "van",
+  "wrong": [
+   "road",
+   "wheel",
+   "driver"
+  ],
+  "why": "They are all <b>vehicles that drive on roads</b>. A <b>van</b> is one too."
+ },
+ {
+  "words": [
+   "piano",
+   "guitar",
+   "drum"
+  ],
+  "answer": "violin",
+  "wrong": [
+   "song",
+   "music",
+   "singer"
+  ],
+  "why": "They are all <b>musical instruments</b>. A <b>violin</b> is one too."
+ },
+ {
+  "words": [
+   "rose",
+   "tulip",
+   "daisy"
+  ],
+  "answer": "lily",
+  "wrong": [
+   "stem",
+   "oak",
+   "garden"
+  ],
+  "why": "They are all <b>flowers</b>. A <b>lily</b> is a flower too. An oak is a tree."
+ },
+ {
+  "words": [
+   "eagle",
+   "robin",
+   "owl"
+  ],
+  "answer": "parrot",
+  "wrong": [
+   "bat",
+   "butterfly",
+   "nest"
+  ],
+  "why": "They are all <b>birds</b>. A <b>parrot</b> is a bird too. Bats and butterflies fly, but they are not birds!"
+ },
+ {
+  "words": [
+   "shirt",
+   "pants",
+   "sweater"
+  ],
+  "answer": "jacket",
+  "wrong": [
+   "closet",
+   "button",
+   "needle"
+  ],
+  "why": "They are all <b>clothes</b>. A <b>jacket</b> is something you wear too."
+ },
+ {
+  "words": [
+   "two",
+   "four",
+   "six"
+  ],
+  "answer": "eight",
+  "wrong": [
+   "three",
+   "nine",
+   "five"
+  ],
+  "why": "They are all <b>even numbers</b>. <b>Eight</b> is even too."
+ },
+ {
+  "words": [
+   "lake",
+   "river",
+   "ocean"
+  ],
+  "answer": "pond",
+  "wrong": [
+   "boat",
+   "fish",
+   "sand"
+  ],
+  "why": "They are all <b>bodies of water</b>. A <b>pond</b> is one too."
+ },
+ {
+  "words": [
+   "spoon",
+   "fork",
+   "knife"
+  ],
+  "answer": "chopsticks",
+  "wrong": [
+   "plate",
+   "soup",
+   "eat"
+  ],
+  "why": "They are all <b>things you hold to eat with</b>. <b>Chopsticks</b> are too. A plate holds food but you don't hold it to eat."
+ },
+ {
+  "words": [
+   "run",
+   "jump",
+   "skip"
+  ],
+  "answer": "hop",
+  "wrong": [
+   "fast",
+   "legs",
+   "park"
+  ],
+  "why": "They are all <b>ways to move your body</b> (action words). <b>Hop</b> is one too."
+ },
+ {
+  "words": [
+   "January",
+   "March",
+   "July"
+  ],
+  "answer": "October",
+  "wrong": [
+   "Tuesday",
+   "summer",
+   "year"
+  ],
+  "why": "They are all <b>months</b>. <b>October</b> is a month too. Summer is a season."
+ },
+ {
+  "words": [
+   "Mars",
+   "Earth",
+   "Venus"
+  ],
+  "answer": "Jupiter",
+  "wrong": [
+   "Sun",
+   "Moon",
+   "star"
+  ],
+  "why": "They are all <b>planets</b>. <b>Jupiter</b> is a planet too. The Sun is a star, and the Moon goes around Earth."
+ },
+ {
+  "words": [
+   "big",
+   "huge",
+   "giant"
+  ],
+  "answer": "enormous",
+  "wrong": [
+   "small",
+   "tall",
+   "elephant"
+  ],
+  "why": "They all <b>mean very large</b>. <b>Enormous</b> means that too."
+ },
+ {
+  "words": [
+   "carrot",
+   "potato",
+   "onion"
+  ],
+  "answer": "broccoli",
+  "wrong": [
+   "apple",
+   "soup",
+   "farmer"
+  ],
+  "why": "They are all <b>vegetables</b>. <b>Broccoli</b> is a vegetable too."
+ },
+ {
+  "words": [
+   "eye",
+   "nose",
+   "mouth"
+  ],
+  "answer": "ear",
+  "wrong": [
+   "hand",
+   "glasses",
+   "smile"
+  ],
+  "why": "They are all <b>parts of your head</b>. Your <b>ear</b> is too."
+ },
+ {
+  "words": [
+   "kitten",
+   "puppy",
+   "calf"
+  ],
+  "answer": "cub",
+  "wrong": [
+   "cat",
+   "dog",
+   "cow"
+  ],
+  "why": "They are all <b>baby animals</b>. A <b>cub</b> is a baby bear or lion. Cat, dog and cow are grown-ups!"
+ },
+ {
+  "words": [
+   "snow",
+   "hail",
+   "rain"
+  ],
+  "answer": "sleet",
+  "wrong": [
+   "cloud",
+   "cold",
+   "umbrella"
+  ],
+  "why": "They are all <b>things that fall from the sky</b>. <b>Sleet</b> does too. A cloud stays up in the sky."
+ },
+ {
+  "words": [
+   "whisper",
+   "shout",
+   "sing"
+  ],
+  "answer": "talk",
+  "wrong": [
+   "ear",
+   "loud",
+   "song"
+  ],
+  "why": "They are all <b>things you do with your voice</b>. <b>Talk</b> is one too. A song is a thing, not something you do."
+ },
+ {
+  "words": [
+   "teacher",
+   "doctor",
+   "pilot"
+  ],
+  "answer": "farmer",
+  "wrong": [
+   "school",
+   "hospital",
+   "airplane"
+  ],
+  "why": "They are all <b>jobs (people who work)</b>. A <b>farmer</b> is a job too."
+ },
+ {
+  "words": [
+   "ant",
+   "bee",
+   "beetle"
+  ],
+  "answer": "ladybug",
+  "wrong": [
+   "honey",
+   "flower",
+   "leaf"
+  ],
+  "why": "They are all <b>insects</b>. A <b>ladybug</b> is an insect too. Bees visit flowers and make honey, but a flower and honey are not insects."
+ },
+ {
+  "words": [
+   "salmon",
+   "trout",
+   "tuna"
+  ],
+  "answer": "cod",
+  "wrong": [
+   "net",
+   "fin",
+   "pond"
+  ],
+  "why": "They are all <b>fish</b>. A <b>cod</b> is a fish too. A fin is only one part of a fish, and a pond is a place where fish can live."
+ },
+ {
+  "words": [
+   "snake",
+   "lizard",
+   "turtle"
+  ],
+  "answer": "crocodile",
+  "wrong": [
+   "shell",
+   "rock",
+   "desert"
+  ],
+  "why": "They are all <b>reptiles</b>. A <b>crocodile</b> is a reptile too. A turtle has a shell, but a shell by itself is not an animal."
+ },
+ {
+  "words": [
+   "shark",
+   "whale",
+   "octopus"
+  ],
+  "answer": "starfish",
+  "wrong": [
+   "boat",
+   "wave",
+   "island"
+  ],
+  "why": "They are all <b>animals that live in the ocean</b>. A <b>starfish</b> lives in the ocean too. A boat and a wave are in the ocean, but they are not animals."
+ },
+ {
+  "words": [
+   "snail",
+   "crab",
+   "clam"
+  ],
+  "answer": "lobster",
+  "wrong": [
+   "beach",
+   "sand",
+   "pearl"
+  ],
+  "why": "They are all <b>animals with a hard shell</b>. A <b>lobster</b> has a shell too. A pearl grows inside some shells, but it is not an animal."
+ },
+ {
+  "words": [
+   "kangaroo",
+   "rabbit",
+   "frog"
+  ],
+  "answer": "grasshopper",
+  "wrong": [
+   "carrot",
+   "pouch",
+   "pond"
+  ],
+  "why": "They are all <b>animals that hop</b>. A <b>grasshopper</b> hops too. A rabbit eats carrots and a kangaroo has a pouch, but those do not hop!"
+ },
+ {
+  "words": [
+   "nest",
+   "hive",
+   "den"
+  ],
+  "answer": "burrow",
+  "wrong": [
+   "bird",
+   "bee",
+   "egg"
+  ],
+  "why": "They are all <b>animal homes</b>. A <b>burrow</b> is a home dug in the ground, like a rabbit's. A bird and a bee live in homes, but they are not homes."
+ },
+ {
+  "words": [
+   "fur",
+   "feathers",
+   "scales"
+  ],
+  "answer": "shell",
+  "wrong": [
+   "claw",
+   "tail",
+   "beak"
+  ],
+  "why": "They are all <b>coverings on the outside of an animal's body</b>. A <b>shell</b> covers a turtle. A claw, a tail and a beak are body parts, but they do not cover the body."
+ },
+ {
+  "words": [
+   "moo",
+   "oink",
+   "quack"
+  ],
+  "answer": "baa",
+  "wrong": [
+   "cow",
+   "pig",
+   "farm"
+  ],
+  "why": "They are all <b>sounds animals make</b>. <b>Baa</b> is the sound a sheep makes. A cow and a pig make sounds, but they are animals, not sounds."
+ },
+ {
+  "words": [
+   "lion",
+   "tiger",
+   "leopard"
+  ],
+  "answer": "cheetah",
+  "wrong": [
+   "mane",
+   "stripe",
+   "zoo"
+  ],
+  "why": "They are all <b>big wild cats</b>. A <b>cheetah</b> is a big cat too. A mane and a stripe are things some big cats have, not animals."
+ },
+ {
+  "words": [
+   "butterfly",
+   "airplane",
+   "owl"
+  ],
+  "answer": "bat",
+  "wrong": [
+   "feather",
+   "sky",
+   "car"
+  ],
+  "why": "They all <b>have wings</b>. A <b>bat</b> has wings too. An owl has feathers, but a feather has no wings of its own."
+ },
+ {
+  "words": [
+   "trunk",
+   "branch",
+   "root"
+  ],
+  "answer": "leaf",
+  "wrong": [
+   "nest",
+   "forest",
+   "axe"
+  ],
+  "why": "They are all <b>parts of a tree</b>. A <b>leaf</b> is part of a tree too. A nest sits in a tree, but it is not part of the tree."
+ },
+ {
+  "words": [
+   "maple",
+   "oak",
+   "pine"
+  ],
+  "answer": "birch",
+  "wrong": [
+   "leaf",
+   "acorn",
+   "forest"
+  ],
+  "why": "They are all <b>kinds of trees</b>. A <b>birch</b> is a tree too. An acorn comes from an oak, but it is a seed, not a kind of tree."
+ },
+ {
+  "words": [
+   "mountain",
+   "hill",
+   "valley"
+  ],
+  "answer": "canyon",
+  "wrong": [
+   "boat",
+   "map",
+   "sky"
+  ],
+  "why": "They are all <b>shapes of the land</b> (landforms). A <b>canyon</b> is one too. A map shows the land, but it is not part of the land."
+ },
+ {
+  "words": [
+   "desert",
+   "forest",
+   "jungle"
+  ],
+  "answer": "ocean",
+  "wrong": [
+   "tree",
+   "sand",
+   "camel"
+  ],
+  "why": "They are all <b>big natural places where animals and plants live</b> (habitats). The <b>ocean</b> is one too. Sand and a camel are found in a desert, but they are not places."
+ },
+ {
+  "words": [
+   "cloud",
+   "rainbow",
+   "moon"
+  ],
+  "answer": "star",
+  "wrong": [
+   "grass",
+   "ocean",
+   "road"
+  ],
+  "why": "They are all <b>things you see up in the sky</b>. A <b>star</b> is in the sky too. Grass, the ocean and a road are all down on the ground."
+ },
+ {
+  "words": [
+   "sunny",
+   "cloudy",
+   "windy"
+  ],
+  "answer": "foggy",
+  "wrong": [
+   "umbrella",
+   "sky",
+   "weather"
+  ],
+  "why": "They are all <b>words that describe the weather</b>. <b>Foggy</b> describes the weather too. 'Weather' is the name of the group, not a kind of weather."
+ },
+ {
+  "words": [
+   "elbow",
+   "knee",
+   "wrist"
+  ],
+  "answer": "ankle",
+  "wrong": [
+   "bracelet",
+   "sock",
+   "bend"
+  ],
+  "why": "They are all <b>places where your body bends</b> (joints). Your <b>ankle</b> bends too. You wear a sock on your foot and a bracelet on your wrist, but they are not body parts."
+ },
+ {
+  "words": [
+   "thumb",
+   "palm",
+   "knuckle"
+  ],
+  "answer": "fingernail",
+  "wrong": [
+   "glove",
+   "ring",
+   "clap"
+  ],
+  "why": "They are all <b>parts of your hand</b>. A <b>fingernail</b> is part of your hand too. A glove and a ring go on your hand, but they are not part of it."
+ },
+ {
+  "words": [
+   "heart",
+   "lungs",
+   "stomach"
+  ],
+  "answer": "brain",
+  "wrong": [
+   "heartbeat",
+   "doctor",
+   "bandage"
+  ],
+  "why": "They are all <b>body parts inside you</b> (organs). Your <b>brain</b> is inside you too. A heartbeat is something your heart does, not a body part."
+ },
+ {
+  "words": [
+   "see",
+   "hear",
+   "smell"
+  ],
+  "answer": "taste",
+  "wrong": [
+   "eye",
+   "nose",
+   "loud"
+  ],
+  "why": "They are all <b>senses</b>: ways your body learns about the world. <b>Taste</b> is a sense too. An eye and a nose are body parts you use for senses, not senses themselves."
+ },
+ {
+  "words": [
+   "milk",
+   "cheese",
+   "yogurt"
+  ],
+  "answer": "butter",
+  "wrong": [
+   "cow",
+   "bread",
+   "cookie"
+  ],
+  "why": "They are all <b>dairy foods</b>, made from milk. <b>Butter</b> is made from milk too. A cow gives milk, but a cow is not a food."
+ },
+ {
+  "words": [
+   "muffin",
+   "cookie",
+   "cake"
+  ],
+  "answer": "pie",
+  "wrong": [
+   "oven",
+   "flour",
+   "baker"
+  ],
+  "why": "They are all <b>treats baked in an oven</b>. A <b>pie</b> is baked too. Flour goes into baking, but flour is an ingredient, not a baked treat."
+ },
+ {
+  "words": [
+   "juice",
+   "tea",
+   "lemonade"
+  ],
+  "answer": "cocoa",
+  "wrong": [
+   "cup",
+   "straw",
+   "thirsty"
+  ],
+  "why": "They are all <b>drinks</b>. <b>Cocoa</b> is a drink too. You drink from a cup or a straw, but you cannot drink a cup!"
+ },
+ {
+  "words": [
+   "strawberry",
+   "blueberry",
+   "raspberry"
+  ],
+  "answer": "blackberry",
+  "wrong": [
+   "bush",
+   "jam",
+   "pie"
+  ],
+  "why": "They are all <b>berries</b>. A <b>blackberry</b> is a berry too. Berries grow on a bush and go into jam, but those are not berries."
+ },
+ {
+  "words": [
+   "honey",
+   "sugar",
+   "candy"
+  ],
+  "answer": "syrup",
+  "wrong": [
+   "lemon",
+   "salt",
+   "pickle"
+  ],
+  "why": "They all <b>taste sweet</b>. <b>Syrup</b> tastes sweet too. Salt looks a lot like sugar, but it tastes salty, not sweet."
+ },
+ {
+  "words": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "answer": "brunch",
+  "wrong": [
+   "plate",
+   "fork",
+   "hungry"
+  ],
+  "why": "They are all <b>meals</b>. <b>Brunch</b> is a meal too: breakfast and lunch together. A plate and a fork are used at meals, but they are not meals."
+ },
+ {
+  "words": [
+   "boat",
+   "canoe",
+   "ship"
+  ],
+  "answer": "kayak",
+  "wrong": [
+   "dock",
+   "anchor",
+   "sail"
+  ],
+  "why": "They are all <b>things that carry people on water</b>. A <b>kayak</b> does too. A sail is only a part of some boats, and a dock is where boats stop."
+ },
+ {
+  "words": [
+   "airplane",
+   "helicopter",
+   "jet"
+  ],
+  "answer": "rocket",
+  "wrong": [
+   "pilot",
+   "runway",
+   "cloud"
+  ],
+  "why": "They are all <b>vehicles that fly</b>. A <b>rocket</b> flies too. A pilot flies an airplane, but a pilot is a person, not a vehicle."
+ },
+ {
+  "words": [
+   "bicycle",
+   "wagon",
+   "skateboard"
+  ],
+  "answer": "wheelbarrow",
+  "wrong": [
+   "helmet",
+   "pedal",
+   "road"
+  ],
+  "why": "They all <b>have wheels</b>. A <b>wheelbarrow</b> has a wheel too. A pedal is part of a bicycle, but a pedal has no wheels."
+ },
+ {
+  "words": [
+   "chair",
+   "table",
+   "sofa"
+  ],
+  "answer": "dresser",
+  "wrong": [
+   "wood",
+   "carpenter",
+   "saw"
+  ],
+  "why": "They are all <b>furniture</b>. A <b>dresser</b> is furniture too. Furniture can be made of wood with a saw, but wood and a saw are not furniture."
+ },
+ {
+  "words": [
+   "stove",
+   "fridge",
+   "toaster"
+  ],
+  "answer": "microwave",
+  "wrong": [
+   "bread",
+   "chef",
+   "plug"
+  ],
+  "why": "They are all <b>kitchen machines</b> (appliances). A <b>microwave</b> is one too. A toaster has a plug, but a plug is only one part of a machine."
+ },
+ {
+  "words": [
+   "kitchen",
+   "bedroom",
+   "bathroom"
+  ],
+  "answer": "basement",
+  "wrong": [
+   "house",
+   "door",
+   "roof"
+  ],
+  "why": "They are all <b>rooms in a house</b>. A <b>basement</b> is a room too. A door and a roof are parts of a house, but they are not rooms."
+ },
+ {
+  "words": [
+   "house",
+   "school",
+   "library"
+  ],
+  "answer": "museum",
+  "wrong": [
+   "street",
+   "city",
+   "brick"
+  ],
+  "why": "They are all <b>buildings</b>. A <b>museum</b> is a building too. A brick is used to make a building, but it is not a building."
+ },
+ {
+  "words": [
+   "bakery",
+   "pharmacy",
+   "bookstore"
+  ],
+  "answer": "supermarket",
+  "wrong": [
+   "money",
+   "cashier",
+   "wallet"
+  ],
+  "why": "They are all <b>stores</b>, places where you buy things. A <b>supermarket</b> is a store too. A cashier works in a store, but a cashier is a person, not a place."
+ },
+ {
+  "words": [
+   "roof",
+   "wall",
+   "floor"
+  ],
+  "answer": "ceiling",
+  "wrong": [
+   "nail",
+   "hammer",
+   "builder"
+  ],
+  "why": "They are all <b>parts of a house</b>. The <b>ceiling</b> is part of a house too. A builder uses nails and a hammer to make a house, but those are not parts of the house."
+ },
+ {
+  "words": [
+   "carpenter",
+   "plumber",
+   "painter"
+  ],
+  "answer": "electrician",
+  "wrong": [
+   "hammer",
+   "house",
+   "paint"
+  ],
+  "why": "They are all <b>people whose job is to build or fix homes</b>. An <b>electrician</b> fixes the wires in a home. Paint and a hammer are things these workers use, not workers."
+ },
+ {
+  "words": [
+   "spring",
+   "summer",
+   "fall"
+  ],
+  "answer": "winter",
+  "wrong": [
+   "snow",
+   "month",
+   "July"
+  ],
+  "why": "They are all <b>seasons</b>. <b>Winter</b> is a season too. July is a month, and snow falls in winter, but neither one is a season."
+ },
+ {
+  "words": [
+   "morning",
+   "afternoon",
+   "evening"
+  ],
+  "answer": "night",
+  "wrong": [
+   "clock",
+   "lunch",
+   "sun"
+  ],
+  "why": "They are all <b>parts of the day</b>. <b>Night</b> is part of the day too. Lunch happens in the day, but it is a meal, not a time of day."
+ },
+ {
+  "words": [
+   "second",
+   "minute",
+   "hour"
+  ],
+  "answer": "week",
+  "wrong": [
+   "clock",
+   "watch",
+   "late"
+  ],
+  "why": "They are all <b>amounts of time</b>. A <b>week</b> is an amount of time too. A clock and a watch measure time, but they are not amounts of time."
+ },
+ {
+  "words": [
+   "one",
+   "three",
+   "five"
+  ],
+  "answer": "seven",
+  "wrong": [
+   "eight",
+   "ten",
+   "twelve"
+  ],
+  "why": "They are all <b>odd numbers</b>. <b>Seven</b> is odd too. Eight, ten and twelve are even numbers."
+ },
+ {
+  "words": [
+   "twelve",
+   "fifteen",
+   "twenty"
+  ],
+  "answer": "eighteen",
+  "wrong": [
+   "seven",
+   "nine",
+   "ten"
+  ],
+  "why": "They are all <b>numbers greater than ten</b>. <b>Eighteen</b> is greater than ten too. Ten is close, but ten is not greater than ten: it is equal!"
+ },
+ {
+  "words": [
+   "ten",
+   "twenty",
+   "thirty"
+  ],
+  "answer": "fifty",
+  "wrong": [
+   "five",
+   "seven",
+   "nine"
+  ],
+  "why": "They are all <b>numbers you say when counting by tens</b>. <b>Fifty</b> is one too. Five is a number, but you say it when counting by fives, not tens."
+ },
+ {
+  "words": [
+   "cube",
+   "sphere",
+   "cone"
+  ],
+  "answer": "cylinder",
+  "wrong": [
+   "corner",
+   "edge",
+   "paper"
+  ],
+  "why": "They are all <b>solid (3D) shapes</b>. A <b>cylinder</b> is a solid shape too, like a can. A corner and an edge are parts of a shape, not shapes."
+ },
+ {
+  "words": [
+   "violin",
+   "guitar",
+   "harp"
+  ],
+  "answer": "cello",
+  "wrong": [
+   "bow",
+   "song",
+   "drumstick"
+  ],
+  "why": "They are all <b>instruments with strings</b>. A <b>cello</b> has strings too. A bow is used to play a violin, but a bow is not an instrument."
+ },
+ {
+  "words": [
+   "bat",
+   "racket",
+   "paddle"
+  ],
+  "answer": "club",
+  "wrong": [
+   "ball",
+   "net",
+   "glove"
+  ],
+  "why": "They are all <b>things you hold to hit a ball</b>. A golf <b>club</b> is one too. A glove helps you catch a ball, not hit it."
+ },
+ {
+  "words": [
+   "hockey",
+   "soccer",
+   "baseball"
+  ],
+  "answer": "basketball",
+  "wrong": [
+   "puck",
+   "goal",
+   "team"
+  ],
+  "why": "They are all <b>sports</b>. <b>Basketball</b> is a sport too. A puck is used in hockey, but it is a thing, not a sport."
+ },
+ {
+  "words": [
+   "skating",
+   "skiing",
+   "sledding"
+  ],
+  "answer": "snowboarding",
+  "wrong": [
+   "mittens",
+   "hill",
+   "summer"
+  ],
+  "why": "They are all <b>winter sports and activities</b>. <b>Snowboarding</b> is one too. You wear mittens in winter, but wearing mittens is not a sport."
+ },
+ {
+  "words": [
+   "doll",
+   "kite",
+   "yo-yo"
+  ],
+  "answer": "puzzle",
+  "wrong": [
+   "toy",
+   "shelf",
+   "birthday"
+  ],
+  "why": "They are all <b>toys</b>. A <b>puzzle</b> is a toy too. 'Toy' is the name of the group, not one kind of toy."
+ },
+ {
+  "words": [
+   "boots",
+   "sandals",
+   "sneakers"
+  ],
+  "answer": "slippers",
+  "wrong": [
+   "laces",
+   "toes",
+   "mittens"
+  ],
+  "why": "They are all <b>things you wear on your feet</b>. <b>Slippers</b> go on your feet too. Laces are part of a shoe, and mittens go on your hands."
+ },
+ {
+  "words": [
+   "hat",
+   "cap",
+   "helmet"
+  ],
+  "answer": "toque",
+  "wrong": [
+   "scarf",
+   "hair",
+   "comb"
+  ],
+  "why": "They are all <b>things you wear on your head</b>. A <b>toque</b> is a warm winter hat. A scarf is worn too, but it goes around your neck."
+ },
+ {
+  "words": [
+   "button",
+   "zipper",
+   "snap"
+  ],
+  "answer": "buckle",
+  "wrong": [
+   "shirt",
+   "needle",
+   "thread"
+  ],
+  "why": "They are all <b>things that fasten clothes shut</b>. A <b>buckle</b> fastens a belt or a shoe. A needle and thread sew clothes, but they do not close them."
+ },
+ {
+  "words": [
+   "wood",
+   "metal",
+   "glass"
+  ],
+  "answer": "plastic",
+  "wrong": [
+   "table",
+   "window",
+   "spoon"
+  ],
+  "why": "They are all <b>materials</b>, what things are made of. <b>Plastic</b> is a material too. A window is made of glass, but a window is a thing, not a material."
+ },
+ {
+  "words": [
+   "nail",
+   "key",
+   "coin"
+  ],
+  "answer": "paperclip",
+  "wrong": [
+   "eraser",
+   "pencil",
+   "paper"
+  ],
+  "why": "They are all <b>things made of metal</b>. A <b>paperclip</b> is made of metal too. A paperclip holds paper, but paper is not made of metal."
+ },
+ {
+  "words": [
+   "gold",
+   "silver",
+   "copper"
+  ],
+  "answer": "iron",
+  "wrong": [
+   "ring",
+   "coin",
+   "shiny"
+  ],
+  "why": "They are all <b>kinds of metal</b>. <b>Iron</b> is a metal too. A ring or a coin can be made of metal, but they are things, not kinds of metal."
+ },
+ {
+  "words": [
+   "bucket",
+   "bathtub",
+   "cup"
+  ],
+  "answer": "kettle",
+  "wrong": [
+   "soap",
+   "net",
+   "rain"
+  ],
+  "why": "They are all <b>things that can hold water</b>. A <b>kettle</b> holds water too. A net is tricky: it is used in water, but the water runs right through its holes!"
+ },
+ {
+  "words": [
+   "lamp",
+   "candle",
+   "flashlight"
+  ],
+  "answer": "sun",
+  "wrong": [
+   "mirror",
+   "window",
+   "shadow"
+  ],
+  "why": "They all <b>make light</b>. The <b>sun</b> makes light too. A mirror shines light back and a window lets light in, but neither one makes its own light."
+ },
+ {
+  "words": [
+   "ball",
+   "coin",
+   "wheel"
+  ],
+  "answer": "plate",
+  "wrong": [
+   "box",
+   "book",
+   "door"
+  ],
+  "why": "They are all <b>round</b>. A <b>plate</b> is round too. A box, a book and a door have straight sides and corners."
+ },
+ {
+  "words": [
+   "piano",
+   "computer",
+   "calculator"
+  ],
+  "answer": "keyboard",
+  "wrong": [
+   "pillow",
+   "spoon",
+   "window"
+  ],
+  "why": "They all <b>have keys you press</b>. A <b>keyboard</b> has keys you press too. A pillow, a spoon and a window have no keys."
+ },
+ {
+  "words": [
+   "icicle",
+   "freezer",
+   "snowball"
+  ],
+  "answer": "popsicle",
+  "wrong": [
+   "oven",
+   "soup",
+   "sun"
+  ],
+  "why": "They are all <b>cold things</b>. A <b>popsicle</b> is cold too. An oven, hot soup and the sun are all hot."
+ },
+ {
+  "words": [
+   "ice",
+   "butter",
+   "snowman"
+  ],
+  "answer": "chocolate",
+  "wrong": [
+   "rock",
+   "spoon",
+   "brick"
+  ],
+  "why": "They all <b>melt when they get warm</b>. <b>Chocolate</b> melts too. A rock, a spoon and a brick stay hard even on a hot day."
+ },
+ {
+  "words": [
+   "pillow",
+   "blanket",
+   "kitten"
+  ],
+  "answer": "marshmallow",
+  "wrong": [
+   "rock",
+   "brick",
+   "fork"
+  ],
+  "why": "They are all <b>soft</b>. A <b>marshmallow</b> is soft too. A rock, a brick and a fork are hard."
+ },
+ {
+  "words": [
+   "knife",
+   "needle",
+   "thorn"
+  ],
+  "answer": "scissors",
+  "wrong": [
+   "spoon",
+   "ball",
+   "pillow"
+  ],
+  "why": "They are all <b>sharp</b>. <b>Scissors</b> are sharp too. A spoon is used with a knife at the table, but a spoon is not sharp."
+ },
+ {
+  "words": [
+   "glue",
+   "honey",
+   "tape"
+  ],
+  "answer": "gum",
+  "wrong": [
+   "paper",
+   "scissors",
+   "water"
+  ],
+  "why": "They are all <b>sticky</b>. <b>Gum</b> is sticky too. You use paper and scissors with glue and tape, but they are not sticky."
+ },
+ {
+  "words": [
+   "television",
+   "computer",
+   "phone"
+  ],
+  "answer": "tablet",
+  "wrong": [
+   "remote",
+   "movie",
+   "book"
+  ],
+  "why": "They all <b>have a screen</b>. A <b>tablet</b> has a screen too. A remote works a television, but it has buttons, not a screen."
+ },
+ {
+  "words": [
+   "hot",
+   "warm",
+   "freezing"
+  ],
+  "answer": "chilly",
+  "wrong": [
+   "wet",
+   "loud",
+   "soft"
+  ],
+  "why": "They are all <b>words for how hot or cold something is</b> (temperature). <b>Chilly</b> is one too. Wet, loud and soft describe other things."
+ },
+ {
+  "words": [
+   "rough",
+   "smooth",
+   "bumpy"
+  ],
+  "answer": "fuzzy",
+  "wrong": [
+   "loud",
+   "bright",
+   "sweet"
+  ],
+  "why": "They are all <b>words for how something feels when you touch it</b>. <b>Fuzzy</b> is one too. Loud is for hearing, bright for seeing and sweet for tasting."
+ },
+ {
+  "words": [
+   "tiny",
+   "little",
+   "small"
+  ],
+  "answer": "mini",
+  "wrong": [
+   "huge",
+   "tall",
+   "ant"
+  ],
+  "why": "They all <b>mean small</b>. <b>Mini</b> means small too. An ant is small, but 'ant' is the name of an animal, not a word that means small."
+ },
+ {
+  "words": [
+   "fast",
+   "quick",
+   "speedy"
+  ],
+  "answer": "swift",
+  "wrong": [
+   "slow",
+   "race",
+   "cheetah"
+  ],
+  "why": "They all <b>mean fast</b>. <b>Swift</b> means fast too. A cheetah is fast, but 'cheetah' is an animal, not a word that means fast."
+ },
+ {
+  "words": [
+   "smart",
+   "clever",
+   "wise"
+  ],
+  "answer": "brainy",
+  "wrong": [
+   "silly",
+   "book",
+   "school"
+  ],
+  "why": "They all <b>mean smart</b>. <b>Brainy</b> means smart too. You learn at school and from books, but those words do not mean smart."
+ },
+ {
+  "words": [
+   "angry",
+   "mad",
+   "cross"
+  ],
+  "answer": "furious",
+  "wrong": [
+   "calm",
+   "shout",
+   "frown"
+  ],
+  "why": "They all <b>mean angry</b>. <b>Furious</b> means very angry. An angry person might frown, but 'frown' is something you do with your face."
+ },
+ {
+  "words": [
+   "pretty",
+   "beautiful",
+   "lovely"
+  ],
+  "answer": "gorgeous",
+  "wrong": [
+   "ugly",
+   "flower",
+   "mirror"
+  ],
+  "why": "They all <b>mean nice to look at</b>. <b>Gorgeous</b> means that too. A flower can be pretty, but 'flower' is a thing, not a word that means pretty."
+ },
+ {
+  "words": [
+   "tired",
+   "sleepy",
+   "drowsy"
+  ],
+  "answer": "exhausted",
+  "wrong": [
+   "bed",
+   "awake",
+   "yawn"
+  ],
+  "why": "They all <b>mean tired</b>. <b>Exhausted</b> means very tired. You yawn when you are tired, but 'yawn' is something you do."
+ },
+ {
+  "words": [
+   "kind",
+   "nice",
+   "friendly"
+  ],
+  "answer": "caring",
+  "wrong": [
+   "mean",
+   "friend",
+   "smile"
+  ],
+  "why": "They all <b>mean being good to others</b>. <b>Caring</b> means that too. A friend is kind, but 'friend' is a person, not a describing word."
+ },
+ {
+  "words": [
+   "wet",
+   "soaked",
+   "damp"
+  ],
+  "answer": "soggy",
+  "wrong": [
+   "dry",
+   "rain",
+   "towel"
+  ],
+  "why": "They all <b>mean wet</b>. <b>Soggy</b> means wet too. Rain makes things wet, but 'rain' is weather, not a word that means wet."
+ },
+ {
+  "words": [
+   "proud",
+   "excited",
+   "nervous"
+  ],
+  "answer": "surprised",
+  "wrong": [
+   "smile",
+   "gift",
+   "hug"
+  ],
+  "why": "They are all <b>feelings</b>. <b>Surprised</b> is a feeling too. A gift can make you feel surprised, but a gift is a thing, not a feeling."
+ },
+ {
+  "words": [
+   "peek",
+   "stare",
+   "watch"
+  ],
+  "answer": "glance",
+  "wrong": [
+   "eyes",
+   "glasses",
+   "listen"
+  ],
+  "why": "They are all <b>ways to look</b>. To <b>glance</b> is to look quickly. Listen is something you do with your ears, not your eyes."
+ },
+ {
+  "words": [
+   "swim",
+   "dive",
+   "float"
+  ],
+  "answer": "paddle",
+  "wrong": [
+   "pool",
+   "fish",
+   "towel"
+  ],
+  "why": "They are all <b>ways to move in water</b>. To <b>paddle</b> is one too. A pool is a place to swim, not a way to move."
+ },
+ {
+  "words": [
+   "fly",
+   "soar",
+   "glide"
+  ],
+  "answer": "flutter",
+  "wrong": [
+   "wing",
+   "bird",
+   "sky"
+  ],
+  "why": "They are all <b>ways to move through the air</b>. To <b>flutter</b> is one too, like a butterfly. A bird flies, but 'bird' is an animal, not a way to move."
+ },
+ {
+  "words": [
+   "bake",
+   "fry",
+   "boil"
+  ],
+  "answer": "roast",
+  "wrong": [
+   "pan",
+   "oven",
+   "chef"
+  ],
+  "why": "They are all <b>ways to cook food</b>. To <b>roast</b> is one too. An oven and a pan are used to cook, but they are things, not actions."
+ },
+ {
+  "words": [
+   "chew",
+   "bite",
+   "nibble"
+  ],
+  "answer": "munch",
+  "wrong": [
+   "teeth",
+   "lunch",
+   "fork"
+  ],
+  "why": "They are all <b>ways to eat</b>. To <b>munch</b> is one too. You chew with your teeth, but 'teeth' is a body part, not an action."
+ },
+ {
+  "words": [
+   "wash",
+   "scrub",
+   "sweep"
+  ],
+  "answer": "mop",
+  "wrong": [
+   "soap",
+   "dirty",
+   "broom"
+  ],
+  "why": "They are all <b>ways to clean</b>. To <b>mop</b> is one too. You sweep with a broom, but a broom is a thing, not an action."
+ },
+ {
+  "words": [
+   "book",
+   "magazine",
+   "newspaper"
+  ],
+  "answer": "comic",
+  "wrong": [
+   "pencil",
+   "library",
+   "glasses"
+  ],
+  "why": "They are all <b>things you read</b>. A <b>comic</b> is something you read too. Glasses can help you read, but you do not read glasses."
+ },
+ {
+  "words": [
+   "pencil",
+   "pen",
+   "crayon"
+  ],
+  "answer": "marker",
+  "wrong": [
+   "paper",
+   "eraser",
+   "desk"
+  ],
+  "why": "They are all <b>things you write or draw with</b>. A <b>marker</b> is one too. An eraser rubs out pencil marks, but you cannot write with it."
+ },
+ {
+  "words": [
+   "nickel",
+   "dime",
+   "quarter"
+  ],
+  "answer": "loonie",
+  "wrong": [
+   "bank",
+   "purse",
+   "price"
+  ],
+  "why": "They are all <b>Canadian coins</b>. A <b>loonie</b> is a Canadian one-dollar coin. You keep coins in a purse or a bank, but those are not coins."
+ }
+]

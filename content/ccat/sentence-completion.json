@@ -1,0 +1,1082 @@
+[
+ {
+  "sentence": "It was raining, so Maya took her ___ to school.",
+  "answer": "umbrella",
+  "wrong": [
+   "sunglasses",
+   "kite",
+   "sandals"
+  ],
+  "why": "The clue is <b>raining</b>. An <b>umbrella</b> keeps you dry in the rain."
+ },
+ {
+  "sentence": "The baby was very ___, so she took a long nap.",
+  "answer": "tired",
+  "wrong": [
+   "loud",
+   "tall",
+   "hungry"
+  ],
+  "why": "The clue is <b>took a long nap</b>. You nap when you are <b>tired</b>."
+ },
+ {
+  "sentence": "Ice cream will ___ if you leave it in the sun.",
+  "answer": "melt",
+  "wrong": [
+   "freeze",
+   "grow",
+   "sing"
+  ],
+  "why": "The clue is <b>in the sun</b>. The sun is warm, so ice cream will <b>melt</b>."
+ },
+ {
+  "sentence": "A ___ is a place where you can borrow books.",
+  "answer": "library",
+  "wrong": [
+   "bakery",
+   "garage",
+   "pool"
+  ],
+  "why": "You borrow books from a <b>library</b>."
+ },
+ {
+  "sentence": "Leo was ___ that he won the race, so he smiled and cheered.",
+  "answer": "proud",
+  "wrong": [
+   "angry",
+   "bored",
+   "sleepy"
+  ],
+  "why": "The clues are <b>won</b> and <b>smiled and cheered</b>. Leo felt <b>proud</b>."
+ },
+ {
+  "sentence": "We use a ___ to measure how long something is.",
+  "answer": "ruler",
+  "wrong": [
+   "clock",
+   "scale",
+   "thermometer"
+  ],
+  "why": "A <b>ruler</b> measures length. A clock measures time, a scale measures weight and a thermometer measures temperature."
+ },
+ {
+  "sentence": "Plants need water and ___ to grow.",
+  "answer": "sunlight",
+  "wrong": [
+   "sand",
+   "plastic",
+   "noise"
+  ],
+  "why": "Plants need water and <b>sunlight</b> to grow."
+ },
+ {
+  "sentence": "The glass fell and ___ into many pieces.",
+  "answer": "shattered",
+  "wrong": [
+   "bounced",
+   "floated",
+   "folded"
+  ],
+  "why": "The clue is <b>into many pieces</b>. Glass that breaks into pieces has <b>shattered</b>."
+ },
+ {
+  "sentence": "Because the road was ___, the cars had to drive slowly.",
+  "answer": "icy",
+  "wrong": [
+   "dry",
+   "wide",
+   "straight"
+  ],
+  "why": "The clue word <b>because</b> tells us why the cars went slowly. An <b>icy</b> road is slippery."
+ },
+ {
+  "sentence": "A bird builds a ___ to keep its eggs safe.",
+  "answer": "nest",
+  "wrong": [
+   "cave",
+   "web",
+   "hive"
+  ],
+  "why": "Birds keep their eggs in a <b>nest</b>. Spiders make webs and bees make hives."
+ },
+ {
+  "sentence": "Ana was so ___ that she ate two sandwiches.",
+  "answer": "hungry",
+  "wrong": [
+   "thirsty",
+   "sleepy",
+   "cold"
+  ],
+  "why": "The clue is <b>ate two sandwiches</b>. You eat a lot when you are <b>hungry</b>. (Thirsty means you want a drink.)"
+ },
+ {
+  "sentence": "The library is a ___ place, so please whisper.",
+  "answer": "quiet",
+  "wrong": [
+   "noisy",
+   "wet",
+   "fast"
+  ],
+  "why": "The clue is <b>whisper</b>. You whisper in a <b>quiet</b> place."
+ },
+ {
+  "sentence": "Water turns into ice when it gets very ___.",
+  "answer": "cold",
+  "wrong": [
+   "hot",
+   "loud",
+   "bright"
+  ],
+  "why": "Water freezes into ice when it is very <b>cold</b>."
+ },
+ {
+  "sentence": "The firefighter was very ___ when she ran into the smoky house.",
+  "answer": "brave",
+  "wrong": [
+   "lazy",
+   "tiny",
+   "sleepy"
+  ],
+  "why": "Running into a smoky house to help is <b>brave</b>."
+ },
+ {
+  "sentence": "In autumn, the leaves change color and ___ from the trees.",
+  "answer": "fall",
+  "wrong": [
+   "grow",
+   "sing",
+   "swim"
+  ],
+  "why": "In autumn, leaves <b>fall</b> from the trees."
+ },
+ {
+  "sentence": "Tom could not see the board, so he put on his ___.",
+  "answer": "glasses",
+  "wrong": [
+   "gloves",
+   "boots",
+   "scarf"
+  ],
+  "why": "The clue is <b>could not see</b>. <b>Glasses</b> help you see."
+ },
+ {
+  "sentence": "The puppy was ___ after rolling in the mud.",
+  "answer": "dirty",
+  "wrong": [
+   "clean",
+   "dry",
+   "quiet"
+  ],
+  "why": "The clue is <b>rolling in the mud</b>. Mud makes you <b>dirty</b>."
+ },
+ {
+  "sentence": "To ___ means to put things in order so you can find them.",
+  "answer": "organize",
+  "wrong": [
+   "scatter",
+   "forget",
+   "borrow"
+  ],
+  "why": "To <b>organize</b> means to put things in order. To scatter is the opposite."
+ },
+ {
+  "sentence": "The tortoise was slow, but it never ___, and it won the race.",
+  "answer": "stopped",
+  "wrong": [
+   "ran",
+   "flew",
+   "laughed"
+  ],
+  "why": "The clue word <b>but</b> shows a surprise. Even though it was slow, it never <b>stopped</b>, so it won."
+ },
+ {
+  "sentence": "Sara was ___ to go first, but her friend held her hand, so she felt better.",
+  "answer": "nervous",
+  "wrong": [
+   "excited",
+   "proud",
+   "bored"
+  ],
+  "why": "The clue is <b>so she felt better</b>. She must have felt <b>nervous</b> before."
+ },
+ {
+  "sentence": "The soup was too ___ to eat, so Dad let it cool down.",
+  "answer": "hot",
+  "wrong": [
+   "cold",
+   "salty",
+   "green"
+  ],
+  "why": "The clue is <b>let it cool down</b>. You let soup cool when it is too <b>hot</b>."
+ },
+ {
+  "sentence": "A cactus can live in the desert because it needs very little ___.",
+  "answer": "water",
+  "wrong": [
+   "sand",
+   "sun",
+   "air"
+  ],
+  "why": "Deserts are very dry. A cactus can live there because it needs very little <b>water</b>."
+ },
+ {
+  "sentence": "The elephant was ___, but the mouse beside it was tiny.",
+  "answer": "huge",
+  "wrong": [
+   "gray",
+   "small",
+   "slow"
+  ],
+  "why": "The clue word <b>but</b> means the opposite is coming. The opposite of tiny is <b>huge</b>."
+ },
+ {
+  "sentence": "Because the vase was so ___, Grandma wrapped it in lots of paper before the move.",
+  "answer": "fragile",
+  "wrong": [
+   "sturdy",
+   "plastic",
+   "plain"
+  ],
+  "why": "The clue is <b>wrapped it in lots of paper</b>. You protect things that are <b>fragile</b>, which means they break easily. Sturdy means the opposite."
+ },
+ {
+  "sentence": "Liam ran all the way up the big hill, so he was ___ when he reached the top.",
+  "answer": "exhausted",
+  "wrong": [
+   "rested",
+   "asleep",
+   "frozen"
+  ],
+  "why": "The clue is <b>ran all the way up the big hill</b>. Running uphill makes you <b>exhausted</b>, which means very tired."
+ },
+ {
+  "sentence": "The wind blew so hard that my hat flew off and ___ down the street.",
+  "answer": "tumbled",
+  "wrong": [
+   "melted",
+   "slept",
+   "sank"
+  ],
+  "why": "The clue is <b>the wind blew so hard</b>. A hat pushed by strong wind <b>tumbled</b>, or rolled over and over."
+ },
+ {
+  "sentence": "Mia forgot to water her plant for two weeks, so its leaves began to ___.",
+  "answer": "wilt",
+  "wrong": [
+   "bloom",
+   "sing",
+   "sparkle"
+  ],
+  "why": "The clue is <b>forgot to water</b>. Without water, leaves <b>wilt</b>, or droop. Bloom is tempting, but plants need water to bloom."
+ },
+ {
+  "sentence": "The movie was so funny that everyone in the theatre could not stop ___.",
+  "answer": "laughing",
+  "wrong": [
+   "yawning",
+   "shivering",
+   "sneezing"
+  ],
+  "why": "The clue is <b>so funny</b>. Something funny makes people keep <b>laughing</b>."
+ },
+ {
+  "sentence": "Since the power went out, we lit a ___ so we could see in the dark.",
+  "answer": "candle",
+  "wrong": [
+   "crayon",
+   "pillow",
+   "balloon"
+  ],
+  "why": "The clues are <b>power went out</b> and <b>see in the dark</b>. You light a <b>candle</b> to make light."
+ },
+ {
+  "sentence": "The snowstorm was so heavy that school was ___ for the day.",
+  "answer": "cancelled",
+  "wrong": [
+   "painted",
+   "planted",
+   "bought"
+  ],
+  "why": "The clue is <b>the snowstorm was so heavy</b>. A big storm can make school <b>cancelled</b>, so nobody goes."
+ },
+ {
+  "sentence": "Noah practised the piano every day, so he played ___ at the concert.",
+  "answer": "beautifully",
+  "wrong": [
+   "badly",
+   "sleepily",
+   "angrily"
+  ],
+  "why": "The clue is <b>practised every day</b>. Lots of practice helps you play <b>beautifully</b>."
+ },
+ {
+  "sentence": "The bread was left out for days, so it became hard and ___.",
+  "answer": "stale",
+  "wrong": [
+   "fresh",
+   "warm",
+   "soft"
+  ],
+  "why": "The clues are <b>left out for days</b> and <b>hard</b>. Old, dried-out bread is <b>stale</b>. Fresh and soft are the opposite."
+ },
+ {
+  "sentence": "Because it was so ___ outside, we wore our warmest parkas and toques.",
+  "answer": "freezing",
+  "wrong": [
+   "hot",
+   "warm",
+   "muggy"
+  ],
+  "why": "The clue is <b>warmest parkas and toques</b>. You bundle up like that when it is <b>freezing</b>."
+ },
+ {
+  "sentence": "The music was so ___ that Dad covered his ears.",
+  "answer": "loud",
+  "wrong": [
+   "soft",
+   "slow",
+   "gentle"
+  ],
+  "why": "The clue is <b>covered his ears</b>. People cover their ears when a sound is too <b>loud</b>."
+ },
+ {
+  "sentence": "The snail moved so ___ that it took all day to cross the garden path.",
+  "answer": "slowly",
+  "wrong": [
+   "rapidly",
+   "quickly",
+   "swiftly"
+  ],
+  "why": "The clue is <b>took all day</b>. Something that takes all day to cross a path moves <b>slowly</b>."
+ },
+ {
+  "sentence": "The snow melted so ___ in the hot sun that it was gone in less than an hour.",
+  "answer": "rapidly",
+  "wrong": [
+   "slowly",
+   "gradually",
+   "barely"
+  ],
+  "why": "The clue is <b>gone in less than an hour</b>. That is fast, so it melted <b>rapidly</b>. Gradually means slowly, a little at a time."
+ },
+ {
+  "sentence": "The children tiptoed ___ past the sleeping baby so they would not wake her.",
+  "answer": "softly",
+  "wrong": [
+   "loudly",
+   "noisily",
+   "clumsily"
+  ],
+  "why": "The clues are <b>tiptoed</b> and <b>would not wake her</b>. To keep a baby asleep you move <b>softly</b>."
+ },
+ {
+  "sentence": "Although the kitten looked fierce, it was actually very ___ and liked to cuddle.",
+  "answer": "gentle",
+  "wrong": [
+   "wild",
+   "grumpy",
+   "mean"
+  ],
+  "why": "The clue words <b>although</b> and <b>liked to cuddle</b> show the kitten was not fierce at all. It was <b>gentle</b>."
+ },
+ {
+  "sentence": "The test looked hard, but it was actually quite ___.",
+  "answer": "easy",
+  "wrong": [
+   "difficult",
+   "tricky",
+   "long"
+  ],
+  "why": "The clue word <b>but</b> tells us the opposite of hard is coming: <b>easy</b>. Difficult and tricky mean the same as hard."
+ },
+ {
+  "sentence": "Even though Jake was ___, he still raised his hand to answer the question.",
+  "answer": "timid",
+  "wrong": [
+   "bold",
+   "confident",
+   "eager"
+  ],
+  "why": "The clue words <b>even though</b> mean something surprising happened. Raising your hand is hard when you are <b>timid</b>, or shy."
+ },
+ {
+  "sentence": "Instead of walking slowly, the children ___ to the playground.",
+  "answer": "raced",
+  "wrong": [
+   "crept",
+   "tiptoed",
+   "strolled"
+  ],
+  "why": "The clue words <b>instead of walking slowly</b> mean they did the opposite. They <b>raced</b>. Crept, tiptoed and strolled are all slow."
+ },
+ {
+  "sentence": "The old castle walls were ___, but the new houses beside them were strong and solid.",
+  "answer": "crumbling",
+  "wrong": [
+   "sturdy",
+   "brand-new",
+   "unbroken"
+  ],
+  "why": "The clue word <b>but</b> means the old walls were the opposite of strong and solid. They were <b>crumbling</b>, or falling apart."
+ },
+ {
+  "sentence": "The sky was ___ in the morning, but by lunchtime the sun was shining.",
+  "answer": "gloomy",
+  "wrong": [
+   "bright",
+   "clear",
+   "sunny"
+  ],
+  "why": "The clue word <b>but</b> means the morning was different from sunshine. A dark, cloudy sky is <b>gloomy</b>."
+ },
+ {
+  "sentence": "Although the soup smelled strange, it tasted ___.",
+  "answer": "delicious",
+  "wrong": [
+   "awful",
+   "terrible",
+   "disgusting"
+  ],
+  "why": "The clue word <b>although</b> means a surprise is coming. The soup smelled strange but tasted <b>delicious</b>, or very good."
+ },
+ {
+  "sentence": "Ben thought the box would be heavy, but it was so ___ that he lifted it with one finger.",
+  "answer": "light",
+  "wrong": [
+   "huge",
+   "solid",
+   "full"
+  ],
+  "why": "The clues are <b>but</b> and <b>lifted it with one finger</b>. The box was the opposite of heavy: <b>light</b>."
+ },
+ {
+  "sentence": "Most of the class was noisy, but Priya sat ___ and read her book.",
+  "answer": "quietly",
+  "wrong": [
+   "loudly",
+   "wildly",
+   "noisily"
+  ],
+  "why": "The clue word <b>but</b> means Priya was different from the noisy class. She sat <b>quietly</b>."
+ },
+ {
+  "sentence": "The river is usually calm, but after the big storm it was ___.",
+  "answer": "rough",
+  "wrong": [
+   "still",
+   "peaceful",
+   "smooth"
+  ],
+  "why": "The clue word <b>but</b> means the river was not calm after the storm. It was <b>rough</b>. Still, peaceful and smooth all mean calm."
+ },
+ {
+  "sentence": "My brother is usually messy, but today his room was ___.",
+  "answer": "tidy",
+  "wrong": [
+   "cluttered",
+   "untidy",
+   "dusty"
+  ],
+  "why": "The clue word <b>but</b> means today was different from messy. His room was <b>tidy</b>, or neat."
+ },
+ {
+  "sentence": "The desert was hot and ___, with no rain for months.",
+  "answer": "dry",
+  "wrong": [
+   "wet",
+   "rainy",
+   "muddy"
+  ],
+  "why": "The clue is <b>no rain for months</b>. A place with no rain is <b>dry</b>."
+ },
+ {
+  "sentence": "The new playground is big and ___, with lots of room to run.",
+  "answer": "spacious",
+  "wrong": [
+   "cramped",
+   "crowded",
+   "narrow"
+  ],
+  "why": "The clues are <b>big</b> and <b>lots of room</b>. A place with lots of room is <b>spacious</b>. Cramped means the opposite."
+ },
+ {
+  "sentence": "Our neighbour is kind and ___, and she always shares her garden vegetables with us.",
+  "answer": "generous",
+  "wrong": [
+   "selfish",
+   "greedy",
+   "stingy"
+  ],
+  "why": "The clues are <b>kind</b> and <b>always shares</b>. Someone who shares a lot is <b>generous</b>. Selfish, greedy and stingy mean the opposite."
+ },
+ {
+  "sentence": "The clown was silly and ___, and he made all the kids giggle.",
+  "answer": "funny",
+  "wrong": [
+   "boring",
+   "serious",
+   "grumpy"
+  ],
+  "why": "The clues are <b>silly</b> and <b>made all the kids giggle</b>. The clown was <b>funny</b>."
+ },
+ {
+  "sentence": "The cheetah is fast, and the rabbit is also very ___.",
+  "answer": "quick",
+  "wrong": [
+   "slow",
+   "sluggish",
+   "lazy"
+  ],
+  "why": "The clue words <b>and</b> and <b>also</b> mean the rabbit is like the cheetah. Fast and <b>quick</b> mean the same thing."
+ },
+ {
+  "sentence": "Like his older sister, Sam is very ___ and loves to ask questions about everything.",
+  "answer": "curious",
+  "wrong": [
+   "bored",
+   "sleepy",
+   "uninterested"
+  ],
+  "why": "The clue is <b>loves to ask questions</b>. Someone who wants to know about everything is <b>curious</b>."
+ },
+ {
+  "sentence": "The puddles, the grass and the sidewalk were all ___ after the rain.",
+  "answer": "wet",
+  "wrong": [
+   "dry",
+   "dusty",
+   "sunny"
+  ],
+  "why": "The clues are <b>all</b> and <b>after the rain</b>. Rain makes everything <b>wet</b>."
+ },
+ {
+  "sentence": "The mountain was enormous, and the trees on it were also ___.",
+  "answer": "gigantic",
+  "wrong": [
+   "tiny",
+   "short",
+   "little"
+  ],
+  "why": "The clue words <b>enormous</b> and <b>also</b> mean the trees were big too. <b>Gigantic</b> means very, very big."
+ },
+ {
+  "sentence": "A ___ is a person who flies an airplane.",
+  "answer": "pilot",
+  "wrong": [
+   "farmer",
+   "baker",
+   "dentist"
+  ],
+  "why": "A <b>pilot</b> is the person who <b>flies an airplane</b>."
+ },
+ {
+  "sentence": "A ___ is a doctor who takes care of sick animals.",
+  "answer": "veterinarian",
+  "wrong": [
+   "librarian",
+   "plumber",
+   "cashier"
+  ],
+  "why": "The clue is <b>doctor</b> for <b>animals</b>. That is a <b>veterinarian</b>, or vet for short."
+ },
+ {
+  "sentence": "Something that is ___ is very, very old.",
+  "answer": "ancient",
+  "wrong": [
+   "modern",
+   "tiny",
+   "shiny"
+  ],
+  "why": "The word that means <b>very, very old</b> is <b>ancient</b>. Modern means new, the opposite."
+ },
+ {
+  "sentence": "An ___ is a person who draws or paints pictures.",
+  "answer": "artist",
+  "wrong": [
+   "athlete",
+   "author",
+   "astronaut"
+  ],
+  "why": "A person who <b>draws or paints</b> is an <b>artist</b>. An author writes books and an athlete plays sports."
+ },
+ {
+  "sentence": "To ___ something means to look at it very carefully.",
+  "answer": "examine",
+  "wrong": [
+   "ignore",
+   "forget",
+   "toss"
+  ],
+  "why": "To <b>examine</b> means to <b>look very carefully</b>. To ignore means the opposite: not to look at all."
+ },
+ {
+  "sentence": "A ___ is a baby frog that lives in the water and has a tail.",
+  "answer": "tadpole",
+  "wrong": [
+   "caterpillar",
+   "cub",
+   "chick"
+  ],
+  "why": "The clue is <b>baby frog</b>. A baby frog is a <b>tadpole</b>. A caterpillar becomes a butterfly."
+ },
+ {
+  "sentence": "To ___ means to say that you are sorry.",
+  "answer": "apologize",
+  "wrong": [
+   "complain",
+   "boast",
+   "shout"
+  ],
+  "why": "When you <b>say that you are sorry</b>, you <b>apologize</b>."
+ },
+ {
+  "sentence": "A ___ is a person who writes books.",
+  "answer": "author",
+  "wrong": [
+   "chef",
+   "coach",
+   "pilot"
+  ],
+  "why": "A person who <b>writes books</b> is an <b>author</b>."
+ },
+ {
+  "sentence": "A ___ is a large body of water with land all around it.",
+  "answer": "lake",
+  "wrong": [
+   "desert",
+   "mountain",
+   "valley"
+  ],
+  "why": "The clues are <b>water</b> and <b>land all around it</b>. That is a <b>lake</b>. Canada has more lakes than any other country."
+ },
+ {
+  "sentence": "A ___ is a drawing that shows where the roads, rivers and towns are.",
+  "answer": "map",
+  "wrong": [
+   "poem",
+   "recipe",
+   "calendar"
+  ],
+  "why": "A drawing that <b>shows where places are</b> is a <b>map</b>."
+ },
+ {
+  "sentence": "A ___ is the Canadian one-dollar coin with a bird called a loon on it.",
+  "answer": "loonie",
+  "wrong": [
+   "nickel",
+   "dime",
+   "toonie"
+  ],
+  "why": "The clues are <b>one-dollar</b> and <b>loon</b>. That coin is the <b>loonie</b>. The toonie is two dollars and has a polar bear."
+ },
+ {
+  "sentence": "The turtle was not fast at all; in fact, it was very ___.",
+  "answer": "slow",
+  "wrong": [
+   "speedy",
+   "quick",
+   "swift"
+  ],
+  "why": "The clue is <b>not fast at all</b>. The opposite of fast is <b>slow</b>. Speedy, quick and swift all mean fast."
+ },
+ {
+  "sentence": "The opposite of a brave person is a ___ one.",
+  "answer": "fearful",
+  "wrong": [
+   "bold",
+   "daring",
+   "heroic"
+  ],
+  "why": "The clue is <b>opposite of brave</b>. That is <b>fearful</b>, or full of fear. Bold, daring and heroic all mean brave."
+ },
+ {
+  "sentence": "Our old car was noisy, but the new one is the opposite: it is almost ___.",
+  "answer": "silent",
+  "wrong": [
+   "loud",
+   "rattly",
+   "booming"
+  ],
+  "why": "The clue is <b>the opposite</b> of noisy. That is <b>silent</b>, which means making no sound."
+ },
+ {
+  "sentence": "The pool was not shallow; it was so ___ that only strong swimmers could go in.",
+  "answer": "deep",
+  "wrong": [
+   "low",
+   "empty",
+   "dry"
+  ],
+  "why": "The clues are <b>not shallow</b> and <b>only strong swimmers</b>. The opposite of shallow is <b>deep</b>."
+ },
+ {
+  "sentence": "The first puzzle was simple, but the second was the opposite: it was very ___.",
+  "answer": "complicated",
+  "wrong": [
+   "easy",
+   "plain",
+   "basic"
+  ],
+  "why": "The clue is <b>the opposite</b> of simple. That is <b>complicated</b>, which means hard with many parts."
+ },
+ {
+  "sentence": "Grandpa's hands were rough, but the baby's hands were ___.",
+  "answer": "smooth",
+  "wrong": [
+   "scratchy",
+   "bumpy",
+   "coarse"
+  ],
+  "why": "The clue word <b>but</b> means the opposite of rough is coming: <b>smooth</b>. Scratchy, bumpy and coarse all mean rough."
+ },
+ {
+  "sentence": "The lion is not a timid animal; it is ___.",
+  "answer": "fierce",
+  "wrong": [
+   "shy",
+   "meek",
+   "gentle"
+  ],
+  "why": "The clue is <b>not a timid animal</b>. The opposite of timid is <b>fierce</b>. Shy and meek mean the same as timid."
+ },
+ {
+  "sentence": "At night the street was dark, but during the day it was ___.",
+  "answer": "bright",
+  "wrong": [
+   "dim",
+   "shadowy",
+   "gloomy"
+  ],
+  "why": "The clues are <b>dark</b> and <b>but during the day</b>. The opposite of dark is <b>bright</b>."
+ },
+ {
+  "sentence": "First we mix the batter, and then we ___ the cake in the oven.",
+  "answer": "bake",
+  "wrong": [
+   "freeze",
+   "wash",
+   "plant"
+  ],
+  "why": "The clues are <b>first</b>, <b>then</b> and <b>in the oven</b>. After mixing, you <b>bake</b> a cake in the oven."
+ },
+ {
+  "sentence": "After the seed is planted and watered, a tiny ___ pokes out of the soil.",
+  "answer": "sprout",
+  "wrong": [
+   "egg",
+   "feather",
+   "button"
+  ],
+  "why": "The clue is <b>after the seed is planted and watered</b>. Next a little <b>sprout</b>, or baby plant, grows out of the soil."
+ },
+ {
+  "sentence": "First the caterpillar makes a chrysalis, and later it comes out as a ___.",
+  "answer": "butterfly",
+  "wrong": [
+   "ladybug",
+   "bee",
+   "spider"
+  ],
+  "why": "The clues are <b>first</b>, <b>later</b> and <b>caterpillar</b>. A caterpillar changes inside its chrysalis into a <b>butterfly</b>."
+ },
+ {
+  "sentence": "Before you cross the street, you should ___ both ways.",
+  "answer": "look",
+  "wrong": [
+   "sleep",
+   "jump",
+   "sing"
+  ],
+  "why": "The clues are <b>before you cross</b> and <b>both ways</b>. You <b>look</b> left and right to stay safe."
+ },
+ {
+  "sentence": "After brushing his teeth and putting on pyjamas, Owen climbed into his ___.",
+  "answer": "bed",
+  "wrong": [
+   "canoe",
+   "backpack",
+   "oven"
+  ],
+  "why": "The clues are <b>after brushing his teeth</b> and <b>pyjamas</b>. Those come right before getting into <b>bed</b>."
+ },
+ {
+  "sentence": "First we collect sap from the maple trees, and then we boil it to make ___.",
+  "answer": "syrup",
+  "wrong": [
+   "butter",
+   "cheese",
+   "juice"
+  ],
+  "why": "The clues are <b>sap from the maple trees</b> and <b>boil it</b>. Boiled maple sap becomes maple <b>syrup</b>."
+ },
+ {
+  "sentence": "The runners lined up, waited for the whistle, and then ___ down the track.",
+  "answer": "sprinted",
+  "wrong": [
+   "slept",
+   "sat",
+   "floated"
+  ],
+  "why": "The clues are <b>runners</b>, <b>whistle</b> and <b>then</b>. After the whistle, runners <b>sprinted</b>, or ran very fast."
+ },
+ {
+  "sentence": "At the end of the day, the sun goes down and the sky slowly becomes ___.",
+  "answer": "dark",
+  "wrong": [
+   "bright",
+   "sunny",
+   "dazzling"
+  ],
+  "why": "The clues are <b>end of the day</b> and <b>sun goes down</b>. Without the sun, the sky becomes <b>dark</b>."
+ },
+ {
+  "sentence": "First we paddled the ___ across the lake, and then we set up our tent on the shore.",
+  "answer": "canoe",
+  "wrong": [
+   "bicycle",
+   "sled",
+   "skateboard"
+  ],
+  "why": "The clues are <b>paddled</b> and <b>across the lake</b>. You paddle a <b>canoe</b> on water."
+ },
+ {
+  "sentence": "Ella dropped her ice cream cone on the sidewalk and felt ___.",
+  "answer": "disappointed",
+  "wrong": [
+   "delighted",
+   "thrilled",
+   "proud"
+  ],
+  "why": "The clue is <b>dropped her ice cream cone</b>. Losing a treat makes you feel <b>disappointed</b>. Delighted and thrilled mean very happy."
+ },
+ {
+  "sentence": "When Zoe opened the box and saw a puppy inside, she gasped because she was so ___.",
+  "answer": "astonished",
+  "wrong": [
+   "bored",
+   "sleepy",
+   "annoyed"
+  ],
+  "why": "The clues are <b>gasped</b> and <b>a puppy inside</b>. A big surprise makes you <b>astonished</b>, or amazed."
+ },
+ {
+  "sentence": "Max stomped his feet and slammed the door because he was ___.",
+  "answer": "furious",
+  "wrong": [
+   "cheerful",
+   "calm",
+   "relaxed"
+  ],
+  "why": "The clues are <b>stomped</b> and <b>slammed the door</b>. Those are actions of someone who is <b>furious</b>, or very angry."
+ },
+ {
+  "sentence": "The new student stood alone at recess, looking ___ until Ava asked her to play.",
+  "answer": "lonely",
+  "wrong": [
+   "cheerful",
+   "silly",
+   "excited"
+  ],
+  "why": "The clues are <b>stood alone</b> and <b>until Ava asked her to play</b>. Being alone can make you feel <b>lonely</b>."
+ },
+ {
+  "sentence": "Leah jumped up and down and clapped because she was so ___ about her birthday party.",
+  "answer": "excited",
+  "wrong": [
+   "worried",
+   "gloomy",
+   "grumpy"
+  ],
+  "why": "The clues are <b>jumped up and down</b> and <b>clapped</b>. Those show she was <b>excited</b>."
+ },
+ {
+  "sentence": "Grandpa yawned, rubbed his eyes and said he felt ___ after the long drive.",
+  "answer": "drowsy",
+  "wrong": [
+   "energetic",
+   "lively",
+   "peppy"
+  ],
+  "why": "The clues are <b>yawned</b> and <b>rubbed his eyes</b>. Those show he felt <b>drowsy</b>, or sleepy. Energetic means the opposite."
+ },
+ {
+  "sentence": "Lily kept checking the window every minute, waiting ___ for her cousins to arrive.",
+  "answer": "eagerly",
+  "wrong": [
+   "lazily",
+   "sleepily",
+   "forgetfully"
+  ],
+  "why": "The clue is <b>kept checking the window every minute</b>. She could hardly wait, so she was waiting <b>eagerly</b>."
+ },
+ {
+  "sentence": "Jamal grinned from ear to ear when he scored the winning goal in his hockey game; he was ___.",
+  "answer": "thrilled",
+  "wrong": [
+   "upset",
+   "miserable",
+   "gloomy"
+  ],
+  "why": "The clues are <b>grinned from ear to ear</b> and <b>winning goal</b>. He was <b>thrilled</b>, or very happy."
+ },
+ {
+  "sentence": "Rosa's face turned red and she hid it behind her hands, feeling ___ after she tripped on stage.",
+  "answer": "embarrassed",
+  "wrong": [
+   "proud",
+   "brave",
+   "relaxed"
+  ],
+  "why": "The clues are <b>face turned red</b>, <b>hid it</b> and <b>tripped on stage</b>. Rosa felt <b>embarrassed</b>."
+ },
+ {
+  "sentence": "Ethan sighed and stared out the window because there was nothing to do; he was ___.",
+  "answer": "bored",
+  "wrong": [
+   "amazed",
+   "thrilled",
+   "busy"
+  ],
+  "why": "The clues are <b>sighed</b> and <b>nothing to do</b>. When there is nothing to do, you feel <b>bored</b>. Busy is the opposite."
+ },
+ {
+  "sentence": "In hockey, the goalie tries to stop the ___ from going into the net.",
+  "answer": "puck",
+  "wrong": [
+   "bat",
+   "kite",
+   "racket"
+  ],
+  "why": "The clues are <b>hockey</b>, <b>goalie</b> and <b>net</b>. In hockey, players shoot a <b>puck</b>."
+ },
+ {
+  "sentence": "We put on our snow pants and went ___ down the big hill on our toboggan.",
+  "answer": "sledding",
+  "wrong": [
+   "swimming",
+   "surfing",
+   "fishing"
+  ],
+  "why": "The clues are <b>snow pants</b>, <b>down the hill</b> and <b>toboggan</b>. Riding a toboggan down a snowy hill is <b>sledding</b>."
+ },
+ {
+  "sentence": "Beavers use sticks and mud to build a ___ across the stream.",
+  "answer": "dam",
+  "wrong": [
+   "nest",
+   "hive",
+   "web"
+  ],
+  "why": "The clues are <b>beavers</b> and <b>across the stream</b>. Beavers build a <b>dam</b> to hold back water. Birds build nests."
+ },
+ {
+  "sentence": "Bees fly from flower to flower to collect ___ to make honey.",
+  "answer": "nectar",
+  "wrong": [
+   "sand",
+   "leaves",
+   "pebbles"
+  ],
+  "why": "The clues are <b>flower</b> and <b>make honey</b>. Bees make honey from <b>nectar</b>, a sweet juice inside flowers."
+ },
+ {
+  "sentence": "A thick ___ rolled in over the lake, and we could not see the other shore.",
+  "answer": "fog",
+  "wrong": [
+   "rainbow",
+   "sunbeam",
+   "breeze"
+  ],
+  "why": "The clues are <b>thick</b> and <b>could not see</b>. <b>Fog</b> is a low cloud that makes it hard to see. A breeze is air you cannot see."
+ },
+ {
+  "sentence": "Squirrels gather nuts in the fall and ___ them to eat in the winter.",
+  "answer": "store",
+  "wrong": [
+   "throw",
+   "plant",
+   "paint"
+  ],
+  "why": "The clue is <b>to eat in the winter</b>. Squirrels <b>store</b>, or save, nuts for later."
+ },
+ {
+  "sentence": "The referee blew her ___ to start the soccer game.",
+  "answer": "whistle",
+  "wrong": [
+   "balloon",
+   "scarf",
+   "candle"
+  ],
+  "why": "The clues are <b>referee</b>, <b>blew</b> and <b>start the game</b>. A referee blows a <b>whistle</b>."
+ },
+ {
+  "sentence": "Polar bears live in the cold, snowy ___ in the far north of Canada.",
+  "answer": "Arctic",
+  "wrong": [
+   "jungle",
+   "rainforest",
+   "swamp"
+  ],
+  "why": "The clues are <b>cold, snowy</b> and <b>far north</b>. That is the <b>Arctic</b>, where polar bears live."
+ },
+ {
+  "sentence": "The scientist looked through a ___ to see the tiny germs.",
+  "answer": "microscope",
+  "wrong": [
+   "telescope",
+   "periscope",
+   "kaleidoscope"
+  ],
+  "why": "The clue is <b>tiny germs</b>. A <b>microscope</b> makes tiny things look big. A telescope is for faraway things like stars."
+ },
+ {
+  "sentence": "In the fall, many birds ___ south to find warmer weather.",
+  "answer": "migrate",
+  "wrong": [
+   "hibernate",
+   "swim",
+   "dig"
+  ],
+  "why": "The clues are <b>birds</b>, <b>south</b> and <b>warmer weather</b>. To <b>migrate</b> means to travel to a new place for the season. Hibernate means to sleep all winter."
+ },
+ {
+  "sentence": "Bears ___ through the winter, sleeping in their dens until spring.",
+  "answer": "hibernate",
+  "wrong": [
+   "migrate",
+   "gallop",
+   "bloom"
+  ],
+  "why": "The clue is <b>sleeping in their dens until spring</b>. That long winter sleep is called <b>hibernate</b>."
+ },
+ {
+  "sentence": "Plants take in water through their ___, which grow under the ground.",
+  "answer": "roots",
+  "wrong": [
+   "petals",
+   "leaves",
+   "flowers"
+  ],
+  "why": "The clue is <b>under the ground</b>. The part of a plant underground is the <b>roots</b>."
+ },
+ {
+  "sentence": "Grandma knitted me a warm ___ to keep my head cozy at the outdoor rink.",
+  "answer": "toque",
+  "wrong": [
+   "mitten",
+   "sock",
+   "scarf"
+  ],
+  "why": "The clue is <b>keep my head cozy</b>. A <b>toque</b> is a warm knitted hat. A scarf goes around your neck."
+ },
+ {
+  "sentence": "When the sun heats a puddle, the water slowly ___ into the air until the puddle is gone.",
+  "answer": "evaporates",
+  "wrong": [
+   "freezes",
+   "sinks",
+   "spills"
+  ],
+  "why": "The clues are <b>sun heats</b>, <b>into the air</b> and <b>puddle is gone</b>. Water that turns into vapour in the air <b>evaporates</b>."
+ }
+]

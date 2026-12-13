@@ -1,0 +1,1153 @@
+[
+ {
+  "id": "k-01",
+  "unit": "k-seq",
+  "title": "Hello, Robo!",
+  "grid": [
+   "...",
+   ".RG",
+   "..."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right"
+  ],
+  "hint": "Tap the right arrow once, then press Go!",
+  "intro": "Robo moves one square for each arrow you give it. Help Robo reach the flag!"
+ },
+ {
+  "id": "k-02",
+  "unit": "k-seq",
+  "title": "Step down",
+  "grid": [
+   ".R.",
+   ".G.",
+   "..."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down"
+  ],
+  "hint": "The flag is under Robo. Which arrow points down?"
+ },
+ {
+  "id": "k-03",
+  "unit": "k-seq",
+  "title": "Two hops",
+  "grid": [
+   "###",
+   "R.G",
+   "###"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right"
+  ],
+  "hint": "Robo needs two steps to the right."
+ },
+ {
+  "id": "k-04",
+  "unit": "k-seq",
+  "title": "Up, up, up!",
+  "grid": [
+   "#G#",
+   "#.#",
+   "#R#"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "up",
+   "up"
+  ],
+  "hint": "Use the up arrow two times."
+ },
+ {
+  "id": "k-05",
+  "unit": "k-seq",
+  "title": "Turn the corner",
+  "grid": [
+   "R.#.",
+   "#.#.",
+   "#G..",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "down",
+   "down"
+  ],
+  "hint": "Go right one step, then go down."
+ },
+ {
+  "id": "k-06",
+  "unit": "k-seq",
+  "title": "Up and over",
+  "grid": [
+   "####",
+   "#..G",
+   "#R##",
+   "####"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "up",
+   "right",
+   "right"
+  ],
+  "hint": "Go up first, then go right."
+ },
+ {
+  "id": "k-07",
+  "unit": "k-seq",
+  "title": "Down the hall",
+  "grid": [
+   "R.##",
+   "#.##",
+   "#.G#",
+   "####"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "down",
+   "down",
+   "right"
+  ],
+  "hint": "Right, then down, down, then right!"
+ },
+ {
+  "id": "k-08",
+  "unit": "k-seq",
+  "title": "Climb to the flag",
+  "grid": [
+   "#####",
+   "#..G#",
+   "#.###",
+   "#R###",
+   "#####"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "up",
+   "up",
+   "right",
+   "right"
+  ],
+  "hint": "Go up two times, then right two times."
+ },
+ {
+  "id": "k-09",
+  "unit": "k-path",
+  "title": "Around the wall",
+  "grid": [
+   "....",
+   ".##.",
+   "R#G.",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "right",
+   "right",
+   "up"
+  ],
+  "hint": "Robo cannot go through the wall. Go down and around it!",
+  "intro": "Grey squares are walls. Robo must walk around them to reach the flag."
+ },
+ {
+  "id": "k-10",
+  "unit": "k-path",
+  "title": "Under the bridge",
+  "grid": [
+   "R#..",
+   ".#G.",
+   "....",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "down",
+   "right",
+   "right",
+   "up"
+  ],
+  "hint": "Go down past the wall, then right, then up."
+ },
+ {
+  "id": "k-11",
+  "unit": "k-path",
+  "title": "The S road",
+  "grid": [
+   "R..#.",
+   "##.#.",
+   "G..#.",
+   ".....",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "down",
+   "down",
+   "left",
+   "left"
+  ],
+  "hint": "Follow the road: right, down, then left."
+ },
+ {
+  "id": "k-12",
+  "unit": "k-path",
+  "title": "Up the steps",
+  "grid": [
+   "G.#..",
+   "#.#..",
+   "#...R",
+   ".....",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "left",
+   "left",
+   "left",
+   "up",
+   "up",
+   "left"
+  ],
+  "hint": "Go left until you can go up."
+ },
+ {
+  "id": "k-13",
+  "unit": "k-path",
+  "title": "Long way round",
+  "grid": [
+   "R.#..",
+   "..#..",
+   ".##G.",
+   ".....",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "down",
+   "down",
+   "right",
+   "right",
+   "right",
+   "up"
+  ],
+  "hint": "Go all the way down, then right, then up one."
+ },
+ {
+  "id": "k-14",
+  "unit": "k-path",
+  "title": "Over the fence",
+  "grid": [
+   "..#G.",
+   ".R#..",
+   "..#..",
+   ".....",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "down",
+   "right",
+   "right",
+   "up",
+   "up",
+   "up"
+  ],
+  "hint": "Go down to the bottom of the fence, cross, then go up."
+ },
+ {
+  "id": "k-15",
+  "unit": "k-path",
+  "title": "Castle walk",
+  "grid": [
+   "....G",
+   ".###.",
+   ".#R#.",
+   ".#.#.",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "down",
+   "right",
+   "right",
+   "up",
+   "up",
+   "up",
+   "up"
+  ],
+  "hint": "Robo is inside the castle. The only door is at the bottom!"
+ },
+ {
+  "id": "k-16",
+  "unit": "k-path",
+  "title": "Big maze",
+  "grid": [
+   "R..#..",
+   "##.#..",
+   "...#..",
+   ".####.",
+   "G.....",
+   "......"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "down",
+   "down",
+   "left",
+   "left",
+   "down",
+   "down"
+  ],
+  "hint": "Take it one turn at a time. Point to each square with your finger first."
+ },
+ {
+  "id": "k-17",
+  "unit": "k-stars",
+  "title": "Grab a star",
+  "grid": [
+   "...",
+   "R*G",
+   "..."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right"
+  ],
+  "hint": "Walk over the star on the way to the flag.",
+  "intro": "Stars are treasure! Robo must pick up every star before the flag counts."
+ },
+ {
+  "id": "k-18",
+  "unit": "k-stars",
+  "title": "Star in the middle",
+  "grid": [
+   "R..",
+   ".*.",
+   "..G"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "right",
+   "down",
+   "right"
+  ],
+  "hint": "Find a path that steps on the star in the middle."
+ },
+ {
+  "id": "k-19",
+  "unit": "k-stars",
+  "title": "Star corner",
+  "grid": [
+   "R.*.",
+   "....",
+   "..G.",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "down",
+   "down"
+  ],
+  "hint": "Get the star first, then go down to the flag."
+ },
+ {
+  "id": "k-20",
+  "unit": "k-stars",
+  "title": "Two stars",
+  "grid": [
+   "R*..",
+   "...*",
+   "...G",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "down",
+   "right",
+   "right",
+   "down"
+  ],
+  "hint": "Go right to grab both stars, then down."
+ },
+ {
+  "id": "k-21",
+  "unit": "k-stars",
+  "title": "Up first",
+  "grid": [
+   "*...",
+   "R..*",
+   "...G",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "up",
+   "down",
+   "right",
+   "right",
+   "right",
+   "down"
+  ],
+  "hint": "The first star is above Robo. Then go right!"
+ },
+ {
+  "id": "k-22",
+  "unit": "k-stars",
+  "title": "Star hunt",
+  "grid": [
+   "R.#..",
+   "..#*G",
+   "*....",
+   ".....",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "down",
+   "right",
+   "right",
+   "right",
+   "up",
+   "right"
+  ],
+  "hint": "Pick up the star on the left, then the star at the top."
+ },
+ {
+  "id": "k-23",
+  "unit": "k-stars",
+  "title": "Three stars",
+  "grid": [
+   "R*.*",
+   "##..",
+   "..*G",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "right",
+   "down",
+   "down",
+   "left",
+   "right"
+  ],
+  "hint": "Plan your path so you pass all three stars before the flag."
+ },
+ {
+  "id": "k-24",
+  "unit": "k-stars",
+  "title": "Star garden",
+  "grid": [
+   "R*...",
+   "###*.",
+   "..*..",
+   "####.",
+   "....G"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "right",
+   "down",
+   "down",
+   "left",
+   "right",
+   "right",
+   "down",
+   "down"
+  ],
+  "hint": "Visit every star. The flag only works after the last one!"
+ },
+ {
+  "id": "k-25",
+  "unit": "k-debug",
+  "title": "One step short",
+  "grid": [
+   "####",
+   "R..G",
+   "####"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "right",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "right"
+  ],
+  "hint": "Robo stops too soon. Add one more arrow!",
+  "intro": "These arrows have a mistake. Press Go, watch Robo, then fix it!"
+ },
+ {
+  "id": "k-26",
+  "unit": "k-debug",
+  "title": "Wrong way!",
+  "grid": [
+   "#G#",
+   "#.#",
+   "#R#"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "up",
+   "down"
+  ],
+  "solution": [
+   "up",
+   "up"
+  ],
+  "hint": "One arrow points the wrong way. Which one?"
+ },
+ {
+  "id": "k-27",
+  "unit": "k-debug",
+  "title": "Bump!",
+  "grid": [
+   "R.#.",
+   "#.#.",
+   "#G..",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "right",
+   "right",
+   "down"
+  ],
+  "solution": [
+   "right",
+   "down",
+   "down"
+  ],
+  "hint": "Robo bumps the wall. Change the arrow where it bumps."
+ },
+ {
+  "id": "k-28",
+  "unit": "k-debug",
+  "title": "Too many steps",
+  "grid": [
+   "####",
+   "#..G",
+   "#R##",
+   "####"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "up",
+   "up",
+   "right",
+   "right"
+  ],
+  "solution": [
+   "up",
+   "right",
+   "right"
+  ],
+  "hint": "There is one arrow too many. Take it out!"
+ },
+ {
+  "id": "k-29",
+  "unit": "k-debug",
+  "title": "Fix the detour",
+  "grid": [
+   "....",
+   ".##.",
+   "R#G.",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "down",
+   "right",
+   "right",
+   "right"
+  ],
+  "solution": [
+   "down",
+   "right",
+   "right",
+   "up"
+  ],
+  "hint": "The last arrow sends Robo the wrong way."
+ },
+ {
+  "id": "k-30",
+  "unit": "k-debug",
+  "title": "Missing turn",
+  "grid": [
+   "R..#.",
+   "##.#.",
+   "G..#.",
+   ".....",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "right",
+   "right",
+   "down",
+   "left",
+   "left"
+  ],
+  "solution": [
+   "right",
+   "right",
+   "down",
+   "down",
+   "left",
+   "left"
+  ],
+  "hint": "Robo needs one more down arrow before going left."
+ },
+ {
+  "id": "k-31",
+  "unit": "k-debug",
+  "title": "Forgot the star",
+  "grid": [
+   "R*..",
+   "....",
+   "..*G",
+   "...."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "down",
+   "down",
+   "right",
+   "right"
+  ],
+  "solution": [
+   "right",
+   "down",
+   "down",
+   "right",
+   "right"
+  ],
+  "hint": "Robo skips the first star. Add the missing arrow at the start!"
+ },
+ {
+  "id": "k-32",
+  "unit": "k-debug",
+  "title": "Castle mix-up",
+  "grid": [
+   "....G",
+   ".###.",
+   ".#R#.",
+   ".#.#.",
+   "....."
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right"
+  ],
+  "start": [
+   "down",
+   "down",
+   "right",
+   "right",
+   "down",
+   "up",
+   "up",
+   "up"
+  ],
+  "solution": [
+   "down",
+   "down",
+   "right",
+   "right",
+   "up",
+   "up",
+   "up",
+   "up"
+  ],
+  "hint": "Watch Robo closely. Which arrow makes it bump?"
+ },
+ {
+  "id": "k-33",
+  "unit": "k-repeat",
+  "title": "Zoom!",
+  "grid": [
+   "######",
+   "R....G",
+   "######"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 2,
+  "solution": [
+   {
+    "repeat": 5,
+    "do": [
+     "right"
+    ]
+   }
+  ],
+  "hint": "Put one right arrow inside the repeat, and make it repeat 5 times.",
+  "intro": "A repeat block does the arrows inside it again and again. Count the squares to choose the number!"
+ },
+ {
+  "id": "k-34",
+  "unit": "k-repeat",
+  "title": "Slide down",
+  "grid": [
+   "#R#",
+   "#.#",
+   "#.#",
+   "#.#",
+   "#.#",
+   "#G#"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 2,
+  "solution": [
+   {
+    "repeat": 5,
+    "do": [
+     "down"
+    ]
+   }
+  ],
+  "hint": "Count the squares down to the flag. That is your repeat number."
+ },
+ {
+  "id": "k-35",
+  "unit": "k-repeat",
+  "title": "Two repeats",
+  "grid": [
+   "#####",
+   "R....",
+   "####.",
+   "####.",
+   "####G",
+   "#####"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "right"
+    ]
+   },
+   {
+    "repeat": 3,
+    "do": [
+     "down"
+    ]
+   }
+  ],
+  "hint": "Use one repeat for going right and another for going down."
+ },
+ {
+  "id": "k-36",
+  "unit": "k-repeat",
+  "title": "Stairs",
+  "grid": [
+   "######",
+   "#R.###",
+   "##..##",
+   "###..#",
+   "####G#",
+   "######"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 3,
+  "solution": [
+   {
+    "repeat": 3,
+    "do": [
+     "right",
+     "down"
+    ]
+   }
+  ],
+  "hint": "Each stair is right, then down. Repeat the stair!"
+ },
+ {
+  "id": "k-37",
+  "unit": "k-repeat",
+  "title": "Long corner",
+  "grid": [
+   "G#####",
+   ".#####",
+   ".#####",
+   ".#####",
+   ".#####",
+   ".....R"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 4,
+  "solution": [
+   {
+    "repeat": 5,
+    "do": [
+     "left"
+    ]
+   },
+   {
+    "repeat": 5,
+    "do": [
+     "up"
+    ]
+   }
+  ],
+  "hint": "Repeat left, then repeat up."
+ },
+ {
+  "id": "k-38",
+  "unit": "k-repeat",
+  "title": "Star stairs",
+  "grid": [
+   "R.####",
+   "#*.###",
+   "##..##",
+   "###*.#",
+   "####..",
+   "#####G"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 3,
+  "solution": [
+   {
+    "repeat": 5,
+    "do": [
+     "right",
+     "down"
+    ]
+   }
+  ],
+  "hint": "Right, down... how many stairs are there?"
+ },
+ {
+  "id": "k-39",
+  "unit": "k-repeat",
+  "title": "Big steps",
+  "grid": [
+   "R..##",
+   "##.##",
+   "##*..",
+   "####.",
+   "####G"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 5,
+  "solution": [
+   {
+    "repeat": 2,
+    "do": [
+     "right",
+     "right",
+     "down",
+     "down"
+    ]
+   }
+  ],
+  "hint": "One big step is right, right, down, down."
+ },
+ {
+  "id": "k-40",
+  "unit": "k-repeat",
+  "title": "Around the pond",
+  "grid": [
+   "R...*",
+   "#....",
+   "#.#..",
+   "####.",
+   "G...*"
+  ],
+  "mode": "arrows",
+  "blocks": [
+   "up",
+   "down",
+   "left",
+   "right",
+   "repeat"
+  ],
+  "maxBlocks": 6,
+  "solution": [
+   {
+    "repeat": 4,
+    "do": [
+     "right"
+    ]
+   },
+   {
+    "repeat": 4,
+    "do": [
+     "down"
+    ]
+   },
+   {
+    "repeat": 4,
+    "do": [
+     "left"
+    ]
+   }
+  ],
+  "hint": "Three sides, three repeats: right, down, then left."
+ }
+]

@@ -1,0 +1,5203 @@
+[
+  {
+    "id": "s",
+    "grapheme": "s",
+    "upper": "S",
+    "type": "consonant",
+    "say": "sss",
+    "keyword": "sun",
+    "keywordEmoji": "☀️",
+    "tip": "Smile and let the air hiss out between your teeth like a snake: sss, sun.",
+    "words": [
+      {
+        "w": "sun",
+        "e": "☀️",
+        "pos": "start"
+      },
+      {
+        "w": "sit",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sat",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sip",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sad",
+        "e": "😢",
+        "pos": "start"
+      },
+      {
+        "w": "set",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "six",
+        "e": "6️⃣",
+        "pos": "start"
+      },
+      {
+        "w": "sock",
+        "e": "🧦",
+        "pos": "start"
+      },
+      {
+        "w": "send",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sand",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "soft",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sink",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sing",
+        "e": "🎤",
+        "pos": "start"
+      },
+      {
+        "w": "song",
+        "e": "🎵",
+        "pos": "start"
+      },
+      {
+        "w": "sea",
+        "e": "🌊",
+        "pos": "start"
+      },
+      {
+        "w": "seal",
+        "e": "🦭",
+        "pos": "start"
+      },
+      {
+        "w": "seed",
+        "e": "🌱",
+        "pos": "start"
+      },
+      {
+        "w": "see",
+        "e": "👀",
+        "pos": "start"
+      },
+      {
+        "w": "soap",
+        "e": "🧼",
+        "pos": "start"
+      },
+      {
+        "w": "soup",
+        "e": "🍲",
+        "pos": "start"
+      },
+      {
+        "w": "sofa",
+        "e": "🛋️",
+        "pos": "start"
+      },
+      {
+        "w": "salad",
+        "e": "🥗",
+        "pos": "start"
+      },
+      {
+        "w": "sail",
+        "e": "⛵",
+        "pos": "start"
+      },
+      {
+        "w": "saw",
+        "e": "🪚",
+        "pos": "start"
+      },
+      {
+        "w": "salt",
+        "e": "🧂",
+        "pos": "start"
+      },
+      {
+        "w": "seven",
+        "e": "7️⃣",
+        "pos": "start"
+      },
+      {
+        "w": "sunflower",
+        "e": "🌻",
+        "pos": "start"
+      },
+      {
+        "w": "sandwich",
+        "e": "🥪",
+        "pos": "start"
+      },
+      {
+        "w": "sandal",
+        "e": "🩴",
+        "pos": "start"
+      },
+      {
+        "w": "snake",
+        "e": "🐍",
+        "pos": "start"
+      },
+      {
+        "w": "snail",
+        "e": "🐌",
+        "pos": "start"
+      },
+      {
+        "w": "snow",
+        "e": "❄️",
+        "pos": "start"
+      },
+      {
+        "w": "snowman",
+        "e": "⛄",
+        "pos": "start"
+      },
+      {
+        "w": "star",
+        "e": "⭐",
+        "pos": "start"
+      },
+      {
+        "w": "stop",
+        "e": "🛑",
+        "pos": "start"
+      },
+      {
+        "w": "spoon",
+        "e": "🥄",
+        "pos": "start"
+      },
+      {
+        "w": "sled",
+        "e": "🛷",
+        "pos": "start"
+      },
+      {
+        "w": "smile",
+        "e": "😊",
+        "pos": "start"
+      },
+      {
+        "w": "swim",
+        "e": "🏊",
+        "pos": "start"
+      },
+      {
+        "w": "swing",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "skate",
+        "e": "⛸️",
+        "pos": "start"
+      },
+      {
+        "w": "ski",
+        "e": "🎿",
+        "pos": "start"
+      },
+      {
+        "w": "sky",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "slide",
+        "e": "🛝",
+        "pos": "start"
+      },
+      {
+        "w": "sleep",
+        "e": "😴",
+        "pos": "start"
+      },
+      {
+        "w": "spin",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "spot",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "step",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "stick",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "strawberry",
+        "e": "🍓",
+        "pos": "start"
+      },
+      {
+        "w": "nest",
+        "e": "🪺",
+        "pos": "middle"
+      },
+      {
+        "w": "vest",
+        "e": "🦺",
+        "pos": "middle"
+      },
+      {
+        "w": "desk",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mask",
+        "e": "🎭",
+        "pos": "middle"
+      },
+      {
+        "w": "fist",
+        "e": "✊",
+        "pos": "middle"
+      },
+      {
+        "w": "list",
+        "e": "📝",
+        "pos": "middle"
+      },
+      {
+        "w": "best",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "fast",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "last",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "rest",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "test",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "dust",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "ask",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "lost",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "basket",
+        "e": "🧺",
+        "pos": "middle"
+      },
+      {
+        "w": "castle",
+        "e": "🏰",
+        "pos": "middle"
+      },
+      {
+        "w": "pasta",
+        "e": "🍝",
+        "pos": "middle"
+      },
+      {
+        "w": "hamster",
+        "e": "🐹",
+        "pos": "middle"
+      },
+      {
+        "w": "lobster",
+        "e": "🦞",
+        "pos": "middle"
+      },
+      {
+        "w": "rooster",
+        "e": "🐓",
+        "pos": "middle"
+      },
+      {
+        "w": "dinosaur",
+        "e": "🦕",
+        "pos": "middle"
+      },
+      {
+        "w": "inside",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "outside",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "baseball",
+        "e": "⚾",
+        "pos": "middle"
+      },
+      {
+        "w": "grasshopper",
+        "e": "🦗",
+        "pos": "middle"
+      },
+      {
+        "w": "blossom",
+        "e": "🌸",
+        "pos": "middle"
+      },
+      {
+        "w": "bus",
+        "e": "🚌",
+        "pos": "end"
+      },
+      {
+        "w": "yes",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "gas",
+        "e": "⛽",
+        "pos": "end"
+      },
+      {
+        "w": "kiss",
+        "e": "😘",
+        "pos": "end"
+      },
+      {
+        "w": "mess",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "moss",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "class",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "glass",
+        "e": "🥛",
+        "pos": "end"
+      },
+      {
+        "w": "grass",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "dress",
+        "e": "👗",
+        "pos": "end"
+      },
+      {
+        "w": "chess",
+        "e": "♟️",
+        "pos": "end"
+      },
+      {
+        "w": "us",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "mouse",
+        "e": "🐭",
+        "pos": "end"
+      },
+      {
+        "w": "house",
+        "e": "🏠",
+        "pos": "end"
+      },
+      {
+        "w": "horse",
+        "e": "🐴",
+        "pos": "end"
+      },
+      {
+        "w": "goose",
+        "e": "🪿",
+        "pos": "end"
+      },
+      {
+        "w": "moose",
+        "e": "🫎",
+        "pos": "end"
+      },
+      {
+        "w": "octopus",
+        "e": "🐙",
+        "pos": "end"
+      },
+      {
+        "w": "cactus",
+        "e": "🌵",
+        "pos": "end"
+      },
+      {
+        "w": "circus",
+        "e": "🎪",
+        "pos": "end"
+      },
+      {
+        "w": "walrus",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "purse",
+        "e": "👛",
+        "pos": "end"
+      },
+      {
+        "w": "nurse",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "lips",
+        "e": "👄",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "t",
+    "grapheme": "t",
+    "upper": "T",
+    "type": "consonant",
+    "say": "tuh",
+    "keyword": "tent",
+    "keywordEmoji": "⛺",
+    "tip": "Tap the tip of your tongue behind your top teeth and let a little puff of air pop out: t, tent.",
+    "words": [
+      {
+        "w": "top",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tap",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "ten",
+        "e": "🔟",
+        "pos": "start"
+      },
+      {
+        "w": "tent",
+        "e": "⛺",
+        "pos": "start"
+      },
+      {
+        "w": "tub",
+        "e": "🛁",
+        "pos": "start"
+      },
+      {
+        "w": "tug",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tip",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tin",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tag",
+        "e": "🏷️",
+        "pos": "start"
+      },
+      {
+        "w": "toe",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tie",
+        "e": "👔",
+        "pos": "start"
+      },
+      {
+        "w": "toy",
+        "e": "🧸",
+        "pos": "start"
+      },
+      {
+        "w": "tree",
+        "e": "🌳",
+        "pos": "start"
+      },
+      {
+        "w": "train",
+        "e": "🚂",
+        "pos": "start"
+      },
+      {
+        "w": "truck",
+        "e": "🚚",
+        "pos": "start"
+      },
+      {
+        "w": "turtle",
+        "e": "🐢",
+        "pos": "start"
+      },
+      {
+        "w": "tiger",
+        "e": "🐯",
+        "pos": "start"
+      },
+      {
+        "w": "tomato",
+        "e": "🍅",
+        "pos": "start"
+      },
+      {
+        "w": "table",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "taco",
+        "e": "🌮",
+        "pos": "start"
+      },
+      {
+        "w": "tail",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tea",
+        "e": "🍵",
+        "pos": "start"
+      },
+      {
+        "w": "tooth",
+        "e": "🦷",
+        "pos": "start"
+      },
+      {
+        "w": "teeth",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "toast",
+        "e": "🍞",
+        "pos": "start"
+      },
+      {
+        "w": "toothbrush",
+        "e": "🪥",
+        "pos": "start"
+      },
+      {
+        "w": "towel",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "town",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tractor",
+        "e": "🚜",
+        "pos": "start"
+      },
+      {
+        "w": "trumpet",
+        "e": "🎺",
+        "pos": "start"
+      },
+      {
+        "w": "turkey",
+        "e": "🦃",
+        "pos": "start"
+      },
+      {
+        "w": "taxi",
+        "e": "🚕",
+        "pos": "start"
+      },
+      {
+        "w": "tiny",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tummy",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "two",
+        "e": "2️⃣",
+        "pos": "start"
+      },
+      {
+        "w": "tank",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tall",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "talk",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tickle",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "tulip",
+        "e": "🌷",
+        "pos": "start"
+      },
+      {
+        "w": "star",
+        "e": "⭐",
+        "pos": "middle"
+      },
+      {
+        "w": "stop",
+        "e": "🛑",
+        "pos": "middle"
+      },
+      {
+        "w": "step",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stick",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stamp",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stem",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "string",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stripe",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "steam",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stone",
+        "e": "🪨",
+        "pos": "middle"
+      },
+      {
+        "w": "stove",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stairs",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sister",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "toaster",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "rooster",
+        "e": "🐓",
+        "pos": "middle"
+      },
+      {
+        "w": "hamster",
+        "e": "🐹",
+        "pos": "middle"
+      },
+      {
+        "w": "lobster",
+        "e": "🦞",
+        "pos": "middle"
+      },
+      {
+        "w": "pasta",
+        "e": "🍝",
+        "pos": "middle"
+      },
+      {
+        "w": "guitar",
+        "e": "🎸",
+        "pos": "middle"
+      },
+      {
+        "w": "hotel",
+        "e": "🏨",
+        "pos": "middle"
+      },
+      {
+        "w": "octopus",
+        "e": "🐙",
+        "pos": "middle"
+      },
+      {
+        "w": "astronaut",
+        "e": "🧑‍🚀",
+        "pos": "middle"
+      },
+      {
+        "w": "ants",
+        "e": "🐜",
+        "pos": "middle"
+      },
+      {
+        "w": "pants",
+        "e": "👖",
+        "pos": "middle"
+      },
+      {
+        "w": "potato",
+        "e": "🥔",
+        "pos": "middle"
+      },
+      {
+        "w": "cat",
+        "e": "🐈",
+        "pos": "end"
+      },
+      {
+        "w": "hat",
+        "e": "👒",
+        "pos": "end"
+      },
+      {
+        "w": "bat",
+        "e": "🦇",
+        "pos": "end"
+      },
+      {
+        "w": "mat",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "hot",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "pot",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "dot",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "net",
+        "e": "🥅",
+        "pos": "end"
+      },
+      {
+        "w": "pet",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wet",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "jet",
+        "e": "✈️",
+        "pos": "end"
+      },
+      {
+        "w": "vet",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sit",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "nut",
+        "e": "🥜",
+        "pos": "end"
+      },
+      {
+        "w": "hut",
+        "e": "🛖",
+        "pos": "end"
+      },
+      {
+        "w": "cut",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "boat",
+        "e": "⛵",
+        "pos": "end"
+      },
+      {
+        "w": "goat",
+        "e": "🐐",
+        "pos": "end"
+      },
+      {
+        "w": "coat",
+        "e": "🧥",
+        "pos": "end"
+      },
+      {
+        "w": "kite",
+        "e": "🪁",
+        "pos": "end"
+      },
+      {
+        "w": "gate",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "plate",
+        "e": "🍽️",
+        "pos": "end"
+      },
+      {
+        "w": "eight",
+        "e": "8️⃣",
+        "pos": "end"
+      },
+      {
+        "w": "feet",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "carrot",
+        "e": "🥕",
+        "pos": "end"
+      },
+      {
+        "w": "rabbit",
+        "e": "🐇",
+        "pos": "end"
+      },
+      {
+        "w": "robot",
+        "e": "🤖",
+        "pos": "end"
+      },
+      {
+        "w": "basket",
+        "e": "🧺",
+        "pos": "end"
+      },
+      {
+        "w": "rocket",
+        "e": "🚀",
+        "pos": "end"
+      },
+      {
+        "w": "bucket",
+        "e": "🪣",
+        "pos": "end"
+      },
+      {
+        "w": "boot",
+        "e": "👢",
+        "pos": "end"
+      },
+      {
+        "w": "light",
+        "e": "💡",
+        "pos": "end"
+      },
+      {
+        "w": "night",
+        "e": "🌃",
+        "pos": "end"
+      },
+      {
+        "w": "heart",
+        "e": "❤️",
+        "pos": "end"
+      },
+      {
+        "w": "foot",
+        "e": "🦶",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "u",
+    "grapheme": "u",
+    "upper": "U",
+    "type": "short-vowel",
+    "say": "uh",
+    "keyword": "umbrella",
+    "keywordEmoji": "☂️",
+    "tip": "Open your mouth a little, keep it relaxed and say a short uh, like a surprised grunt: u, umbrella.",
+    "words": [
+      {
+        "w": "up",
+        "e": "⬆️",
+        "pos": "start"
+      },
+      {
+        "w": "us",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "umbrella",
+        "e": "☂️",
+        "pos": "start"
+      },
+      {
+        "w": "uncle",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "under",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "unzip",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "unlock",
+        "e": "🔓",
+        "pos": "start"
+      },
+      {
+        "w": "unpack",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "upstairs",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "upset",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "until",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "unhappy",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "umpire",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "underwear",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "undo",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "untie",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "unfold",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "bug",
+        "e": "🐛",
+        "pos": "middle"
+      },
+      {
+        "w": "bun",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bus",
+        "e": "🚌",
+        "pos": "middle"
+      },
+      {
+        "w": "but",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cub",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cup",
+        "e": "🥤",
+        "pos": "middle"
+      },
+      {
+        "w": "cut",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "duck",
+        "e": "🦆",
+        "pos": "middle"
+      },
+      {
+        "w": "dug",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "drum",
+        "e": "🥁",
+        "pos": "middle"
+      },
+      {
+        "w": "fun",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "fuzz",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "gum",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hug",
+        "e": "🫂",
+        "pos": "middle"
+      },
+      {
+        "w": "hut",
+        "e": "🛖",
+        "pos": "middle"
+      },
+      {
+        "w": "hum",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "jug",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "jump",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "luck",
+        "e": "🍀",
+        "pos": "middle"
+      },
+      {
+        "w": "lump",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mud",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mug",
+        "e": "☕",
+        "pos": "middle"
+      },
+      {
+        "w": "nut",
+        "e": "🥜",
+        "pos": "middle"
+      },
+      {
+        "w": "pup",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "pug",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "puff",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "pump",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "plum",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "plug",
+        "e": "🔌",
+        "pos": "middle"
+      },
+      {
+        "w": "rug",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "run",
+        "e": "🏃",
+        "pos": "middle"
+      },
+      {
+        "w": "rub",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "rust",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sun",
+        "e": "☀️",
+        "pos": "middle"
+      },
+      {
+        "w": "sub",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "tub",
+        "e": "🛁",
+        "pos": "middle"
+      },
+      {
+        "w": "tug",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "truck",
+        "e": "🚚",
+        "pos": "middle"
+      },
+      {
+        "w": "trunk",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "yum",
+        "e": "😋",
+        "pos": "middle"
+      },
+      {
+        "w": "buzz",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bump",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bunch",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bucket",
+        "e": "🪣",
+        "pos": "middle"
+      },
+      {
+        "w": "button",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "butter",
+        "e": "🧈",
+        "pos": "middle"
+      },
+      {
+        "w": "bubble",
+        "e": "🫧",
+        "pos": "middle"
+      },
+      {
+        "w": "puppy",
+        "e": "🐶",
+        "pos": "middle"
+      },
+      {
+        "w": "dust",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hunt",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hush",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "lunch",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "much",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "must",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "just",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "muffin",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mushroom",
+        "e": "🍄",
+        "pos": "middle"
+      },
+      {
+        "w": "pumpkin",
+        "e": "🎃",
+        "pos": "middle"
+      },
+      {
+        "w": "puzzle",
+        "e": "🧩",
+        "pos": "middle"
+      },
+      {
+        "w": "summer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sunny",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stuck",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "shut",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "shrug",
+        "e": "🤷",
+        "pos": "middle"
+      },
+      {
+        "w": "skunk",
+        "e": "🦨",
+        "pos": "middle"
+      },
+      {
+        "w": "slug",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "thumb",
+        "e": "👍",
+        "pos": "middle"
+      },
+      {
+        "w": "tummy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "brush",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cupcake",
+        "e": "🧁",
+        "pos": "middle"
+      },
+      {
+        "w": "crumb",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "club",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "jungle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "lucky",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cuddle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "fudge",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "gulp",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hundred",
+        "e": "💯",
+        "pos": "middle"
+      },
+      {
+        "w": "bunny",
+        "e": "🐰",
+        "pos": "middle"
+      },
+      {
+        "w": "funny",
+        "e": "😂",
+        "pos": "middle"
+      },
+      {
+        "w": "trumpet",
+        "e": "🎺",
+        "pos": "middle"
+      },
+      {
+        "w": "stump",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "crust",
+        "e": "",
+        "pos": "middle"
+      }
+    ]
+  },
+  {
+    "id": "v",
+    "grapheme": "v",
+    "upper": "V",
+    "type": "consonant",
+    "say": "vvv",
+    "keyword": "van",
+    "keywordEmoji": "🚐",
+    "tip": "Gently rest your top teeth on your bottom lip and hum so your lip tickles: vvv, van.",
+    "words": [
+      {
+        "w": "van",
+        "e": "🚐",
+        "pos": "start"
+      },
+      {
+        "w": "vet",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "vest",
+        "e": "🦺",
+        "pos": "start"
+      },
+      {
+        "w": "vase",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "vine",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "very",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "vote",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "voice",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "visit",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "violin",
+        "e": "🎻",
+        "pos": "start"
+      },
+      {
+        "w": "volcano",
+        "e": "🌋",
+        "pos": "start"
+      },
+      {
+        "w": "video",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "valentine",
+        "e": "💌",
+        "pos": "start"
+      },
+      {
+        "w": "vacuum",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "valley",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "village",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "vanilla",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "velvet",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "volleyball",
+        "e": "🏐",
+        "pos": "start"
+      },
+      {
+        "w": "vitamin",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "vegetable",
+        "e": "🥦",
+        "pos": "start"
+      },
+      {
+        "w": "violet",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "vroom",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "seven",
+        "e": "7️⃣",
+        "pos": "middle"
+      },
+      {
+        "w": "oven",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "river",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "shovel",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "eleven",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "clever",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "never",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "over",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cover",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "movie",
+        "e": "🎬",
+        "pos": "middle"
+      },
+      {
+        "w": "gravy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "silver",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "beaver",
+        "e": "🦫",
+        "pos": "middle"
+      },
+      {
+        "w": "lava",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "diver",
+        "e": "🤿",
+        "pos": "middle"
+      },
+      {
+        "w": "driver",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "heavy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "oval",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "avocado",
+        "e": "🥑",
+        "pos": "middle"
+      },
+      {
+        "w": "television",
+        "e": "📺",
+        "pos": "middle"
+      },
+      {
+        "w": "envelope",
+        "e": "✉️",
+        "pos": "middle"
+      },
+      {
+        "w": "invite",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "harvest",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "given",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "five",
+        "e": "5️⃣",
+        "pos": "end"
+      },
+      {
+        "w": "have",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "give",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "love",
+        "e": "❤️",
+        "pos": "end"
+      },
+      {
+        "w": "live",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "dove",
+        "e": "🕊️",
+        "pos": "end"
+      },
+      {
+        "w": "glove",
+        "e": "🧤",
+        "pos": "end"
+      },
+      {
+        "w": "stove",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wave",
+        "e": "🌊",
+        "pos": "end"
+      },
+      {
+        "w": "cave",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "save",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "brave",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "olive",
+        "e": "🫒",
+        "pos": "end"
+      },
+      {
+        "w": "hive",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "drive",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "dive",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "move",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sleeve",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "twelve",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "above",
+        "e": "",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "w",
+    "grapheme": "w",
+    "upper": "W",
+    "type": "consonant",
+    "say": "wuh",
+    "keyword": "web",
+    "keywordEmoji": "🕸️",
+    "tip": "Make your lips small and round like you are about to blow a kiss, then open them: w, web.",
+    "words": [
+      {
+        "w": "web",
+        "e": "🕸️",
+        "pos": "start"
+      },
+      {
+        "w": "wet",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wig",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "win",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wax",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wag",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "well",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "west",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wind",
+        "e": "🌬️",
+        "pos": "start"
+      },
+      {
+        "w": "wink",
+        "e": "😉",
+        "pos": "start"
+      },
+      {
+        "w": "wish",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "with",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wall",
+        "e": "🧱",
+        "pos": "start"
+      },
+      {
+        "w": "walk",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "want",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wash",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "water",
+        "e": "💧",
+        "pos": "start"
+      },
+      {
+        "w": "watch",
+        "e": "⌚",
+        "pos": "start"
+      },
+      {
+        "w": "wave",
+        "e": "👋",
+        "pos": "start"
+      },
+      {
+        "w": "way",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "we",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "week",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wood",
+        "e": "🪵",
+        "pos": "start"
+      },
+      {
+        "w": "worm",
+        "e": "🪱",
+        "pos": "start"
+      },
+      {
+        "w": "word",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "work",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "world",
+        "e": "🌍",
+        "pos": "start"
+      },
+      {
+        "w": "warm",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wagon",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "waffle",
+        "e": "🧇",
+        "pos": "start"
+      },
+      {
+        "w": "walrus",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "watermelon",
+        "e": "🍉",
+        "pos": "start"
+      },
+      {
+        "w": "window",
+        "e": "🪟",
+        "pos": "start"
+      },
+      {
+        "w": "wing",
+        "e": "🪽",
+        "pos": "start"
+      },
+      {
+        "w": "wizard",
+        "e": "🧙",
+        "pos": "start"
+      },
+      {
+        "w": "woman",
+        "e": "👩",
+        "pos": "start"
+      },
+      {
+        "w": "wool",
+        "e": "🧶",
+        "pos": "start"
+      },
+      {
+        "w": "wipe",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wide",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wild",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wait",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wake",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wiggle",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wobble",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "wow",
+        "e": "😮",
+        "pos": "start"
+      },
+      {
+        "w": "weed",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "swim",
+        "e": "🏊",
+        "pos": "middle"
+      },
+      {
+        "w": "swing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sweet",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sweep",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "swan",
+        "e": "🦢",
+        "pos": "middle"
+      },
+      {
+        "w": "sweater",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "swamp",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "twin",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "twig",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "twelve",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "twinkle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "twenty",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "tweet",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sandwich",
+        "e": "🥪",
+        "pos": "middle"
+      },
+      {
+        "w": "away",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "awake",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "between",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "highway",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "seaweed",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "kiwi",
+        "e": "🥝",
+        "pos": "middle"
+      },
+      {
+        "w": "reward",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sidewalk",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cobweb",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "always",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "halfway",
+        "e": "",
+        "pos": "middle"
+      }
+    ]
+  },
+  {
+    "id": "x",
+    "grapheme": "x",
+    "upper": "X",
+    "type": "consonant",
+    "say": "ks",
+    "keyword": "box",
+    "keywordEmoji": "📦",
+    "tip": "Say a quick k and slide straight into a hissing s: ks, box.",
+    "words": [
+      {
+        "w": "taxi",
+        "e": "🚕",
+        "pos": "middle"
+      },
+      {
+        "w": "sixty",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sixteen",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mixer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mixing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "boxes",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "foxes",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "excited",
+        "e": "🤩",
+        "pos": "middle"
+      },
+      {
+        "w": "extra",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "explore",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "explain",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "oxen",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "saxophone",
+        "e": "🎷",
+        "pos": "middle"
+      },
+      {
+        "w": "galaxy",
+        "e": "🌌",
+        "pos": "middle"
+      },
+      {
+        "w": "tuxedo",
+        "e": "🤵",
+        "pos": "middle"
+      },
+      {
+        "w": "pixel",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "exercise",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "fixing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "waxy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "excellent",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "box",
+        "e": "📦",
+        "pos": "end"
+      },
+      {
+        "w": "fox",
+        "e": "🦊",
+        "pos": "end"
+      },
+      {
+        "w": "six",
+        "e": "6️⃣",
+        "pos": "end"
+      },
+      {
+        "w": "ox",
+        "e": "🐂",
+        "pos": "end"
+      },
+      {
+        "w": "mix",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "fix",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wax",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "axe",
+        "e": "🪓",
+        "pos": "end"
+      },
+      {
+        "w": "sax",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "relax",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "next",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "text",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "toolbox",
+        "e": "🧰",
+        "pos": "end"
+      },
+      {
+        "w": "mailbox",
+        "e": "📫",
+        "pos": "end"
+      },
+      {
+        "w": "lunchbox",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sandbox",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "flex",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "lynx",
+        "e": "",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "y",
+    "grapheme": "y",
+    "upper": "Y",
+    "type": "consonant",
+    "say": "yuh",
+    "keyword": "yo-yo",
+    "keywordEmoji": "🪀",
+    "tip": "Press the middle of your tongue up near the roof of your mouth, then let it slide down as you open: y, yo-yo.",
+    "words": [
+      {
+        "w": "yes",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yell",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yet",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yak",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yam",
+        "e": "🍠",
+        "pos": "start"
+      },
+      {
+        "w": "yum",
+        "e": "😋",
+        "pos": "start"
+      },
+      {
+        "w": "yo-yo",
+        "e": "🪀",
+        "pos": "start"
+      },
+      {
+        "w": "yard",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yarn",
+        "e": "🧶",
+        "pos": "start"
+      },
+      {
+        "w": "yawn",
+        "e": "🥱",
+        "pos": "start"
+      },
+      {
+        "w": "year",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yellow",
+        "e": "💛",
+        "pos": "start"
+      },
+      {
+        "w": "yolk",
+        "e": "🍳",
+        "pos": "start"
+      },
+      {
+        "w": "you",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "young",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "your",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yogurt",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yummy",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yuck",
+        "e": "🤢",
+        "pos": "start"
+      },
+      {
+        "w": "yelp",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yip",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yap",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yoga",
+        "e": "🧘",
+        "pos": "start"
+      },
+      {
+        "w": "yesterday",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yay",
+        "e": "🎉",
+        "pos": "start"
+      },
+      {
+        "w": "yodel",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yikes",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "yacht",
+        "e": "⛵",
+        "pos": "start"
+      },
+      {
+        "w": "kayak",
+        "e": "🛶",
+        "pos": "middle"
+      },
+      {
+        "w": "canyon",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "backyard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "barnyard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "farmyard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "schoolyard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "beyond",
+        "e": "",
+        "pos": "middle"
+      }
+    ]
+  },
+  {
+    "id": "z",
+    "grapheme": "z",
+    "upper": "Z",
+    "type": "consonant",
+    "say": "zzz",
+    "keyword": "zebra",
+    "keywordEmoji": "🦓",
+    "tip": "Put your teeth together and buzz like a bee: zzz, zebra.",
+    "words": [
+      {
+        "w": "zoo",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zip",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zap",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zigzag",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zero",
+        "e": "0️⃣",
+        "pos": "start"
+      },
+      {
+        "w": "zebra",
+        "e": "🦓",
+        "pos": "start"
+      },
+      {
+        "w": "zone",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zoom",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zipper",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zucchini",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zest",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zookeeper",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zipline",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "zany",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "lizard",
+        "e": "🦎",
+        "pos": "middle"
+      },
+      {
+        "w": "puzzle",
+        "e": "🧩",
+        "pos": "middle"
+      },
+      {
+        "w": "dizzy",
+        "e": "😵",
+        "pos": "middle"
+      },
+      {
+        "w": "fuzzy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "buzzer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "blizzard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "frozen",
+        "e": "🥶",
+        "pos": "middle"
+      },
+      {
+        "w": "dozen",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cozy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "lazy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sizzle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "drizzle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "freezer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "breezy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "wizard",
+        "e": "🧙",
+        "pos": "middle"
+      },
+      {
+        "w": "bulldozer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "gazelle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "magazine",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "amazing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sneezing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "nozzle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "kazoo",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "buzz",
+        "e": "🐝",
+        "pos": "end"
+      },
+      {
+        "w": "fizz",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "fuzz",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "jazz",
+        "e": "🎷",
+        "pos": "end"
+      },
+      {
+        "w": "quiz",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "prize",
+        "e": "🏆",
+        "pos": "end"
+      },
+      {
+        "w": "size",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "freeze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sneeze",
+        "e": "🤧",
+        "pos": "end"
+      },
+      {
+        "w": "breeze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "squeeze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "maze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "graze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "glaze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "snooze",
+        "e": "😴",
+        "pos": "end"
+      },
+      {
+        "w": "doze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "froze",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "bronze",
+        "e": "🥉",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "sh",
+    "grapheme": "sh",
+    "upper": "Sh",
+    "type": "digraph",
+    "say": "shh",
+    "keyword": "ship",
+    "keywordEmoji": "🚢",
+    "tip": "Push your lips forward into a round shape and blow out quietly, like telling a baby to hush: shh, ship.",
+    "words": [
+      {
+        "w": "ship",
+        "e": "🚢",
+        "pos": "start"
+      },
+      {
+        "w": "shop",
+        "e": "🛍️",
+        "pos": "start"
+      },
+      {
+        "w": "shed",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shell",
+        "e": "🐚",
+        "pos": "start"
+      },
+      {
+        "w": "shut",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shin",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shoe",
+        "e": "👟",
+        "pos": "start"
+      },
+      {
+        "w": "sheep",
+        "e": "🐑",
+        "pos": "start"
+      },
+      {
+        "w": "shark",
+        "e": "🦈",
+        "pos": "start"
+      },
+      {
+        "w": "shirt",
+        "e": "👕",
+        "pos": "start"
+      },
+      {
+        "w": "shorts",
+        "e": "🩳",
+        "pos": "start"
+      },
+      {
+        "w": "shower",
+        "e": "🚿",
+        "pos": "start"
+      },
+      {
+        "w": "shovel",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shadow",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shake",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shape",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "share",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sheet",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shelf",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shine",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shiny",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "short",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shout",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "show",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shy",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shrimp",
+        "e": "🦐",
+        "pos": "start"
+      },
+      {
+        "w": "shoulder",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shampoo",
+        "e": "🧴",
+        "pos": "start"
+      },
+      {
+        "w": "shack",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shiver",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shush",
+        "e": "🤫",
+        "pos": "start"
+      },
+      {
+        "w": "shamrock",
+        "e": "☘️",
+        "pos": "start"
+      },
+      {
+        "w": "sharp",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shoelace",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shook",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shrug",
+        "e": "🤷",
+        "pos": "start"
+      },
+      {
+        "w": "shopping",
+        "e": "🛒",
+        "pos": "start"
+      },
+      {
+        "w": "shuffle",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shift",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shield",
+        "e": "🛡️",
+        "pos": "start"
+      },
+      {
+        "w": "shoebox",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "sheepdog",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "shrink",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "fishing",
+        "e": "🎣",
+        "pos": "middle"
+      },
+      {
+        "w": "washing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cushion",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "mushroom",
+        "e": "🍄",
+        "pos": "middle"
+      },
+      {
+        "w": "sunshine",
+        "e": "🌞",
+        "pos": "middle"
+      },
+      {
+        "w": "seashell",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "dishes",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "wishes",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "brushing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "pushing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "fishbowl",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "milkshake",
+        "e": "🥤",
+        "pos": "middle"
+      },
+      {
+        "w": "eyelashes",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bookshelf",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "seashore",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "splashing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "marshmallow",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "flashlight",
+        "e": "🔦",
+        "pos": "middle"
+      },
+      {
+        "w": "cashew",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "trashcan",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "dishwasher",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "washcloth",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "washroom",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "ashore",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "fish",
+        "e": "🐟",
+        "pos": "end"
+      },
+      {
+        "w": "dish",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wish",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wash",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "rush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "push",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "bush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "brush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "mash",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "cash",
+        "e": "💵",
+        "pos": "end"
+      },
+      {
+        "w": "dash",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "splash",
+        "e": "💦",
+        "pos": "end"
+      },
+      {
+        "w": "trash",
+        "e": "🗑️",
+        "pos": "end"
+      },
+      {
+        "w": "flash",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "fresh",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "squash",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "hush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "mush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "blush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "radish",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "goldfish",
+        "e": "🐠",
+        "pos": "end"
+      },
+      {
+        "w": "jellyfish",
+        "e": "🪼",
+        "pos": "end"
+      },
+      {
+        "w": "starfish",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "catfish",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "toothbrush",
+        "e": "🪥",
+        "pos": "end"
+      },
+      {
+        "w": "paintbrush",
+        "e": "🖌️",
+        "pos": "end"
+      },
+      {
+        "w": "hairbrush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "leash",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "slush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "gush",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "finish",
+        "e": "🏁",
+        "pos": "end"
+      },
+      {
+        "w": "squish",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "swish",
+        "e": "",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "ch",
+    "grapheme": "ch",
+    "upper": "Ch",
+    "type": "digraph",
+    "say": "chuh",
+    "keyword": "chick",
+    "keywordEmoji": "🐤",
+    "tip": "Push your lips forward a little, press your tongue up, and let out a quick puff like a tiny sneeze: ch, chick.",
+    "words": [
+      {
+        "w": "chin",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chip",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chop",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chat",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "check",
+        "e": "✅",
+        "pos": "start"
+      },
+      {
+        "w": "chest",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chick",
+        "e": "🐤",
+        "pos": "start"
+      },
+      {
+        "w": "chicken",
+        "e": "🐔",
+        "pos": "start"
+      },
+      {
+        "w": "child",
+        "e": "🧒",
+        "pos": "start"
+      },
+      {
+        "w": "chair",
+        "e": "🪑",
+        "pos": "start"
+      },
+      {
+        "w": "chalk",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "cheese",
+        "e": "🧀",
+        "pos": "start"
+      },
+      {
+        "w": "cherry",
+        "e": "🍒",
+        "pos": "start"
+      },
+      {
+        "w": "chew",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chain",
+        "e": "⛓️",
+        "pos": "start"
+      },
+      {
+        "w": "chase",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "cheek",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "cheer",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "cheetah",
+        "e": "🐆",
+        "pos": "start"
+      },
+      {
+        "w": "chess",
+        "e": "♟️",
+        "pos": "start"
+      },
+      {
+        "w": "children",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chili",
+        "e": "🌶️",
+        "pos": "start"
+      },
+      {
+        "w": "chimney",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chimp",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chirp",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chocolate",
+        "e": "🍫",
+        "pos": "start"
+      },
+      {
+        "w": "choose",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chopsticks",
+        "e": "🥢",
+        "pos": "start"
+      },
+      {
+        "w": "chunk",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "church",
+        "e": "⛪",
+        "pos": "start"
+      },
+      {
+        "w": "chalkboard",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "cheddar",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chickpea",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chipmunk",
+        "e": "🐿️",
+        "pos": "start"
+      },
+      {
+        "w": "chuckle",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "champion",
+        "e": "🏆",
+        "pos": "start"
+      },
+      {
+        "w": "chore",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chomp",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "cheep",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "chime",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "kitchen",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "teacher",
+        "e": "🧑‍🏫",
+        "pos": "middle"
+      },
+      {
+        "w": "peaches",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "catcher",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "ketchup",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "beachball",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "inchworm",
+        "e": "🐛",
+        "pos": "middle"
+      },
+      {
+        "w": "sandwiches",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "branches",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "benches",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "watching",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "itchy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "nachos",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "marching",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hatching",
+        "e": "🐣",
+        "pos": "middle"
+      },
+      {
+        "w": "armchair",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "highchair",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "orchard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "scratching",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "lunchtime",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "reaching",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "stretching",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "much",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "such",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "rich",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "inch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "itch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "each",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "beach",
+        "e": "🏖️",
+        "pos": "end"
+      },
+      {
+        "w": "peach",
+        "e": "🍑",
+        "pos": "end"
+      },
+      {
+        "w": "teach",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "reach",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "lunch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "bunch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "munch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "crunch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "catch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "patch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "hatch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "watch",
+        "e": "⌚",
+        "pos": "end"
+      },
+      {
+        "w": "ditch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "stitch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "switch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sketch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "fetch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "stretch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "couch",
+        "e": "🛋️",
+        "pos": "end"
+      },
+      {
+        "w": "pouch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "ouch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "porch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "bench",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "branch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sandwich",
+        "e": "🥪",
+        "pos": "end"
+      },
+      {
+        "w": "ostrich",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "coach",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "speech",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "scratch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "which",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "ranch",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "finch",
+        "e": "",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "th",
+    "grapheme": "th",
+    "upper": "Th",
+    "type": "digraph",
+    "say": "thh",
+    "keyword": "thumb",
+    "keywordEmoji": "👍",
+    "tip": "Put the tip of your tongue gently between your teeth and blow air out: th, thumb.",
+    "words": [
+      {
+        "w": "thumb",
+        "e": "👍",
+        "pos": "start"
+      },
+      {
+        "w": "thin",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thick",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "think",
+        "e": "🤔",
+        "pos": "start"
+      },
+      {
+        "w": "thank",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thing",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "three",
+        "e": "3️⃣",
+        "pos": "start"
+      },
+      {
+        "w": "throw",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thread",
+        "e": "🧵",
+        "pos": "start"
+      },
+      {
+        "w": "thirsty",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thirty",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thirteen",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thorn",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thud",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thump",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "third",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thermometer",
+        "e": "🌡️",
+        "pos": "start"
+      },
+      {
+        "w": "thimble",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "throat",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "through",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "threw",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thankful",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thousand",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thanks",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thigh",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thaw",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thermos",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "thistle",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "this",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "that",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "the",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "then",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "them",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "they",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "there",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "these",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "those",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "than",
+        "e": "",
+        "pos": "start"
+      },
+      {
+        "w": "mother",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "father",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "brother",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "feather",
+        "e": "🪶",
+        "pos": "middle"
+      },
+      {
+        "w": "weather",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "leather",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "together",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "other",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bathtub",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "toothbrush",
+        "e": "🪥",
+        "pos": "middle"
+      },
+      {
+        "w": "toothpaste",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "birthday",
+        "e": "🎂",
+        "pos": "middle"
+      },
+      {
+        "w": "bathroom",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "clothing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "smoothie",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "without",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "nothing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "something",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "everything",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "earthworm",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "toothpick",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "grandfather",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "grandmother",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "gather",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "breathing",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "athlete",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "healthy",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bathtime",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "pathway",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "panther",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "bath",
+        "e": "🛁",
+        "pos": "end"
+      },
+      {
+        "w": "math",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "path",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "moth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "cloth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "both",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "with",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "teeth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "tooth",
+        "e": "🦷",
+        "pos": "end"
+      },
+      {
+        "w": "mouth",
+        "e": "👄",
+        "pos": "end"
+      },
+      {
+        "w": "north",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "south",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "earth",
+        "e": "🌍",
+        "pos": "end"
+      },
+      {
+        "w": "fourth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "fifth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sixth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "tenth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "seventh",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "month",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "booth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "broth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sloth",
+        "e": "🦥",
+        "pos": "end"
+      },
+      {
+        "w": "breath",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "smooth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wreath",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "truth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "length",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "health",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "ninth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "warmth",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "mammoth",
+        "e": "🦣",
+        "pos": "end"
+      },
+      {
+        "w": "underneath",
+        "e": "",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "ng",
+    "grapheme": "ng",
+    "upper": "Ng",
+    "type": "digraph",
+    "say": "ng",
+    "keyword": "ring",
+    "keywordEmoji": "💍",
+    "tip": "Lift the back of your tongue to the roof of your mouth and hum the sound through your nose: ng, ring.",
+    "words": [
+      {
+        "w": "finger",
+        "e": "☝️",
+        "pos": "middle"
+      },
+      {
+        "w": "jungle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hungry",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "longer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "singer",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hanger",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "kingdom",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "jingle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "single",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "tingle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "dangle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "springtime",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "rectangle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "triangle",
+        "e": "🔺",
+        "pos": "middle"
+      },
+      {
+        "w": "longest",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "strongest",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "ring",
+        "e": "💍",
+        "pos": "end"
+      },
+      {
+        "w": "king",
+        "e": "👑",
+        "pos": "end"
+      },
+      {
+        "w": "sing",
+        "e": "🎤",
+        "pos": "end"
+      },
+      {
+        "w": "wing",
+        "e": "🪽",
+        "pos": "end"
+      },
+      {
+        "w": "swing",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "thing",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "string",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "spring",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "bring",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "ding",
+        "e": "🔔",
+        "pos": "end"
+      },
+      {
+        "w": "long",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "song",
+        "e": "🎵",
+        "pos": "end"
+      },
+      {
+        "w": "strong",
+        "e": "💪",
+        "pos": "end"
+      },
+      {
+        "w": "gong",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "ping-pong",
+        "e": "🏓",
+        "pos": "end"
+      },
+      {
+        "w": "along",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "wrong",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "belong",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "hang",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sang",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "rang",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "clang",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "hung",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "rung",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sung",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "swung",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "young",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "tongue",
+        "e": "👅",
+        "pos": "end"
+      },
+      {
+        "w": "among",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "jumping",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "running",
+        "e": "🏃",
+        "pos": "end"
+      },
+      {
+        "w": "singing",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "playing",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "eating",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sleeping",
+        "e": "😴",
+        "pos": "end"
+      },
+      {
+        "w": "clapping",
+        "e": "👏",
+        "pos": "end"
+      },
+      {
+        "w": "painting",
+        "e": "🎨",
+        "pos": "end"
+      },
+      {
+        "w": "swimming",
+        "e": "🏊",
+        "pos": "end"
+      },
+      {
+        "w": "reading",
+        "e": "📖",
+        "pos": "end"
+      },
+      {
+        "w": "morning",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "ceiling",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "building",
+        "e": "🏢",
+        "pos": "end"
+      },
+      {
+        "w": "pudding",
+        "e": "🍮",
+        "pos": "end"
+      },
+      {
+        "w": "wedding",
+        "e": "💒",
+        "pos": "end"
+      },
+      {
+        "w": "earring",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "duckling",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "dumpling",
+        "e": "🥟",
+        "pos": "end"
+      }
+    ]
+  },
+  {
+    "id": "ck",
+    "grapheme": "ck",
+    "upper": "Ck",
+    "type": "digraph",
+    "say": "kuh",
+    "keyword": "duck",
+    "keywordEmoji": "🦆",
+    "tip": "Lift the back of your tongue and let a quick puff of air pop out, like a tiny cough: k, duck.",
+    "words": [
+      {
+        "w": "chicken",
+        "e": "🐔",
+        "pos": "middle"
+      },
+      {
+        "w": "pocket",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "rocket",
+        "e": "🚀",
+        "pos": "middle"
+      },
+      {
+        "w": "jacket",
+        "e": "🧥",
+        "pos": "middle"
+      },
+      {
+        "w": "bucket",
+        "e": "🪣",
+        "pos": "middle"
+      },
+      {
+        "w": "ticket",
+        "e": "🎟️",
+        "pos": "middle"
+      },
+      {
+        "w": "packet",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sticker",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "locket",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cracker",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "duckling",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "kicking",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "sticky",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "tickle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "pickle",
+        "e": "🥒",
+        "pos": "middle"
+      },
+      {
+        "w": "freckles",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "cricket",
+        "e": "🦗",
+        "pos": "middle"
+      },
+      {
+        "w": "chickpea",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "hockey",
+        "e": "🏒",
+        "pos": "middle"
+      },
+      {
+        "w": "lucky",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "buckle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "chuckle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "knuckle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "crackle",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "backyard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "blackboard",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "nickel",
+        "e": "🪙",
+        "pos": "middle"
+      },
+      {
+        "w": "racket",
+        "e": "🏸",
+        "pos": "middle"
+      },
+      {
+        "w": "rocking",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "kickball",
+        "e": "",
+        "pos": "middle"
+      },
+      {
+        "w": "duck",
+        "e": "🦆",
+        "pos": "end"
+      },
+      {
+        "w": "back",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "pack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "sack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "tack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "rack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "black",
+        "e": "⬛",
+        "pos": "end"
+      },
+      {
+        "w": "crack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "snack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "stack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "track",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "quack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "shack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "clock",
+        "e": "🕐",
+        "pos": "end"
+      },
+      {
+        "w": "sock",
+        "e": "🧦",
+        "pos": "end"
+      },
+      {
+        "w": "lock",
+        "e": "🔒",
+        "pos": "end"
+      },
+      {
+        "w": "rock",
+        "e": "🪨",
+        "pos": "end"
+      },
+      {
+        "w": "dock",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "block",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "knock",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "flock",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "deck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "neck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "peck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "check",
+        "e": "✅",
+        "pos": "end"
+      },
+      {
+        "w": "speck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "kick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "lick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "pick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "tick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "stick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "brick",
+        "e": "🧱",
+        "pos": "end"
+      },
+      {
+        "w": "chick",
+        "e": "🐤",
+        "pos": "end"
+      },
+      {
+        "w": "click",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "trick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "quick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "thick",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "luck",
+        "e": "🍀",
+        "pos": "end"
+      },
+      {
+        "w": "tuck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "truck",
+        "e": "🚚",
+        "pos": "end"
+      },
+      {
+        "w": "stuck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "cluck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "pluck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "puck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "yuck",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "peacock",
+        "e": "🦚",
+        "pos": "end"
+      },
+      {
+        "w": "haystack",
+        "e": "",
+        "pos": "end"
+      },
+      {
+        "w": "lipstick",
+        "e": "💄",
+        "pos": "end"
+      },
+      {
+        "w": "drumstick",
+        "e": "🍗",
+        "pos": "end"
+      },
+      {
+        "w": "joystick",
+        "e": "🕹️",
+        "pos": "end"
+      },
+      {
+        "w": "backpack",
+        "e": "🎒",
+        "pos": "end"
+      }
+    ]
+  }
+]

@@ -1,0 +1,608 @@
+[
+  {
+    "id": "sk-what-plants-need",
+    "grade": "k",
+    "title": "What Plants Need",
+    "emoji": "🪴",
+    "topic": "Living things",
+    "lesson": [
+      {"emoji": "🌱", "heading": "Plants are alive", "text": "Plants are living things. They grow and change, just like you. But plants cannot walk to get what they need."},
+      {"emoji": "💧", "heading": "Plants need water", "text": "Plants drink water through their roots. The roots are under the ground. Without water, a plant droops and dries up."},
+      {"emoji": "☀️", "heading": "Plants need light", "text": "Plants use sunlight to make their own food. That is why many plants grow toward a sunny window."},
+      {"emoji": "🌬️", "heading": "Plants need air", "text": "Plants need air, just like you do. They take in air through their leaves. Tiny holes on the leaves let air in."},
+      {"emoji": "🟫", "heading": "Most plants grow in soil", "text": "Soil holds the plant up. It also has good things that help the plant grow big and strong."}
+    ],
+    "facts": [
+      "Plants make their own food using sunlight, water and air.",
+      "A plant in a dark closet turns pale and weak.",
+      "Some trees can live for hundreds of years."
+    ],
+    "tryIt": {
+      "title": "Light or dark?",
+      "materials": ["2 small plants or bean sprouts in cups", "A sunny window", "A dark cupboard", "A small cup of water"],
+      "steps": [
+        "Put one plant by a sunny window.",
+        "Put the other plant in a dark cupboard.",
+        "With a grown-up, give both plants a little water every two days.",
+        "After one week, look at both plants. Which one looks green and healthy?"
+      ],
+      "whatHappens": "The plant by the window stays green and healthy. The plant in the dark turns pale and droopy, because plants need light."
+    },
+    "words": [
+      {"word": "roots", "meaning": "The parts of a plant under the ground that drink water."},
+      {"word": "leaves", "meaning": "The flat green parts of a plant that catch sunlight."},
+      {"word": "sunlight", "meaning": "Light that comes from the sun."},
+      {"word": "soil", "meaning": "The dirt that plants grow in."}
+    ],
+    "questions": [
+      {"q": "Which part of a plant drinks water?", "answer": "the roots", "wrong": ["the flower", "the bug", "the pot"], "why": "Plants drink water through <b>the roots</b> under the ground."},
+      {"q": "What do plants use to make their own food?", "answer": "☀️ sunlight", "wrong": ["🍕 pizza", "🍪 cookies", "🧸 toys"], "why": "Plants use <b>sunlight</b> to make their own food."},
+      {"q": "What happens to a plant with no water?", "answer": "it droops and dries", "wrong": ["it sings", "it grows legs", "it turns blue"], "why": "Without water, <b>it droops and dries</b> up."},
+      {"q": "How does air get into a plant?", "answer": "🍃 through its leaves", "wrong": ["🦶 through its feet", "👂 through its ears", "👄 through its mouth"], "why": "Air goes in <b>through its leaves</b>, which have tiny holes."},
+      {"q": "Are plants living things?", "answer": "✅ yes", "wrong": ["❌ no", "🤷 only on Monday", "🌙 only at night"], "why": "<b>Yes</b>, plants are living things that grow and change."},
+      {"q": "What do most plants grow in?", "answer": "🟫 soil", "wrong": ["🥛 milk", "🧊 ice cubes", "🪨 a pile of rocks"], "why": "Most plants grow in <b>soil</b>, which holds them up."}
+    ]
+  },
+  {
+    "id": "sk-seeds-grow",
+    "grade": "k",
+    "title": "From Seed to Plant",
+    "emoji": "🌻",
+    "topic": "Living things",
+    "lesson": [
+      {"emoji": "🌰", "heading": "A seed is a tiny start", "text": "Many plants begin as a seed. A seed has a baby plant tucked inside. It waits for the right time to grow."},
+      {"emoji": "💧", "heading": "Wake up, seed!", "text": "When a seed gets water and warmth, it starts to grow. A tiny root pushes down. A little shoot pushes up."},
+      {"emoji": "🌱", "heading": "A sprout appears", "text": "The shoot pokes out of the soil. Now we call it a sprout. It opens its first small leaves."},
+      {"emoji": "🌻", "heading": "The plant grows up", "text": "The sprout grows taller and gets more leaves. Some plants grow flowers. The flowers make new seeds."},
+      {"emoji": "🔁", "heading": "Round and round", "text": "New seeds can grow into new plants. This is called a life cycle. It goes round and round."}
+    ],
+    "facts": [
+      "A sunflower can grow taller than a grown-up.",
+      "Dandelion seeds have fluffy tops that fly on the wind.",
+      "A huge maple tree grows from a small seed with wings."
+    ],
+    "tryIt": {
+      "title": "Bean in a bag",
+      "materials": ["2 or 3 dry beans", "A paper towel", "A clear zip bag", "Tape", "A little water"],
+      "steps": [
+        "With a grown-up, make the paper towel damp with a little water.",
+        "Fold the paper towel and put it in the bag.",
+        "Put the beans in the bag, on top of the paper towel.",
+        "Close the bag and tape it to a sunny window.",
+        "Look every day for one week. Draw what you see."
+      ],
+      "whatHappens": "In a few days, a root comes out of each bean. Then a green shoot grows up toward the light."
+    },
+    "words": [
+      {"word": "seed", "meaning": "A tiny package with a baby plant inside."},
+      {"word": "sprout", "meaning": "A young plant that just came out of the seed."},
+      {"word": "life cycle", "meaning": "The way a living thing is born, grows and makes new ones."}
+    ],
+    "questions": [
+      {"q": "What is inside a seed?", "answer": "a baby plant", "wrong": ["a toy car", "a tiny fish", "a candy"], "why": "A seed has <b>a baby plant</b> tucked inside."},
+      {"q": "What does a seed need to start growing?", "answer": "💧 water and warmth", "wrong": ["🍦 ice cream", "📺 a TV show", "🧦 a sock"], "why": "A seed starts to grow when it gets <b>water and warmth</b>."},
+      {"q": "Which way does the root grow?", "answer": "⬇️ down", "wrong": ["⬆️ up to the sky", "➡️ out the door", "🔄 in circles"], "why": "The root pushes <b>down</b> into the soil."},
+      {"q": "What do we call a young plant that just came out of the soil?", "answer": "🌱 a sprout", "wrong": ["🐣 a chick", "🍎 an apple", "🪨 a pebble"], "why": "A young plant poking out of the soil is <b>a sprout</b>."},
+      {"q": "What do flowers make?", "answer": "🌰 new seeds", "wrong": ["🥚 eggs", "⚽ balls", "❄️ snow"], "why": "Flowers make <b>new seeds</b> that can grow into new plants."},
+      {"q": "What is it called when seeds grow into plants that make new seeds?", "answer": "a life cycle", "wrong": ["a bicycle", "a sandwich", "a rainbow"], "why": "It goes round and round, and that is called <b>a life cycle</b>."}
+    ]
+  },
+  {
+    "id": "sk-animal-babies",
+    "grade": "k",
+    "title": "Animals and Their Babies",
+    "emoji": "🐣",
+    "topic": "Living things",
+    "lesson": [
+      {"emoji": "🐄", "heading": "Babies grow up", "text": "All animals start as babies. A baby cow is called a calf. A baby bear is called a cub."},
+      {"emoji": "🐶", "heading": "Many babies look like their parents", "text": "A puppy looks like a small dog. A kitten looks like a small cat. They grow bigger every day."},
+      {"emoji": "🥚", "heading": "Some babies hatch from eggs", "text": "Birds, turtles and frogs come from eggs. A baby bird is called a chick. It pecks its way out of the shell."},
+      {"emoji": "🐸", "heading": "Some babies change a lot", "text": "A baby frog is called a tadpole. It has a tail and lives in water. Later it grows legs and becomes a frog."},
+      {"emoji": "🦌", "heading": "Parents take care", "text": "Many animal parents feed and protect their babies. A mother deer hides her fawn safely in the grass."}
+    ],
+    "facts": [
+      "A baby kangaroo, called a joey, is as small as a jellybean when it is born.",
+      "A baby giraffe is about as tall as a grown-up person when it is born.",
+      "A caterpillar turns into a butterfly."
+    ],
+    "tryIt": {
+      "title": "Baby and grown-up match",
+      "materials": ["Paper", "Crayons", "Animal pictures from a book or magazine"],
+      "steps": [
+        "Draw or find pictures of a cow, a dog, a cat, a frog and a bird.",
+        "Draw or find pictures of their babies: calf, puppy, kitten, tadpole, chick.",
+        "Mix up all the pictures.",
+        "Match each baby with its grown-up."
+      ],
+      "whatHappens": "Most babies look like small grown-ups. The tadpole looks very different from a frog, because it changes as it grows."
+    },
+    "words": [
+      {"word": "hatch", "meaning": "To come out of an egg."},
+      {"word": "tadpole", "meaning": "A baby frog that has a tail and lives in water."},
+      {"word": "cub", "meaning": "A baby bear, fox or lion."}
+    ],
+    "questions": [
+      {"q": "What is a baby cow called?", "answer": "🐄 a calf", "wrong": ["🐱 a kitten", "🐸 a tadpole", "🐥 a chick"], "why": "A baby cow is called <b>a calf</b>."},
+      {"q": "What is a baby bear called?", "answer": "🐻 a cub", "wrong": ["🐶 a puppy", "🐄 a calf", "🦌 a fawn"], "why": "A baby bear is called <b>a cub</b>."},
+      {"q": "What do baby birds hatch from?", "answer": "🥚 eggs", "wrong": ["🍎 apples", "🎁 boxes", "🧦 socks"], "why": "Baby birds hatch from <b>eggs</b>."},
+      {"q": "What is a baby frog called?", "answer": "🐸 a tadpole", "wrong": ["🐻 a cub", "🐱 a kitten", "🐄 a calf"], "why": "A baby frog is called <b>a tadpole</b>."},
+      {"q": "What does a puppy grow up to be?", "answer": "🐕 a dog", "wrong": ["🐈 a cat", "🐟 a fish", "🐦 a bird"], "why": "A puppy grows up to be <b>a dog</b>."},
+      {"q": "Where does a mother deer hide her fawn?", "answer": "🌾 in the grass", "wrong": ["🚗 in a car", "🛁 in a bathtub", "☁️ on a cloud"], "why": "A mother deer hides her fawn safely <b>in the grass</b>."}
+    ]
+  },
+  {
+    "id": "sk-five-senses",
+    "grade": "k",
+    "title": "My Five Senses",
+    "emoji": "👀",
+    "topic": "My body",
+    "lesson": [
+      {"emoji": "👀", "heading": "I see with my eyes", "text": "My eyes see colours, shapes and light. I can see a red maple leaf. I can see my friend wave."},
+      {"emoji": "👂", "heading": "I hear with my ears", "text": "My ears hear sounds. Some sounds are loud, like a drum. Some are soft, like a whisper."},
+      {"emoji": "👃", "heading": "I smell with my nose", "text": "My nose smells things. Fresh bread smells yummy. Smoke smells bad, so it warns me."},
+      {"emoji": "👅", "heading": "I taste with my tongue", "text": "My tongue tastes food. Lemons taste sour. Honey tastes sweet."},
+      {"emoji": "✋", "heading": "I feel with my skin", "text": "My skin feels touch. A kitten feels soft. Ice feels cold, and a rock feels hard."}
+    ],
+    "facts": [
+      "Dogs can smell much better than people can.",
+      "You blink many times every minute without even thinking.",
+      "Your nose helps you taste. Food tastes less when you have a stuffy nose."
+    ],
+    "tryIt": {
+      "title": "Mystery sock",
+      "materials": ["A clean sock", "Small safe things: a spoon, a cotton ball, a toy block, a pine cone"],
+      "steps": [
+        "A grown-up hides one thing in the sock.",
+        "Put your hand in the sock. Do not peek!",
+        "Feel it. Is it soft or hard? Smooth or bumpy?",
+        "Guess what it is, then pull it out and see."
+      ],
+      "whatHappens": "You can name things using only touch. Your skin tells you if something is soft, hard, smooth or bumpy."
+    },
+    "words": [
+      {"word": "senses", "meaning": "The ways your body learns about the world: see, hear, smell, taste and touch."},
+      {"word": "sour", "meaning": "A sharp taste, like a lemon."},
+      {"word": "texture", "meaning": "How something feels when you touch it, like bumpy or smooth."}
+    ],
+    "questions": [
+      {"q": "What do you hear with?", "answer": "👂 ears", "wrong": ["👃 nose", "👅 tongue", "🦶 feet"], "why": "You hear sounds with your <b>ears</b>."},
+      {"q": "What do you see with?", "answer": "👀 eyes", "wrong": ["👂 ears", "👃 nose", "✋ hands"], "why": "You see colours and shapes with your <b>eyes</b>."},
+      {"q": "What do you smell with?", "answer": "👃 nose", "wrong": ["👀 eyes", "👂 ears", "🦵 knees"], "why": "You smell things with your <b>nose</b>."},
+      {"q": "What does a lemon taste like?", "answer": "🍋 sour", "wrong": ["🍯 sweet like honey", "🧂 like a salty chip", "🍫 like chocolate"], "why": "Lemons taste <b>sour</b>."},
+      {"q": "How does a kitten feel when you touch it?", "answer": "soft", "wrong": ["sharp", "like ice", "hard like a rock"], "why": "A kitten feels <b>soft</b> on your skin."},
+      {"q": "How many senses do you have?", "answer": "5️⃣ five", "wrong": ["1️⃣ one", "2️⃣ two", "🔟 ten"], "why": "You have <b>five</b> senses: see, hear, smell, taste and touch."}
+    ]
+  },
+  {
+    "id": "sk-healthy-body",
+    "grade": "k",
+    "title": "A Healthy Body",
+    "emoji": "🧼",
+    "topic": "My body",
+    "lesson": [
+      {"emoji": "🥕", "heading": "Good food", "text": "Food gives your body energy to play and grow. Fruits and vegetables help keep you strong. Try a rainbow of colours!"},
+      {"emoji": "💧", "heading": "Drink water", "text": "Your body needs water every day. Drink water when you are thirsty, and after you run and play."},
+      {"emoji": "😴", "heading": "Sleep", "text": "Sleep helps your body rest and grow. Kids need lots of sleep every night."},
+      {"emoji": "🧼", "heading": "Wash your hands", "text": "Tiny germs can make us sick. Washing with soap and water takes germs away. Scrub while you sing the ABC song."},
+      {"emoji": "🏃", "heading": "Move your body", "text": "Running, jumping and dancing make your heart and muscles strong. Play outside every day if you can."}
+    ],
+    "facts": [
+      "Your heart is about the size of your fist.",
+      "Your body has more than 200 bones.",
+      "Germs are so small that you cannot see them with your eyes."
+    ],
+    "tryIt": {
+      "title": "Glitter germs",
+      "materials": ["A little hand lotion", "A pinch of glitter", "Soap", "Water at the sink"],
+      "steps": [
+        "Rub a little lotion on your hands.",
+        "Sprinkle on a pinch of glitter. Pretend it is germs.",
+        "With a grown-up, try to rinse it off with only water.",
+        "Now, with a grown-up, wash with soap and water while you sing the ABC song."
+      ],
+      "whatHappens": "Water alone leaves lots of glitter behind. Soap and scrubbing take it away, just like soap takes germs away."
+    },
+    "words": [
+      {"word": "germs", "meaning": "Tiny living things, too small to see, that can make you sick."},
+      {"word": "energy", "meaning": "The power your body needs to move, play and grow."},
+      {"word": "muscles", "meaning": "Parts of your body that help you move."}
+    ],
+    "questions": [
+      {"q": "What takes germs off your hands?", "answer": "🧼 soap and water", "wrong": ["🍫 chocolate", "🧦 a sock", "🎨 paint"], "why": "Washing with <b>soap and water</b> takes germs away."},
+      {"q": "What are germs?", "answer": "tiny things that can make us sick", "wrong": ["big friendly dogs", "a kind of cookie", "loud songs"], "why": "Germs are <b>tiny things that can make us sick</b>."},
+      {"q": "What helps your body rest and grow?", "answer": "😴 sleep", "wrong": ["📺 TV", "🍬 candy", "🎮 video games"], "why": "<b>Sleep</b> helps your body rest and grow."},
+      {"q": "What should you drink when you are thirsty?", "answer": "💧 water", "wrong": ["🧴 shampoo", "🎨 paint", "🛢️ oil"], "why": "Your body needs <b>water</b> every day."},
+      {"q": "What makes your heart and muscles strong?", "answer": "🏃 moving and playing", "wrong": ["🛋️ sitting all day", "🍭 eating candy", "😠 being grumpy"], "why": "<b>Moving and playing</b>, like running and dancing, make you strong."},
+      {"q": "What gives your body energy?", "answer": "🥕 food", "wrong": ["🪨 rocks", "🧱 bricks", "🪥 a toothbrush"], "why": "<b>Food</b> gives your body energy to play and grow."}
+    ]
+  },
+  {
+    "id": "sk-day-and-night",
+    "grade": "k",
+    "title": "Day and Night",
+    "emoji": "🌞",
+    "topic": "Earth and sky",
+    "lesson": [
+      {"emoji": "☀️", "heading": "The sun is a star", "text": "The sun is a star. It is very big and very hot. It gives us light and keeps us warm."},
+      {"emoji": "🌍", "heading": "The Earth spins", "text": "We live on the Earth. The Earth spins around and around, like a slow top. It takes one whole day to spin once."},
+      {"emoji": "🌞", "heading": "Daytime", "text": "When our side of the Earth faces the sun, it is day. The sky is bright."},
+      {"emoji": "🌙", "heading": "Nighttime", "text": "When our side turns away from the sun, it is night. The sky is dark. Now it is daytime on the other side of the Earth."},
+      {"emoji": "🌅", "heading": "Sunrise and sunset", "text": "In the morning, the sun seems to come up at sunrise. In the evening, it seems to go down at sunset."}
+    ],
+    "facts": [
+      "About one million Earths could fit inside the sun.",
+      "When it is night here, it is daytime for kids on the other side of the world.",
+      "Never look right at the sun. It can hurt your eyes."
+    ],
+    "tryIt": {
+      "title": "Flashlight Earth",
+      "materials": ["A flashlight", "A ball or orange", "A sticker", "A dark room"],
+      "steps": [
+        "Put a sticker on the ball. The sticker is you!",
+        "A grown-up holds the flashlight. It is the sun.",
+        "Turn the ball slowly, like the Earth spins.",
+        "Watch when the sticker is in the light and when it is in the dark."
+      ],
+      "whatHappens": "When the sticker faces the light, it is day for you. When the ball turns the sticker away, it is night."
+    },
+    "words": [
+      {"word": "spin", "meaning": "To turn around and around."},
+      {"word": "sunrise", "meaning": "When the sun seems to come up in the morning."},
+      {"word": "sunset", "meaning": "When the sun seems to go down in the evening."},
+      {"word": "star", "meaning": "A giant ball of hot, glowing gas. The sun is a star."}
+    ],
+    "questions": [
+      {"q": "What is the sun?", "answer": "⭐ a star", "wrong": ["🌍 a planet", "☁️ a cloud", "🎈 a balloon"], "why": "The sun is <b>a star</b>, very big and very hot."},
+      {"q": "What does the Earth do to make day and night?", "answer": "🔄 it spins", "wrong": ["🛑 it stops", "🦘 it jumps", "😴 it sleeps"], "why": "The Earth <b>spins</b>, so our side faces the sun and then turns away."},
+      {"q": "When our side of the Earth faces the sun, is it day or night?", "answer": "🌞 day", "wrong": ["🌙 night", "❄️ winter", "🌧️ rain"], "why": "When we face the sun, it is <b>day</b>."},
+      {"q": "When the sun seems to come up in the morning, what is it called?", "answer": "🌅 sunrise", "wrong": ["🌇 sunset", "🌙 midnight", "🌈 rainbow"], "why": "In the morning it is <b>sunrise</b>."},
+      {"q": "How long does it take the Earth to spin once?", "answer": "one day", "wrong": ["one minute", "one second", "one hundred years"], "why": "The Earth takes <b>one day</b> to spin once."},
+      {"q": "What does the sun give us?", "answer": "☀️ light and warmth", "wrong": ["🍕 pizza", "❄️ snow", "🧸 toys"], "why": "The sun gives us <b>light and warmth</b>."}
+    ]
+  },
+  {
+    "id": "sk-moon-and-stars",
+    "grade": "k",
+    "title": "The Moon and Stars",
+    "emoji": "🌙",
+    "topic": "Earth and sky",
+    "lesson": [
+      {"emoji": "🌕", "heading": "The moon", "text": "The moon is a big, round ball of rock in the sky. It goes around the Earth."},
+      {"emoji": "💡", "heading": "Moonlight is sunlight", "text": "The moon does not make its own light. The sun shines on it, and the moon bounces that light to us."},
+      {"emoji": "🌓", "heading": "The moon seems to change shape", "text": "Some nights the moon looks round, and some nights it looks like a thin smile. The moon is always round. We just see different sunny parts of it."},
+      {"emoji": "⭐", "heading": "Stars", "text": "Stars are giant, hot balls of light, like our sun. They look tiny because they are very, very far away."},
+      {"emoji": "🔭", "heading": "Looking up", "text": "You can see stars best on a clear, dark night. A telescope helps people see far-away things in the sky."}
+    ],
+    "facts": [
+      "Astronauts have walked on the moon.",
+      "Footprints on the moon stay for a very long time, because there is no wind there.",
+      "Sometimes you can see the moon in the daytime too."
+    ],
+    "tryIt": {
+      "title": "Moon watch",
+      "materials": ["Paper", "A pencil", "A window or a spot outside"],
+      "steps": [
+        "Fold a paper to make 7 boxes, one for each night of the week.",
+        "Each night, look at the moon with a grown-up, from a window or outside.",
+        "Draw the shape of the moon in one box.",
+        "At the end of the week, look at all your drawings."
+      ],
+      "whatHappens": "The moon looks a little different each night. It seems to grow bigger or smaller, but it is really always round."
+    },
+    "words": [
+      {"word": "moon", "meaning": "A big ball of rock that goes around the Earth."},
+      {"word": "astronaut", "meaning": "A person who travels into space."},
+      {"word": "telescope", "meaning": "A tool that helps you see things that are far away."}
+    ],
+    "questions": [
+      {"q": "What is the moon made of?", "answer": "🪨 rock", "wrong": ["🧀 cheese", "☁️ cloud", "🍦 ice cream"], "why": "The moon is a big, round ball of <b>rock</b>."},
+      {"q": "Where does moonlight come from?", "answer": "☀️ the sun", "wrong": ["💡 a lamp", "🔥 a campfire", "🔦 a flashlight"], "why": "The moon bounces light from <b>the sun</b> to us."},
+      {"q": "What does the moon go around?", "answer": "🌍 the Earth", "wrong": ["🏠 my house", "🌳 a tree", "🚗 a car"], "why": "The moon goes around <b>the Earth</b>."},
+      {"q": "Why do stars look so tiny?", "answer": "they are very far away", "wrong": ["they are bugs", "they are sleepy", "they are made of paper"], "why": "Stars look tiny because <b>they are very far away</b>."},
+      {"q": "What tool helps people see far-away things in the sky?", "answer": "🔭 a telescope", "wrong": ["🥄 a spoon", "🪥 a toothbrush", "🧤 a mitten"], "why": "<b>A telescope</b> helps people see far-away things."},
+      {"q": "Who has walked on the moon?", "answer": "👩‍🚀 astronauts", "wrong": ["🐄 cows", "🐟 fish", "🦖 dinosaurs"], "why": "<b>Astronauts</b> have walked on the moon."}
+    ]
+  },
+  {
+    "id": "sk-four-seasons",
+    "grade": "k",
+    "title": "The Four Seasons in Canada",
+    "emoji": "🍁",
+    "topic": "Weather and seasons",
+    "lesson": [
+      {"emoji": "🌷", "heading": "Spring", "text": "In spring, the snow melts and the days get warmer. Flowers pop up. Baby animals are born."},
+      {"emoji": "☀️", "heading": "Summer", "text": "Summer is the warmest season. The days are long and sunny. It is a great time to swim and play outside."},
+      {"emoji": "🍁", "heading": "Fall", "text": "In fall, the air gets cooler. Maple leaves turn red, orange and yellow, then fall down. Canada geese fly south in a V shape."},
+      {"emoji": "❄️", "heading": "Winter", "text": "Winter is the coldest season. Snow can cover the ground. Some animals, like bears, sleep a lot all winter."},
+      {"emoji": "🔁", "heading": "Round and round", "text": "The seasons come in order: spring, summer, fall, winter. Then spring comes again!"}
+    ],
+    "facts": [
+      "Maple syrup is made from the sap of maple trees in early spring.",
+      "Every snowflake has six points.",
+      "In summer, the sun can still be up when it is time for bed."
+    ],
+    "tryIt": {
+      "title": "Seasons tree",
+      "materials": ["Paper", "Crayons or markers", "Cotton balls", "Glue"],
+      "steps": [
+        "Fold a paper into 4 boxes.",
+        "Draw the same tree in each box.",
+        "Spring: add little green buds and flowers. Summer: add lots of green leaves.",
+        "Fall: add red, orange and yellow leaves. Winter: glue on cotton balls for snow."
+      ],
+      "whatHappens": "You can see how one tree changes through the year. The seasons change the tree, then start all over again."
+    },
+    "words": [
+      {"word": "season", "meaning": "One part of the year with its own kind of weather."},
+      {"word": "migrate", "meaning": "When animals travel far away to a warmer place, like geese in fall."},
+      {"word": "hibernate", "meaning": "To sleep or rest a lot through the cold winter."}
+    ],
+    "questions": [
+      {"q": "Which is the coldest season?", "answer": "❄️ winter", "wrong": ["☀️ summer", "🌷 spring", "🍁 fall"], "why": "<b>Winter</b> is the coldest season."},
+      {"q": "In which season do maple leaves turn red and orange?", "answer": "🍁 fall", "wrong": ["🌷 spring", "☀️ summer", "❄️ winter"], "why": "In <b>fall</b>, maple leaves turn red, orange and yellow."},
+      {"q": "Which is the warmest season?", "answer": "☀️ summer", "wrong": ["❄️ winter", "🍁 fall", "🌷 spring"], "why": "<b>Summer</b> is the warmest season."},
+      {"q": "What happens to snow in spring?", "answer": "💧 it melts", "wrong": ["📈 it gets deeper", "🟣 it turns purple", "🎵 it sings"], "why": "In spring, the snow <b>melts</b>."},
+      {"q": "What shape do Canada geese make when they fly south?", "answer": "a V", "wrong": ["a circle", "a square", "a heart"], "why": "Canada geese fly south in <b>a V</b> shape."},
+      {"q": "Which season comes after winter?", "answer": "🌷 spring", "wrong": ["☀️ summer", "🍁 fall", "❄️ winter again"], "why": "After winter comes <b>spring</b>."}
+    ]
+  },
+  {
+    "id": "sk-weather-and-clothes",
+    "grade": "k",
+    "title": "Weather and What to Wear",
+    "emoji": "🧣",
+    "topic": "Weather and seasons",
+    "lesson": [
+      {"emoji": "🌤️", "heading": "What is weather?", "text": "Weather is what the air is like outside today. It can be sunny, cloudy, rainy, windy or snowy."},
+      {"emoji": "🌧️", "heading": "Rainy days", "text": "On rainy days, wear a raincoat and rain boots. They keep you dry. Splash in puddles with a grown-up!"},
+      {"emoji": "❄️", "heading": "Snowy days", "text": "On cold, snowy days, wear a toque, mittens, a warm coat and snow pants. Warm boots keep your toes cozy."},
+      {"emoji": "😎", "heading": "Sunny, hot days", "text": "On hot, sunny days, wear a sun hat and light clothes. Sunscreen protects your skin. Drink lots of water."},
+      {"emoji": "🌡️", "heading": "Check the weather", "text": "A thermometer tells how hot or cold it is. Look outside or check the weather before you get dressed."}
+    ],
+    "facts": [
+      "Wind is moving air. You cannot see it, but you can see it move the leaves.",
+      "Clouds are made of tiny drops of water or bits of ice.",
+      "A toque is a warm knit hat. That is a Canadian word!"
+    ],
+    "tryIt": {
+      "title": "Weather chart",
+      "materials": ["Paper", "Crayons", "A window"],
+      "steps": [
+        "Make a chart with 5 boxes, one for each school day.",
+        "Each morning, look out the window. Is it sunny, cloudy, rainy, windy or snowy?",
+        "Draw the weather in the box.",
+        "Draw what you wore that day, too."
+      ],
+      "whatHappens": "The weather changes from day to day. You change your clothes to match the weather."
+    },
+    "words": [
+      {"word": "weather", "meaning": "What the air is like outside: hot, cold, wet, dry or windy."},
+      {"word": "thermometer", "meaning": "A tool that tells how hot or cold it is."},
+      {"word": "toque", "meaning": "A warm knit hat for cold days."}
+    ],
+    "questions": [
+      {"q": "What do you wear on your head on a cold, snowy day?", "answer": "a toque", "wrong": ["sunglasses", "a swimsuit", "flip-flops"], "why": "On cold, snowy days, wear <b>a toque</b> to keep your head warm."},
+      {"q": "What keeps you dry on a rainy day?", "answer": "🧥 a raincoat", "wrong": ["🩱 a swimsuit", "🧦 socks only", "👕 a T-shirt only"], "why": "<b>A raincoat</b> and rain boots keep you dry."},
+      {"q": "What protects your skin on a hot, sunny day?", "answer": "🧴 sunscreen", "wrong": ["🧈 butter", "🎨 paint", "🍯 honey"], "why": "<b>Sunscreen</b> protects your skin from the sun."},
+      {"q": "What tool tells how hot or cold it is?", "answer": "🌡️ a thermometer", "wrong": ["🔨 a hammer", "🥄 a spoon", "✏️ a pencil"], "why": "<b>A thermometer</b> tells how hot or cold it is."},
+      {"q": "What is wind?", "answer": "💨 moving air", "wrong": ["💧 water", "🍃 green leaves", "🔊 a loud noise"], "why": "Wind is <b>moving air</b>."},
+      {"q": "What do you wear on your hands when it snows?", "answer": "🧤 mittens", "wrong": ["🩴 flip-flops", "🕶️ sunglasses", "👙 a swimsuit"], "why": "<b>Mittens</b> keep your hands warm in the snow."}
+    ]
+  },
+  {
+    "id": "sk-water-rain-ice",
+    "grade": "k",
+    "title": "Water: Rain, Ice and Puddles",
+    "emoji": "💧",
+    "topic": "Weather and seasons",
+    "lesson": [
+      {"emoji": "🌧️", "heading": "Rain", "text": "Clouds are made of tiny drops of water. When the drops get big and heavy, they fall. That is rain!"},
+      {"emoji": "🧊", "heading": "Water can freeze", "text": "When water gets very cold, it freezes. It turns into hard ice. In winter, ponds can freeze."},
+      {"emoji": "☀️", "heading": "Ice can melt", "text": "When ice gets warm, it melts. It turns back into water. A snowman melts on a warm day."},
+      {"emoji": "🫧", "heading": "Where do puddles go?", "text": "After the rain, puddles slowly get smaller. The water turns into tiny bits that float up into the air. We cannot see them."},
+      {"emoji": "🔁", "heading": "Round and round", "text": "That water in the air can make new clouds. Then it rains again. Water goes round and round."}
+    ],
+    "facts": [
+      "Ice floats in water.",
+      "Snow is frozen water too.",
+      "The water you drink may once have been in a cloud."
+    ],
+    "tryIt": {
+      "title": "Puddle chase",
+      "materials": ["A cup of water", "Chalk", "A sunny sidewalk"],
+      "steps": [
+        "With a grown-up, go outside on a sunny day.",
+        "With your grown-up, pour the cup of water on the sidewalk to make a puddle.",
+        "Draw a chalk line around the puddle.",
+        "Come back every half hour. Draw a new line around it each time."
+      ],
+      "whatHappens": "The puddle gets smaller and smaller until it is gone. The sun warms the water and it goes up into the air."
+    },
+    "words": [
+      {"word": "freeze", "meaning": "To get so cold that water turns into ice."},
+      {"word": "melt", "meaning": "To get warm so ice turns back into water."},
+      {"word": "evaporate", "meaning": "When water turns into tiny bits that go up into the air."}
+    ],
+    "questions": [
+      {"q": "What are clouds made of?", "answer": "💧 tiny drops of water", "wrong": ["🍬 cotton candy", "🪶 feathers", "🧻 paper"], "why": "Clouds are made of <b>tiny drops of water</b>."},
+      {"q": "What does water turn into when it gets very cold?", "answer": "🧊 ice", "wrong": ["🔥 fire", "🧃 juice", "🪨 a rock"], "why": "Very cold water freezes into <b>ice</b>."},
+      {"q": "What happens to ice when it gets warm?", "answer": "💧 it melts", "wrong": ["❄️ it gets colder", "🌳 it grows", "🔊 it barks"], "why": "Warm ice <b>melts</b> back into water."},
+      {"q": "Where does the water in a puddle go?", "answer": "🌬️ into the air", "wrong": ["🐸 a frog drinks it all", "🧹 into a closet", "🌙 to the moon"], "why": "The water turns into tiny bits that go <b>into the air</b>."},
+      {"q": "What falls from clouds when the drops get heavy?", "answer": "🌧️ rain", "wrong": ["🍎 apples", "⭐ stars", "🧸 teddy bears"], "why": "Heavy drops fall from clouds as <b>rain</b>."},
+      {"q": "What can water in the air make?", "answer": "☁️ new clouds", "wrong": ["🪨 rocks", "🍞 bread", "🧸 teddy bears"], "why": "Water in the air can make <b>new clouds</b>."}
+    ]
+  },
+  {
+    "id": "sk-rocks-soil-worms",
+    "grade": "k",
+    "title": "Rocks, Soil and Worms",
+    "emoji": "🪱",
+    "topic": "Earth and sky",
+    "lesson": [
+      {"emoji": "🪨", "heading": "Rocks are everywhere", "text": "Rocks can be big or small. They can be smooth or rough, grey or pink. Tiny rocks are called pebbles."},
+      {"emoji": "🟫", "heading": "What is soil?", "text": "Soil is the dirt on the ground. It is made of tiny bits of rock and old leaves. Plants grow in soil."},
+      {"emoji": "🪱", "heading": "Wiggly worms", "text": "Earthworms live in the soil. They have no eyes, no legs and no bones. They wiggle to move."},
+      {"emoji": "🌱", "heading": "Worms are helpers", "text": "Worms dig tunnels. The tunnels let air and water into the soil. Worms also eat old leaves and make the soil rich."},
+      {"emoji": "🌧️", "heading": "Worms after rain", "text": "You often see worms on the sidewalk after rain. Be gentle and leave them be."}
+    ],
+    "facts": [
+      "Earthworms breathe through their skin.",
+      "Some rocks are older than the dinosaurs.",
+      "Sand is made of very tiny bits of rock."
+    ],
+    "tryIt": {
+      "title": "Rock sorting",
+      "materials": ["8 to 10 rocks of different kinds", "A magnifying glass if you have one", "Paper and crayons"],
+      "steps": [
+        "Collect rocks outside with a grown-up.",
+        "Look closely at each rock. Use a magnifying glass if you have one.",
+        "Sort them into groups: big and small, smooth and rough, light and dark.",
+        "Draw your favourite rock."
+      ],
+      "whatHappens": "Rocks are not all the same. You can sort them by size, colour and how they feel."
+    },
+    "words": [
+      {"word": "pebble", "meaning": "A small, smooth rock."},
+      {"word": "earthworm", "meaning": "A long, wiggly animal that lives in soil."},
+      {"word": "tunnel", "meaning": "A long hole under the ground."}
+    ],
+    "questions": [
+      {"q": "What do we call tiny rocks?", "answer": "pebbles", "wrong": ["puppies", "pancakes", "pillows"], "why": "Tiny rocks are called <b>pebbles</b>."},
+      {"q": "What is soil made of?", "answer": "🪨 tiny bits of rock and old leaves", "wrong": ["🍫 chocolate", "🧀 cheese", "🧸 toys"], "why": "Soil is made of <b>tiny bits of rock and old leaves</b>."},
+      {"q": "How many legs does an earthworm have?", "answer": "0️⃣ none", "wrong": ["2️⃣ two", "4️⃣ four", "🔟 ten"], "why": "Earthworms have <b>none</b>. They wiggle to move."},
+      {"q": "What do worm tunnels let into the soil?", "answer": "🌬️ air and water", "wrong": ["🚗 cars", "🔥 fire", "🎈 balloons"], "why": "Worm tunnels let <b>air and water</b> into the soil."},
+      {"q": "Where do earthworms live?", "answer": "🟫 in the soil", "wrong": ["🌳 in bird nests", "☁️ in the clouds", "🐟 in the ocean"], "why": "Earthworms live <b>in the soil</b>."},
+      {"q": "When do you often see worms on the sidewalk?", "answer": "🌧️ after rain", "wrong": ["❄️ in a snowstorm", "🎂 at birthday parties", "🌙 only on the moon"], "why": "You often see worms on the sidewalk <b>after rain</b>."}
+    ]
+  },
+  {
+    "id": "sk-what-things-are-made-of",
+    "grade": "k",
+    "title": "What Things Are Made Of",
+    "emoji": "🧱",
+    "topic": "Materials",
+    "lesson": [
+      {"emoji": "🔍", "heading": "Everything is made of something", "text": "The stuff a thing is made of is called its material. Wood, metal, plastic and fabric are materials."},
+      {"emoji": "🪵", "heading": "Wood", "text": "Wood comes from trees. It is strong and can be cut and shaped. Tables, blocks and pencils can be made of wood."},
+      {"emoji": "🥄", "heading": "Metal", "text": "Metal is hard and often shiny. Spoons, keys and coins are made of metal. Metal often feels cold."},
+      {"emoji": "🧃", "heading": "Plastic", "text": "Plastic is light and can be bendy or hard. Many toys and bottles are plastic. We can recycle a lot of plastic."},
+      {"emoji": "🧶", "heading": "Fabric", "text": "Fabric is soft and bends easily, like your shirt and your toque. Wool comes from sheep. Cotton comes from a plant."}
+    ],
+    "facts": [
+      "Glass is made from sand that gets very, very hot.",
+      "Paper is made from trees.",
+      "A magnet sticks to some metals, like a fridge door."
+    ],
+    "tryIt": {
+      "title": "Material hunt",
+      "materials": ["A bag or basket", "Paper with 4 boxes: wood, metal, plastic, fabric"],
+      "steps": [
+        "Walk around your home and find safe, small things.",
+        "Feel each one. Is it hard or soft? Shiny? Bendy?",
+        "Put each thing in the right box: wood, metal, plastic or fabric.",
+        "Count how many things are in each box."
+      ],
+      "whatHappens": "Things are made of different materials. You can tell by how they look and feel."
+    },
+    "words": [
+      {"word": "material", "meaning": "The stuff something is made of."},
+      {"word": "fabric", "meaning": "Soft cloth used to make clothes and blankets."},
+      {"word": "recycle", "meaning": "To use old things to make new things."}
+    ],
+    "questions": [
+      {"q": "Where does wood come from?", "answer": "🌳 trees", "wrong": ["🐄 cows", "☁️ clouds", "🐟 fish"], "why": "Wood comes from <b>trees</b>."},
+      {"q": "What is a spoon often made of?", "answer": "🥄 metal", "wrong": ["🧶 wool", "📄 paper", "🍞 bread"], "why": "Spoons are often made of <b>metal</b>, which is hard and shiny."},
+      {"q": "What material is soft and used for clothes?", "answer": "🧶 fabric", "wrong": ["🪨 rock", "🥄 metal", "🪟 glass"], "why": "<b>Fabric</b> is soft and is used for clothes."},
+      {"q": "Wool comes from which animal?", "answer": "🐑 sheep", "wrong": ["🐟 fish", "🐸 frog", "🐝 bee"], "why": "Wool comes from <b>sheep</b>."},
+      {"q": "What is a pencil often made of?", "answer": "🪵 wood", "wrong": ["🧊 ice", "🧀 cheese", "🧶 wool"], "why": "Pencils are often made of <b>wood</b>."},
+      {"q": "What is the stuff a thing is made of called?", "answer": "its material", "wrong": ["its colour", "its name", "its shadow"], "why": "The stuff a thing is made of is called <b>its material</b>."}
+    ]
+  },
+  {
+    "id": "sk-push-and-pull",
+    "grade": "k",
+    "title": "Push, Pull and Ramps",
+    "emoji": "🛝",
+    "topic": "Push and pull",
+    "lesson": [
+      {"emoji": "👐", "heading": "Push", "text": "A push moves something away from you. You push a swing. You push a door to open it."},
+      {"emoji": "🪢", "heading": "Pull", "text": "A pull moves something toward you. You pull a wagon. You pull a drawer to open it."},
+      {"emoji": "💪", "heading": "Big and small", "text": "A small push moves a ball a little. A big push moves it far and fast."},
+      {"emoji": "🛝", "heading": "Ramps", "text": "A ramp is a slope. Things roll and slide down a ramp. A slide at the park is a kind of ramp."},
+      {"emoji": "🚗", "heading": "Higher is faster", "text": "When a ramp is higher, a toy car rolls down faster. It goes farther, too."}
+    ],
+    "facts": [
+      "When you kick a ball, you are pushing it.",
+      "A magnet can pull some metal things without touching them.",
+      "Gravity pulls everything down toward the ground."
+    ],
+    "tryIt": {
+      "title": "Ramp race",
+      "materials": ["A flat board or big book", "A stack of books", "A toy car or ball", "Tape to mark the floor"],
+      "steps": [
+        "Lean the board on 1 book to make a low ramp.",
+        "Let the car roll down. Put tape where it stops.",
+        "Now lean the board on 3 books to make a high ramp.",
+        "Let the car roll down again. Put tape where it stops."
+      ],
+      "whatHappens": "The car goes faster and farther on the high ramp. A higher ramp gives a bigger push to get going."
+    },
+    "words": [
+      {"word": "push", "meaning": "To move something away from you."},
+      {"word": "pull", "meaning": "To move something toward you."},
+      {"word": "ramp", "meaning": "A slope that things can roll or slide down."},
+      {"word": "force", "meaning": "A push or a pull."}
+    ],
+    "questions": [
+      {"q": "Which moves something away from you?", "answer": "👐 a push", "wrong": ["🪢 a pull", "😴 a nap", "👀 a look"], "why": "<b>A push</b> moves something away from you."},
+      {"q": "Which moves something toward you?", "answer": "🪢 a pull", "wrong": ["👐 a push", "🎵 a song", "😴 a nap"], "why": "<b>A pull</b> moves something toward you."},
+      {"q": "What do you do to a wagon to bring it along?", "answer": "pull it", "wrong": ["sing to it", "hug it", "freeze it"], "why": "You <b>pull</b> a wagon to bring it along."},
+      {"q": "Which makes a ball go far and fast?", "answer": "💪 a big push", "wrong": ["🤏 a tiny tap", "🙈 no push at all", "👀 just looking at it"], "why": "<b>A big push</b> makes a ball go far and fast."},
+      {"q": "What is a slide at the park?", "answer": "🛝 a ramp", "wrong": ["🧲 a magnet", "🌳 a tree", "🌧️ a cloud"], "why": "A slide is a kind of <b>ramp</b>."},
+      {"q": "On which ramp does a toy car roll faster?", "answer": "⛰️ a higher ramp", "wrong": ["➖ a flat floor", "🧱 a wall", "🕳️ a hole"], "why": "A toy car rolls faster on <b>a higher ramp</b>."}
+    ]
+  },
+  {
+    "id": "sk-sink-or-float",
+    "grade": "k",
+    "title": "Sink or Float?",
+    "emoji": "🛶",
+    "topic": "Materials",
+    "lesson": [
+      {"emoji": "🛁", "heading": "Into the water", "text": "When you put something in water, it may sink or float. Sink means it goes down to the bottom. Float means it stays on top."},
+      {"emoji": "🪨", "heading": "Things that sink", "text": "A rock sinks. A metal key sinks. A coin sinks too."},
+      {"emoji": "🦆", "heading": "Things that float", "text": "A rubber duck floats. A leaf floats. Most wood floats too."},
+      {"emoji": "🛶", "heading": "Shape matters", "text": "A flat ball of clay sinks. But shape the same clay into a boat, and it can float!"},
+      {"emoji": "🤔", "heading": "Guess, then test", "text": "Scientists make a guess first. Then they test to find out. You can do that too!"}
+    ],
+    "facts": [
+      "Huge metal ships float because of their wide boat shape.",
+      "An apple floats, but a potato sinks.",
+      "Ice floats on top of a lake in winter."
+    ],
+    "tryIt": {
+      "title": "Sink or float test",
+      "materials": ["A tub or sink of water", "A rock", "A spoon", "A cork or plastic lid", "A leaf", "An apple", "Some play dough"],
+      "steps": [
+        "Fill the tub with water with a grown-up.",
+        "Hold up each thing. Guess: will it sink or float?",
+        "Gently put it in the water and watch, with a grown-up nearby.",
+        "Roll the play dough into a ball and test it. Then shape it into a boat and test it again."
+      ],
+      "whatHappens": "Some things sink and some float. The play dough ball sinks, but the boat shape can float."
+    },
+    "words": [
+      {"word": "sink", "meaning": "To go down to the bottom of the water."},
+      {"word": "float", "meaning": "To stay on top of the water."},
+      {"word": "test", "meaning": "To try something to find out what happens."}
+    ],
+    "questions": [
+      {"q": "What does a rock do in water?", "answer": "⬇️ it sinks", "wrong": ["⬆️ it floats", "🦅 it flies", "🎤 it sings"], "why": "A rock <b>sinks</b> to the bottom."},
+      {"q": "What does a rubber duck do in water?", "answer": "⬆️ it floats", "wrong": ["⬇️ it sinks", "💥 it pops", "🧊 it freezes"], "why": "A rubber duck <b>floats</b> on top."},
+      {"q": "What does float mean?", "answer": "stays on top", "wrong": ["goes to the bottom", "turns blue", "falls asleep"], "why": "Float means it <b>stays on top</b> of the water."},
+      {"q": "How can you make clay float?", "answer": "🛶 shape it into a boat", "wrong": ["⚪ roll it into a ball", "🖍️ colour it red", "📢 yell at it"], "why": "If you <b>shape it into a boat</b>, clay can float."},
+      {"q": "Does a metal key sink or float?", "answer": "⬇️ it sinks", "wrong": ["⬆️ it floats", "🦋 it flies away", "🌱 it grows"], "why": "A metal key <b>sinks</b>."},
+      {"q": "What do scientists do before they test?", "answer": "🤔 make a guess", "wrong": ["😴 take a nap", "🍪 eat a cookie", "🙈 close their eyes"], "why": "Scientists <b>make a guess</b> first, then test."}
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "learning-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CCAT and IB practice, letter sounds, and English and French vocabulary for kids. A static site built with Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check && vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check-content.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
+  }
+}
