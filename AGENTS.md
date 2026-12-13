@@ -8,7 +8,7 @@ Read [README.md](README.md) for the module list, code layout, content formats an
 
 - **Pushing `main` deploys.** Vercel redeploys production on every push to `origin/main` (`github.com/shashankg1991/kidsstudy`). Ask the owner before you commit or push.
 - **Pass the gate before you hand back.** `npm run build` must pass; it runs `scripts/check-content.mjs` first. For any change to UI or flow, also run the smoke test (below).
-- **Keep secrets out.** Only the Supabase anon key goes in the site, through `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (in `.env.local` or Vercel). The service_role key never enters the repo or the bundle. Keep the children's real names and details out of the repo; profiles are created in the browser.
+- **Keep secrets out.** Only the Supabase URL and anon key go in the site, through `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in `.env.production`. The service_role key and the database password stay in `.env.secrets.local`; they never enter the repo or the bundle. Keep the children's real names and details out of the repo; profiles are created in the browser.
 - **Be honest about outcomes.** CCAT-7 questions are secure, so every question here is original and is presented as such. No module claims to guarantee admission to any school or university.
 
 ## Invariants (break one and something fails quietly)
@@ -52,7 +52,14 @@ Low scores in the output are expected, because the test always taps the first ch
 - Supabase schema and sync code.
 
 **Open:**
-- **Supabase not yet connected.** The owner has to create the project, run `supabase/schema.sql` and set the two env vars in Vercel.
+- **Supabase is connected.**
+  - The project is `kidsstudy` (ref `wjlpmozilustuvfkdrla`, region ca-central-1), created on 2026-12-13.
+  - `supabase/schema.sql` is applied, and row-level security was checked: signed-out reads return nothing and inserts are refused.
+  - Where the keys live:
+    - `.env.production` (committed) holds the public URL and anon key for the Vercel build.
+    - `.env.local` (local only) holds the same two values for local runs.
+    - `.env.secrets.local` (local only) holds every key: service_role, database password and connection string.
+  - Still open: if the site moves off `*.vercel.app`, add its domain to Auth › URL Configuration. The Site URL is currently `http://localhost:5173`. Nobody has tested a real sign-in yet.
 - **Ottawa IB.** The IB roadmap in `src/ib/` is Toronto-centric. Ottawa IB schools are already in `content/yearplan/resources.json`.
 - **French science words.** Add French key words to each science unit, to match immersion school.
 - **Check the Vercel project settings after the first push.** The old project was static. It needs Framework "Vite" and output folder `dist`; `vercel.json` sets these unless the dashboard overrides them.
