@@ -62,23 +62,28 @@
     "words": [
       {
         "word": "Roots",
-        "meaning": "The parts of a plant that grow underground, hold it in place and take in water."
+        "meaning": "The parts of a plant that grow underground, hold it in place and take in water.",
+        "fr": "les racines"
       },
       {
         "word": "Stem",
-        "meaning": "The part that holds a plant up and carries water and food."
+        "meaning": "The part that holds a plant up and carries water and food.",
+        "fr": "la tige"
       },
       {
         "word": "Photosynthesis",
-        "meaning": "How green plants use sunlight, water and air to make their own food."
+        "meaning": "How green plants use sunlight, water and air to make their own food.",
+        "fr": "la photosynthèse"
       },
       {
         "word": "Oxygen",
-        "meaning": "A gas in the air that people and animals need to breathe."
+        "meaning": "A gas in the air that people and animals need to breathe.",
+        "fr": "l'oxygène"
       },
       {
         "word": "Seed",
-        "meaning": "A small part made by a plant that can grow into a new plant."
+        "meaning": "A small part made by a plant that can grow into a new plant.",
+        "fr": "la graine"
       }
     ],
     "questions": [
@@ -248,27 +253,33 @@
     "words": [
       {
         "word": "Life cycle",
-        "meaning": "The stages a living thing goes through as it grows and makes new living things."
+        "meaning": "The stages a living thing goes through as it grows and makes new living things.",
+        "fr": "le cycle de vie"
       },
       {
         "word": "Germination",
-        "meaning": "When a seed starts to grow into a new plant."
+        "meaning": "When a seed starts to grow into a new plant.",
+        "fr": "la germination"
       },
       {
         "word": "Seedling",
-        "meaning": "A young plant that has just come up from a seed."
+        "meaning": "A young plant that has just come up from a seed.",
+        "fr": "la plantule"
       },
       {
         "word": "Pollen",
-        "meaning": "A fine powder made by flowers that is needed to make seeds."
+        "meaning": "A fine powder made by flowers that is needed to make seeds.",
+        "fr": "le pollen"
       },
       {
         "word": "Pollination",
-        "meaning": "Moving pollen from one flower to another so seeds can form."
+        "meaning": "Moving pollen from one flower to another so seeds can form.",
+        "fr": "la pollinisation"
       },
       {
         "word": "Seed dispersal",
-        "meaning": "The ways seeds are spread to new places."
+        "meaning": "The ways seeds are spread to new places.",
+        "fr": "la dispersion des graines"
       }
     ],
     "questions": [
@@ -437,23 +448,28 @@
     "words": [
       {
         "word": "Sap",
-        "meaning": "The watery liquid that moves inside a plant or tree."
+        "meaning": "The watery liquid that moves inside a plant or tree.",
+        "fr": "la sève"
       },
       {
         "word": "Crop",
-        "meaning": "A plant grown by farmers for food or other uses."
+        "meaning": "A plant grown by farmers for food or other uses.",
+        "fr": "la culture"
       },
       {
         "word": "Three Sisters",
-        "meaning": "Corn, beans and squash grown together, a way of farming from Indigenous peoples."
+        "meaning": "Corn, beans and squash grown together, a way of farming from Indigenous peoples.",
+        "fr": "les Trois Sœurs"
       },
       {
         "word": "Habitat",
-        "meaning": "The natural home of a plant or animal."
+        "meaning": "The natural home of a plant or animal.",
+        "fr": "l'habitat"
       },
       {
         "word": "Sustainable",
-        "meaning": "Using things in a way that leaves enough for the future."
+        "meaning": "Using things in a way that leaves enough for the future.",
+        "fr": "durable"
       }
     ],
     "questions": [
@@ -623,23 +639,28 @@
     "words": [
       {
         "word": "Force",
-        "meaning": "A push or a pull."
+        "meaning": "A push or a pull.",
+        "fr": "la force"
       },
       {
         "word": "Motion",
-        "meaning": "Moving from one place to another."
+        "meaning": "Moving from one place to another.",
+        "fr": "le mouvement"
       },
       {
         "word": "Direction",
-        "meaning": "The way something is going, like left, right, up or down."
+        "meaning": "The way something is going, like left, right, up or down.",
+        "fr": "la direction"
       },
       {
         "word": "Balanced forces",
-        "meaning": "Forces that are equal and cancel out, so nothing changes."
+        "meaning": "Forces that are equal and cancel out, so nothing changes.",
+        "fr": "les forces équilibrées"
       },
       {
         "word": "Unbalanced forces",
-        "meaning": "Forces that are not equal, so something starts, stops or changes how it moves."
+        "meaning": "Forces that are not equal, so something starts, stops or changes how it moves.",
+        "fr": "les forces déséquilibrées"
       }
     ],
     "questions": [
@@ -810,27 +831,33 @@
     "words": [
       {
         "word": "Gravity",
-        "meaning": "A force that pulls objects toward the Earth."
+        "meaning": "A force that pulls objects toward the Earth.",
+        "fr": "la gravité"
       },
       {
         "word": "Friction",
-        "meaning": "A force that slows things down when two surfaces rub together."
+        "meaning": "A force that slows things down when two surfaces rub together.",
+        "fr": "le frottement"
       },
       {
         "word": "Magnet",
-        "meaning": "An object that pulls on iron and can push or pull other magnets."
+        "meaning": "An object that pulls on iron and can push or pull other magnets.",
+        "fr": "l'aimant"
       },
       {
         "word": "Attract",
-        "meaning": "To pull toward each other."
+        "meaning": "To pull toward each other.",
+        "fr": "attirer"
       },
       {
         "word": "Repel",
-        "meaning": "To push away from each other."
+        "meaning": "To push away from each other.",
+        "fr": "repousser"
       },
       {
         "word": "Non-contact force",
-        "meaning": "A force that can act without touching, like gravity."
+        "meaning": "A force that can act without touching, like gravity.",
+        "fr": "la force à distance"
       }
     ],
     "questions": [
@@ -998,27 +1025,33 @@
     "words": [
       {
         "word": "Structure",
-        "meaning": "Something built to support, hold or protect something."
+        "meaning": "Something built to support, hold or protect something.",
+        "fr": "la structure"
       },
       {
         "word": "Load",
-        "meaning": "The weight or force that a structure must hold."
+        "meaning": "The weight or force that a structure must hold.",
+        "fr": "la charge"
       },
       {
         "word": "Stable",
-        "meaning": "Steady and not likely to tip over."
+        "meaning": "Steady and not likely to tip over.",
+        "fr": "stable"
       },
       {
         "word": "Arch",
-        "meaning": "A curved structure that spreads a load to its sides."
+        "meaning": "A curved structure that spreads a load to its sides.",
+        "fr": "l'arche"
       },
       {
         "word": "Column",
-        "meaning": "A tall, upright support."
+        "meaning": "A tall, upright support.",
+        "fr": "la colonne"
       },
       {
         "word": "Material",
-        "meaning": "What something is made of, like wood, steel or plastic."
+        "meaning": "What something is made of, like wood, steel or plastic.",
+        "fr": "le matériau"
       }
     ],
     "questions": [
@@ -1187,23 +1220,28 @@
     "words": [
       {
         "word": "Compression",
-        "meaning": "A squeezing or pushing-together force."
+        "meaning": "A squeezing or pushing-together force.",
+        "fr": "la compression"
       },
       {
         "word": "Tension",
-        "meaning": "A stretching or pulling-apart force."
+        "meaning": "A stretching or pulling-apart force.",
+        "fr": "la tension"
       },
       {
         "word": "Beam",
-        "meaning": "A long, strong piece that goes across a space."
+        "meaning": "A long, strong piece that goes across a space.",
+        "fr": "la poutre"
       },
       {
         "word": "Suspension bridge",
-        "meaning": "A bridge whose road hangs from cables held by towers."
+        "meaning": "A bridge whose road hangs from cables held by towers.",
+        "fr": "le pont suspendu"
       },
       {
         "word": "Foundation",
-        "meaning": "The solid base under a building that holds it steady."
+        "meaning": "The solid base under a building that holds it steady.",
+        "fr": "les fondations"
       }
     ],
     "questions": [
@@ -1372,27 +1410,33 @@
     "words": [
       {
         "word": "Soil",
-        "meaning": "A mixture of rock bits, humus, water and air that covers much of the land."
+        "meaning": "A mixture of rock bits, humus, water and air that covers much of the land.",
+        "fr": "le sol"
       },
       {
         "word": "Humus",
-        "meaning": "The dark part of soil made from rotted plants and animals."
+        "meaning": "The dark part of soil made from rotted plants and animals.",
+        "fr": "l'humus"
       },
       {
         "word": "Clay",
-        "meaning": "Soil with very tiny, sticky bits that holds a lot of water."
+        "meaning": "Soil with very tiny, sticky bits that holds a lot of water.",
+        "fr": "l'argile"
       },
       {
         "word": "Sand",
-        "meaning": "Soil with big, gritty bits that lets water drain quickly."
+        "meaning": "Soil with big, gritty bits that lets water drain quickly.",
+        "fr": "le sable"
       },
       {
         "word": "Loam",
-        "meaning": "A rich mix of sand, silt, clay and humus that is good for growing."
+        "meaning": "A rich mix of sand, silt, clay and humus that is good for growing.",
+        "fr": "la terre franche"
       },
       {
         "word": "Bedrock",
-        "meaning": "The solid rock found deep under the soil."
+        "meaning": "The solid rock found deep under the soil.",
+        "fr": "la roche-mère"
       }
     ],
     "questions": [
@@ -1562,23 +1606,28 @@
     "words": [
       {
         "word": "Decomposer",
-        "meaning": "A living thing that breaks down dead plants and animals."
+        "meaning": "A living thing that breaks down dead plants and animals.",
+        "fr": "le décomposeur"
       },
       {
         "word": "Compost",
-        "meaning": "Rich soil made when food scraps and leaves break down."
+        "meaning": "Rich soil made when food scraps and leaves break down.",
+        "fr": "le compost"
       },
       {
         "word": "Erosion",
-        "meaning": "When wind or water carries soil or rock away."
+        "meaning": "When wind or water carries soil or rock away.",
+        "fr": "l'érosion"
       },
       {
         "word": "Castings",
-        "meaning": "Worm droppings that are full of food for plants."
+        "meaning": "Worm droppings that are full of food for plants.",
+        "fr": "les turricules"
       },
       {
         "word": "Fungi",
-        "meaning": "Living things like mushrooms and moulds that help break down dead material."
+        "meaning": "Living things like mushrooms and moulds that help break down dead material.",
+        "fr": "les champignons"
       }
     ],
     "questions": [
@@ -1747,23 +1796,28 @@
     "words": [
       {
         "word": "Star",
-        "meaning": "A huge ball of hot, glowing gas in space, like our Sun."
+        "meaning": "A huge ball of hot, glowing gas in space, like our Sun.",
+        "fr": "l'étoile"
       },
       {
         "word": "Planet",
-        "meaning": "A large, round object that travels around a star."
+        "meaning": "A large, round object that travels around a star.",
+        "fr": "la planète"
       },
       {
         "word": "Orbit",
-        "meaning": "The path an object takes around another object in space."
+        "meaning": "The path an object takes around another object in space.",
+        "fr": "l'orbite"
       },
       {
         "word": "Solar system",
-        "meaning": "The Sun and everything that travels around it."
+        "meaning": "The Sun and everything that travels around it.",
+        "fr": "le système solaire"
       },
       {
         "word": "Rotate",
-        "meaning": "To spin around like a top."
+        "meaning": "To spin around like a top.",
+        "fr": "tourner sur soi-même"
       }
     ],
     "questions": [
@@ -1933,23 +1987,28 @@
     "words": [
       {
         "word": "Moon",
-        "meaning": "A natural object that travels around a planet."
+        "meaning": "A natural object that travels around a planet.",
+        "fr": "la Lune"
       },
       {
         "word": "Phases",
-        "meaning": "The different shapes the Moon seems to have as we see more or less of its lit side."
+        "meaning": "The different shapes the Moon seems to have as we see more or less of its lit side.",
+        "fr": "les phases"
       },
       {
         "word": "Crater",
-        "meaning": "A round hole made when a space rock crashes into a surface."
+        "meaning": "A round hole made when a space rock crashes into a surface.",
+        "fr": "le cratère"
       },
       {
         "word": "Astronaut",
-        "meaning": "A person trained to travel and work in space."
+        "meaning": "A person trained to travel and work in space.",
+        "fr": "l'astronaute"
       },
       {
         "word": "Canadarm",
-        "meaning": "A robotic arm built in Canada to work in space."
+        "meaning": "A robotic arm built in Canada to work in space.",
+        "fr": "le Canadarm (bras canadien)"
       }
     ],
     "questions": [
@@ -2116,23 +2175,28 @@
     "words": [
       {
         "word": "Skeleton",
-        "meaning": "The frame of bones that holds up and protects your body."
+        "meaning": "The frame of bones that holds up and protects your body.",
+        "fr": "le squelette"
       },
       {
         "word": "Muscle",
-        "meaning": "A body part that pulls on bones to make you move."
+        "meaning": "A body part that pulls on bones to make you move.",
+        "fr": "le muscle"
       },
       {
         "word": "Heart",
-        "meaning": "The muscle that pumps blood around your body."
+        "meaning": "The muscle that pumps blood around your body.",
+        "fr": "le cœur"
       },
       {
         "word": "Lungs",
-        "meaning": "The organs you use to breathe air in and out."
+        "meaning": "The organs you use to breathe air in and out.",
+        "fr": "les poumons"
       },
       {
         "word": "Pulse",
-        "meaning": "The beat you can feel as your heart pumps blood."
+        "meaning": "The beat you can feel as your heart pumps blood.",
+        "fr": "le pouls"
       }
     ],
     "questions": [
@@ -2302,27 +2366,33 @@
     "words": [
       {
         "word": "Adaptation",
-        "meaning": "A body part or behaviour that helps a living thing survive."
+        "meaning": "A body part or behaviour that helps a living thing survive.",
+        "fr": "l'adaptation"
       },
       {
         "word": "Camouflage",
-        "meaning": "Colours or patterns that help an animal blend in."
+        "meaning": "Colours or patterns that help an animal blend in.",
+        "fr": "le camouflage"
       },
       {
         "word": "Hibernate",
-        "meaning": "To sleep deeply through the winter."
+        "meaning": "To sleep deeply through the winter.",
+        "fr": "hiberner"
       },
       {
         "word": "Migrate",
-        "meaning": "To travel to a new place when the seasons change."
+        "meaning": "To travel to a new place when the seasons change.",
+        "fr": "migrer"
       },
       {
         "word": "Echolocation",
-        "meaning": "Finding things by making sounds and listening for echoes."
+        "meaning": "Finding things by making sounds and listening for echoes.",
+        "fr": "l'écholocalisation"
       },
       {
         "word": "Blubber",
-        "meaning": "A thick layer of fat that keeps some animals warm."
+        "meaning": "A thick layer of fat that keeps some animals warm.",
+        "fr": "la couche de graisse"
       }
     ],
     "questions": [
@@ -2492,27 +2562,33 @@
     "words": [
       {
         "word": "Ecosystem",
-        "meaning": "Living things and their surroundings, all connected together."
+        "meaning": "Living things and their surroundings, all connected together.",
+        "fr": "l'écosystème"
       },
       {
         "word": "Boreal forest",
-        "meaning": "A large northern forest of mostly evergreen trees."
+        "meaning": "A large northern forest of mostly evergreen trees.",
+        "fr": "la forêt boréale"
       },
       {
         "word": "Tundra",
-        "meaning": "A cold, treeless land in the far north."
+        "meaning": "A cold, treeless land in the far north.",
+        "fr": "la toundra"
       },
       {
         "word": "Permafrost",
-        "meaning": "Ground that stays frozen all year round."
+        "meaning": "Ground that stays frozen all year round.",
+        "fr": "le pergélisol"
       },
       {
         "word": "Wetland",
-        "meaning": "Land covered by shallow water, like a marsh or bog."
+        "meaning": "Land covered by shallow water, like a marsh or bog.",
+        "fr": "le milieu humide"
       },
       {
         "word": "Food chain",
-        "meaning": "A path that shows how energy passes from one living thing to another by eating."
+        "meaning": "A path that shows how energy passes from one living thing to another by eating.",
+        "fr": "la chaîne alimentaire"
       }
     ],
     "questions": [
@@ -2682,23 +2758,28 @@
     "words": [
       {
         "word": "Water cycle",
-        "meaning": "The way water moves between land, sea and sky over and over."
+        "meaning": "The way water moves between land, sea and sky over and over.",
+        "fr": "le cycle de l'eau"
       },
       {
         "word": "Evaporation",
-        "meaning": "When liquid water turns into a gas called water vapour."
+        "meaning": "When liquid water turns into a gas called water vapour.",
+        "fr": "l'évaporation"
       },
       {
         "word": "Condensation",
-        "meaning": "When water vapour cools and turns back into drops of water."
+        "meaning": "When water vapour cools and turns back into drops of water.",
+        "fr": "la condensation"
       },
       {
         "word": "Precipitation",
-        "meaning": "Water that falls from clouds as rain, snow, sleet or hail."
+        "meaning": "Water that falls from clouds as rain, snow, sleet or hail.",
+        "fr": "les précipitations"
       },
       {
         "word": "Thermometer",
-        "meaning": "A tool that measures temperature."
+        "meaning": "A tool that measures temperature.",
+        "fr": "le thermomètre"
       }
     ],
     "questions": [
@@ -2868,27 +2949,33 @@
     "words": [
       {
         "word": "Simple machine",
-        "meaning": "A tool with few or no moving parts that makes work easier."
+        "meaning": "A tool with few or no moving parts that makes work easier.",
+        "fr": "la machine simple"
       },
       {
         "word": "Lever",
-        "meaning": "A bar that turns on a fixed point to lift or move things."
+        "meaning": "A bar that turns on a fixed point to lift or move things.",
+        "fr": "le levier"
       },
       {
         "word": "Fulcrum",
-        "meaning": "The point a lever rests and turns on."
+        "meaning": "The point a lever rests and turns on.",
+        "fr": "le point d'appui"
       },
       {
         "word": "Pulley",
-        "meaning": "A wheel with a rope used to lift things."
+        "meaning": "A wheel with a rope used to lift things.",
+        "fr": "la poulie"
       },
       {
         "word": "Inclined plane",
-        "meaning": "A ramp; a flat, sloped surface."
+        "meaning": "A ramp; a flat, sloped surface.",
+        "fr": "le plan incliné"
       },
       {
         "word": "Wedge",
-        "meaning": "A shape with a thin edge used to split or hold things."
+        "meaning": "A shape with a thin edge used to split or hold things.",
+        "fr": "le coin"
       }
     ],
     "questions": [
@@ -3057,23 +3144,28 @@
     "words": [
       {
         "word": "Electricity",
-        "meaning": "A form of energy that can flow through wires and power things."
+        "meaning": "A form of energy that can flow through wires and power things.",
+        "fr": "l'électricité"
       },
       {
         "word": "Static electricity",
-        "meaning": "Electricity that builds up on something, often by rubbing."
+        "meaning": "Electricity that builds up on something, often by rubbing.",
+        "fr": "l'électricité statique"
       },
       {
         "word": "Circuit",
-        "meaning": "A complete loop that electricity flows around."
+        "meaning": "A complete loop that electricity flows around.",
+        "fr": "le circuit"
       },
       {
         "word": "Conductor",
-        "meaning": "A material that lets electricity flow easily, like metal."
+        "meaning": "A material that lets electricity flow easily, like metal.",
+        "fr": "le conducteur"
       },
       {
         "word": "Insulator",
-        "meaning": "A material that does not let electricity flow easily, like plastic."
+        "meaning": "A material that does not let electricity flow easily, like plastic.",
+        "fr": "l'isolant"
       }
     ],
     "questions": [
@@ -3245,23 +3337,28 @@
     "words": [
       {
         "word": "Prediction",
-        "meaning": "A smart guess about what will happen."
+        "meaning": "A smart guess about what will happen.",
+        "fr": "la prédiction"
       },
       {
         "word": "Hypothesis",
-        "meaning": "An idea a scientist tests with an experiment."
+        "meaning": "An idea a scientist tests with an experiment.",
+        "fr": "l'hypothèse"
       },
       {
         "word": "Fair test",
-        "meaning": "A test where only one thing is changed and everything else stays the same."
+        "meaning": "A test where only one thing is changed and everything else stays the same.",
+        "fr": "le test équitable"
       },
       {
         "word": "Observe",
-        "meaning": "To watch carefully and notice details."
+        "meaning": "To watch carefully and notice details.",
+        "fr": "observer"
       },
       {
         "word": "Inventor",
-        "meaning": "A person who creates something new to solve a problem."
+        "meaning": "A person who creates something new to solve a problem.",
+        "fr": "l'inventeur (l'inventrice)"
       }
     ],
     "questions": [

@@ -1,0 +1,621 @@
+{
+  "lang": "en",
+  "level": "k",
+  "title": "Spelling words · Kindergarten",
+  "lists": [
+    {
+      "id": "ek-01",
+      "title": "Short a words 1",
+      "pattern": "short a: c-a-t",
+      "tip": "Say each sound, then find a tile for each sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "cat",
+          "sentence": "The cat sat on the mat.",
+          "emoji": "🐱"
+        },
+        {
+          "word": "hat",
+          "sentence": "Dad has a big hat.",
+          "emoji": "🎩"
+        },
+        {
+          "word": "bat",
+          "sentence": "A bat flies at night.",
+          "emoji": "🦇"
+        },
+        {
+          "word": "mat",
+          "sentence": "Wipe your boots on the mat."
+        },
+        {
+          "word": "rat",
+          "sentence": "The rat ran away.",
+          "emoji": "🐀"
+        },
+        {
+          "word": "map",
+          "sentence": "We look at the map.",
+          "emoji": "🗺️"
+        },
+        {
+          "word": "bag",
+          "sentence": "My bag is full of snacks.",
+          "emoji": "🎒"
+        }
+      ]
+    },
+    {
+      "id": "ek-02",
+      "title": "Short a words 2",
+      "pattern": "short a: v-a-n",
+      "tip": "Stretch the word slowly: the middle sound is a.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "van",
+          "sentence": "We ride in the van.",
+          "emoji": "🚐"
+        },
+        {
+          "word": "jam",
+          "sentence": "I like jam on my toast."
+        },
+        {
+          "word": "cap",
+          "sentence": "Put on your cap.",
+          "emoji": "🧢"
+        },
+        {
+          "word": "pan",
+          "sentence": "Eggs cook in the pan.",
+          "emoji": "🍳"
+        },
+        {
+          "word": "fan",
+          "sentence": "The fan is on."
+        },
+        {
+          "word": "dad",
+          "sentence": "My dad can skate.",
+          "emoji": "👨"
+        },
+        {
+          "word": "ham",
+          "sentence": "We had ham for supper."
+        },
+        {
+          "word": "nap",
+          "sentence": "The baby takes a nap."
+        }
+      ]
+    },
+    {
+      "id": "ek-03",
+      "title": "Short i words 1",
+      "pattern": "short i: p-i-g",
+      "tip": "Say each sound, then find a tile for each sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "pig",
+          "sentence": "The pig is pink.",
+          "emoji": "🐷"
+        },
+        {
+          "word": "wig",
+          "sentence": "She wore a funny wig."
+        },
+        {
+          "word": "big",
+          "sentence": "A moose is big."
+        },
+        {
+          "word": "dig",
+          "sentence": "Dogs like to dig."
+        },
+        {
+          "word": "fig",
+          "sentence": "I ate a sweet fig."
+        },
+        {
+          "word": "pin",
+          "sentence": "Put the pin in the board.",
+          "emoji": "📌"
+        },
+        {
+          "word": "bin",
+          "sentence": "Put the paper in the bin.",
+          "emoji": "🗑️"
+        }
+      ]
+    },
+    {
+      "id": "ek-04",
+      "title": "Short i words 2",
+      "pattern": "short i: s-i-t",
+      "tip": "Tap one finger for each sound you hear.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "sit",
+          "sentence": "Sit on the carpet, please."
+        },
+        {
+          "word": "lid",
+          "sentence": "Put the lid on the box."
+        },
+        {
+          "word": "kid",
+          "sentence": "The kid has a sled.",
+          "emoji": "🧒"
+        },
+        {
+          "word": "zip",
+          "sentence": "Zip up your coat."
+        },
+        {
+          "word": "lip",
+          "sentence": "I bit my lip.",
+          "emoji": "👄"
+        },
+        {
+          "word": "six",
+          "sentence": "I have six blocks.",
+          "emoji": "6️⃣"
+        },
+        {
+          "word": "mix",
+          "sentence": "Mix the red and blue paint."
+        }
+      ]
+    },
+    {
+      "id": "ek-05",
+      "title": "Short o words",
+      "pattern": "short o: d-o-g",
+      "tip": "Open your mouth wide for the o sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "dog",
+          "sentence": "The dog can run fast.",
+          "emoji": "🐶"
+        },
+        {
+          "word": "log",
+          "sentence": "The frog sat on a log.",
+          "emoji": "🪵"
+        },
+        {
+          "word": "hot",
+          "sentence": "The soup is hot.",
+          "emoji": "🔥"
+        },
+        {
+          "word": "pot",
+          "sentence": "Soup is in the pot.",
+          "emoji": "🍲"
+        },
+        {
+          "word": "mop",
+          "sentence": "Mop up the mess."
+        },
+        {
+          "word": "top",
+          "sentence": "We sled from the top of the hill."
+        },
+        {
+          "word": "box",
+          "sentence": "The toy is in the box.",
+          "emoji": "📦"
+        },
+        {
+          "word": "fox",
+          "sentence": "The red fox ran.",
+          "emoji": "🦊"
+        }
+      ]
+    },
+    {
+      "id": "ek-06",
+      "title": "Short u words",
+      "pattern": "short u: b-u-g",
+      "tip": "Say each sound, then find a tile for each sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "bug",
+          "sentence": "A bug is on the leaf.",
+          "emoji": "🐛"
+        },
+        {
+          "word": "rug",
+          "sentence": "The rug is soft."
+        },
+        {
+          "word": "mug",
+          "sentence": "Hot cocoa is in my mug.",
+          "emoji": "☕"
+        },
+        {
+          "word": "sun",
+          "sentence": "The sun is out today.",
+          "emoji": "☀️"
+        },
+        {
+          "word": "bus",
+          "sentence": "We get on the bus.",
+          "emoji": "🚌"
+        },
+        {
+          "word": "cup",
+          "sentence": "Fill the cup with milk.",
+          "emoji": "🥤"
+        },
+        {
+          "word": "tub",
+          "sentence": "I splash in the tub.",
+          "emoji": "🛁"
+        },
+        {
+          "word": "nut",
+          "sentence": "The squirrel has a nut.",
+          "emoji": "🥜"
+        }
+      ]
+    },
+    {
+      "id": "ek-07",
+      "title": "Short e words",
+      "pattern": "short e: h-e-n",
+      "tip": "Smile a little to make the e sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "bed",
+          "sentence": "I go to bed at night.",
+          "emoji": "🛏️"
+        },
+        {
+          "word": "red",
+          "sentence": "The maple leaf is red.",
+          "emoji": "🔴"
+        },
+        {
+          "word": "hen",
+          "sentence": "The hen sat on her eggs.",
+          "emoji": "🐔"
+        },
+        {
+          "word": "pen",
+          "sentence": "I have a blue pen.",
+          "emoji": "🖊️"
+        },
+        {
+          "word": "ten",
+          "sentence": "I can count to ten.",
+          "emoji": "🔟"
+        },
+        {
+          "word": "net",
+          "sentence": "The puck went in the net!",
+          "emoji": "🥅"
+        },
+        {
+          "word": "jet",
+          "sentence": "The jet is fast.",
+          "emoji": "✈️"
+        },
+        {
+          "word": "leg",
+          "sentence": "My leg is cold.",
+          "emoji": "🦵"
+        }
+      ]
+    },
+    {
+      "id": "ek-08",
+      "title": "Mixed short vowel review",
+      "pattern": "CVC words: consonant, vowel, consonant",
+      "tip": "Listen for the middle sound first, then build the word.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "hop",
+          "sentence": "Frogs hop in the pond."
+        },
+        {
+          "word": "pet",
+          "sentence": "My pet is a hamster.",
+          "emoji": "🐹"
+        },
+        {
+          "word": "run",
+          "sentence": "We run and play.",
+          "emoji": "🏃"
+        },
+        {
+          "word": "wag",
+          "sentence": "Dogs wag their tails."
+        },
+        {
+          "word": "tip",
+          "sentence": "Do not tip the cup."
+        },
+        {
+          "word": "cub",
+          "sentence": "The bear cub is little.",
+          "emoji": "🐻"
+        },
+        {
+          "word": "yes",
+          "sentence": "Yes, you may play outside.",
+          "emoji": "👍"
+        }
+      ]
+    },
+    {
+      "id": "ek-09",
+      "title": "Sight words 1",
+      "pattern": "sight words: know them by heart",
+      "tip": "Look at the word, say it, then build it with your tiles.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "I",
+          "sentence": "I like snow."
+        },
+        {
+          "word": "a",
+          "sentence": "I see a dog."
+        },
+        {
+          "word": "the",
+          "sentence": "The cat is black."
+        },
+        {
+          "word": "is",
+          "sentence": "My toque is warm."
+        },
+        {
+          "word": "it",
+          "sentence": "It is snowing."
+        },
+        {
+          "word": "in",
+          "sentence": "The fish is in the lake."
+        }
+      ]
+    },
+    {
+      "id": "ek-10",
+      "title": "Sight words 2",
+      "pattern": "sight words: know them by heart",
+      "tip": "Look at the word, say it, then build it with your tiles.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "at",
+          "sentence": "Look at me!"
+        },
+        {
+          "word": "on",
+          "sentence": "Put on your boots."
+        },
+        {
+          "word": "can",
+          "sentence": "I can hop."
+        },
+        {
+          "word": "see",
+          "sentence": "I see a bird.",
+          "emoji": "👀"
+        },
+        {
+          "word": "we",
+          "sentence": "We go to school."
+        },
+        {
+          "word": "me",
+          "sentence": "Come and play with me."
+        }
+      ]
+    },
+    {
+      "id": "ek-11",
+      "title": "Sight words 3",
+      "pattern": "sight words: know them by heart",
+      "tip": "Look at the word, say it, then build it with your tiles.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "my",
+          "sentence": "My toque is red."
+        },
+        {
+          "word": "go",
+          "sentence": "Go, team, go!"
+        },
+        {
+          "word": "to",
+          "sentence": "We walk to the park."
+        },
+        {
+          "word": "up",
+          "sentence": "Look up at the sky.",
+          "emoji": "⬆️"
+        },
+        {
+          "word": "and",
+          "sentence": "Mom and Dad can skate."
+        },
+        {
+          "word": "like",
+          "sentence": "I like maple syrup."
+        }
+      ]
+    },
+    {
+      "id": "ek-12",
+      "title": "Sight words 4",
+      "pattern": "sight words: know them by heart",
+      "tip": "Look at the word, say it, then build it with your tiles.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "look",
+          "sentence": "Look at all the snow!"
+        },
+        {
+          "word": "you",
+          "sentence": "I love you."
+        },
+        {
+          "word": "he",
+          "sentence": "He has a new sled."
+        },
+        {
+          "word": "she",
+          "sentence": "She can skate fast."
+        },
+        {
+          "word": "no",
+          "sentence": "No, thank you."
+        },
+        {
+          "word": "so",
+          "sentence": "It is so cold today!"
+        }
+      ]
+    },
+    {
+      "id": "ek-13",
+      "title": "Words with sh",
+      "pattern": "sh: two letters, one sound",
+      "tip": "The letters s and h hold hands to make one sound: sh.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "ship",
+          "sentence": "The ship is big.",
+          "emoji": "🚢"
+        },
+        {
+          "word": "shop",
+          "sentence": "We shop for food.",
+          "emoji": "🏪"
+        },
+        {
+          "word": "fish",
+          "sentence": "The fish can swim.",
+          "emoji": "🐟"
+        },
+        {
+          "word": "dish",
+          "sentence": "Put the apple in the dish.",
+          "emoji": "🍽️"
+        },
+        {
+          "word": "shed",
+          "sentence": "My bike is in the shed."
+        },
+        {
+          "word": "wish",
+          "sentence": "Make a wish!",
+          "emoji": "🌠"
+        },
+        {
+          "word": "cash",
+          "sentence": "Dad paid with cash.",
+          "emoji": "💵"
+        }
+      ]
+    },
+    {
+      "id": "ek-14",
+      "title": "Words with ch and th",
+      "pattern": "ch and th: two letters, one sound",
+      "tip": "Find the two-letter tile sound first, then add the rest.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "chin",
+          "sentence": "Wipe the jam off your chin."
+        },
+        {
+          "word": "chip",
+          "sentence": "I ate one chip."
+        },
+        {
+          "word": "chop",
+          "sentence": "Dad will chop the wood.",
+          "emoji": "🪓"
+        },
+        {
+          "word": "much",
+          "sentence": "Thank you so much!"
+        },
+        {
+          "word": "bath",
+          "sentence": "I take a bath at night.",
+          "emoji": "🛀"
+        },
+        {
+          "word": "moth",
+          "sentence": "A moth flew to the light."
+        },
+        {
+          "word": "this",
+          "sentence": "This is my sled."
+        },
+        {
+          "word": "that",
+          "sentence": "That is my dog."
+        }
+      ]
+    },
+    {
+      "id": "ek-15",
+      "title": "Kindergarten review",
+      "pattern": "review: short vowels, sight words, sh, ch, th",
+      "tip": "Say the word, listen to every sound, then build it.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "lap",
+          "sentence": "The cat sat on my lap."
+        },
+        {
+          "word": "kit",
+          "sentence": "I got a new paint kit."
+        },
+        {
+          "word": "jog",
+          "sentence": "We jog in the park."
+        },
+        {
+          "word": "bun",
+          "sentence": "I ate a hot dog in a bun."
+        },
+        {
+          "word": "den",
+          "sentence": "The fox sleeps in its den."
+        },
+        {
+          "word": "with",
+          "sentence": "Come with me."
+        },
+        {
+          "word": "shut",
+          "sentence": "Please shut the door."
+        },
+        {
+          "word": "them",
+          "sentence": "Give them a big hug."
+        }
+      ]
+    }
+  ]
+}

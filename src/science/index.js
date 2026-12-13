@@ -49,7 +49,8 @@ function unitPage(id) {
 <div class="row"><button class="btn primary" id="readAll" type="button">🔊 Read the whole lesson</button></div>
 <div class="lesson-sections">${u.lesson.map((x, i) => `<section class="card lesson-sec"><div class="ls-emoji">${x.emoji || ''}</div><div><h2>${U.esc(x.heading)} <button class="btn small" type="button" data-read="${i}">🔊</button></h2><p>${x.text}</p></div></section>`).join('')}</div>
 ${u.facts && u.facts.length ? `<div class="card wow"><h2>🤩 Wow facts</h2><ul>${u.facts.map((f) => `<li>${f}</li>`).join('')}</ul></div>` : ''}
-${u.words && u.words.length ? `<div class="card"><h2>📒 Science words</h2><dl class="sci-words">${u.words.map((w) => `<dt>${U.esc(w.word)}</dt><dd>${U.esc(w.meaning)}</dd>`).join('')}</dl></div>` : ''}
+${u.words && u.words.length ? `<div class="card"><h2>📒 Science words · Mots de sciences</h2><p class="muted">At school, science is taught in French. Tap 🔊 to hear the French word.</p><dl class="sci-words">${u.words.map((w, i) => `<dt>${U.esc(w.word)}</dt><dd>${U.esc(w.meaning)}${w.fr ? `<span class="sci-fr"><span class="lang-badge fr">FR</span> <b>${U.esc(w.fr)}</b> <button class="btn small" type="button" data-fr="${i}" aria-label="Hear ${U.esc(w.fr)}">🔊</button></span>` : ''}</dd>`).join('')}</dl>
+<div class="row"><a class="btn small" href="#/vocab/session/fr-sci-${trackOfUnit(u)}">🗣️ Practise all science words in French</a></div></div>` : ''}
 ${u.tryIt ? `<div class="card tryit"><h2>🧪 Try it at home: ${U.esc(u.tryIt.title)}</h2>
 <p><b>You need:</b> ${u.tryIt.materials.map(U.esc).join(', ')}</p><ol class="steps">${u.tryIt.steps.map((x) => `<li>${x}</li>`).join('')}</ol>
 <details><summary>What happens and why?</summary><p>${u.tryIt.whatHappens}</p></details>
@@ -62,6 +63,7 @@ ${u.tryIt ? `<div class="card tryit"><h2>🧪 Try it at home: ${U.esc(u.tryIt.ti
   }
   const sectionText = (x) => `${x.heading}. ${x.text.replace(/<[^>]+>/g, '')}`;
   $id('readAll').addEventListener('click', () => speakSequence([u.title, ...u.lesson.map(sectionText)], lang, 0.9));
+  document.querySelectorAll('[data-fr]').forEach((b) => b.addEventListener('click', () => speak(u.words[+b.dataset.fr].fr.replace(/\s*\(([^)]*)\)/g, ', $1'), 'fr-CA', 0.8)));
   document.querySelectorAll('[data-read]').forEach((b) => b.addEventListener('click', () => speak(sectionText(u.lesson[+b.dataset.read]), lang, 0.9)));
   if ($id('tried'))
     $id('tried').addEventListener('change', (e) => {

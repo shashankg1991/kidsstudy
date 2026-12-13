@@ -1,0 +1,3224 @@
+{
+  "lang": "en",
+  "level": "g3",
+  "title": "Grammar · Grade 3",
+  "topics": [
+    {
+      "id": "g3-sentences",
+      "title": "Sentences and sentence types",
+      "emoji": "📝",
+      "lesson": [
+        {
+          "heading": "A complete sentence",
+          "text": "A complete sentence tells <b>who or what</b> (the subject) and <b>what happens</b> (the verb): <b>The puppy</b> <i>barks</i>."
+        },
+        {
+          "heading": "Four kinds of sentences",
+          "text": "A <b>statement</b> tells something and ends with a period. A <b>question</b> asks and ends with a question mark (?). An <b>exclamation</b> shows strong feeling and ends with an exclamation mark (!). A <b>command</b> tells someone to do something and usually ends with a period."
+        },
+        {
+          "heading": "Simple and compound",
+          "text": "A simple sentence has one idea. A <b>compound sentence</b> joins two ideas with a comma and <i>and</i>, <i>but</i>, <i>or</i> or <i>so</i>: It was cold<b>, so</b> we wore toques."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which is a complete sentence?",
+          "answer": "The bus stopped at the corner.",
+          "wrong": [
+            "At the corner.",
+            "The bus at the corner.",
+            "Stopped at the corner."
+          ],
+          "why": "It tells who (the bus) and what happened (stopped)."
+        },
+        {
+          "type": "choice",
+          "q": "Which is NOT a complete sentence?",
+          "answer": "Under the big maple tree.",
+          "wrong": [
+            "We sat under the big maple tree.",
+            "The squirrel ran up the tree.",
+            "Leaves fell from the tree."
+          ],
+          "why": "It does not say who did something or what happened."
+        },
+        {
+          "type": "choice",
+          "q": "What kind of sentence is this? <i>Where is my mitten?</i>",
+          "answer": "a question",
+          "wrong": [
+            "a statement",
+            "a command",
+            "an exclamation"
+          ],
+          "why": "It asks something and ends with a question mark."
+        },
+        {
+          "type": "choice",
+          "q": "What kind of sentence is this? <i>Put on your boots.</i>",
+          "answer": "a command",
+          "wrong": [
+            "a question",
+            "a statement",
+            "an exclamation"
+          ],
+          "why": "It tells someone to do something."
+        },
+        {
+          "type": "choice",
+          "q": "What kind of sentence is this? <i>Wow, that goal was amazing!</i>",
+          "answer": "an exclamation",
+          "wrong": [
+            "a question",
+            "a command",
+            "a statement"
+          ],
+          "why": "It shows strong feeling and ends with an exclamation mark."
+        },
+        {
+          "type": "choice",
+          "q": "What kind of sentence is this? <i>Ottawa is the capital of Canada.</i>",
+          "answer": "a statement",
+          "wrong": [
+            "a question",
+            "a command",
+            "an exclamation"
+          ],
+          "why": "It tells a fact and ends with a period."
+        },
+        {
+          "type": "choice",
+          "q": "Which end mark finishes this sentence? <i>Do you like skating__</i>",
+          "answer": "?",
+          "wrong": [
+            ".",
+            "!",
+            ","
+          ],
+          "why": "It asks something, so it ends with a question mark."
+        },
+        {
+          "type": "choice",
+          "q": "Which end mark fits best? <i>Look out, the puck is coming__</i>",
+          "answer": "!",
+          "wrong": [
+            ".",
+            "?",
+            ","
+          ],
+          "why": "It is a warning with strong feeling, so it ends with an exclamation mark."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is a command?",
+          "answer": "Please close the door.",
+          "wrong": [
+            "The door is closed.",
+            "Is the door closed?",
+            "What a big door!"
+          ],
+          "why": "It tells someone to do something."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is a compound sentence?",
+          "answer": "I wanted to play outside, but it was raining.",
+          "wrong": [
+            "I wanted to play outside.",
+            "It was raining all day.",
+            "Playing outside in the rain."
+          ],
+          "why": "It joins two complete ideas with a comma and but."
+        },
+        {
+          "type": "choice",
+          "q": "Which joining word fits? <i>It was cold, ___ we wore our toques.</i>",
+          "answer": "so",
+          "wrong": [
+            "but",
+            "or",
+            "if"
+          ],
+          "why": "So shows what happened because it was cold."
+        },
+        {
+          "type": "choice",
+          "q": "Which is a complete sentence?",
+          "answer": "My sister reads every night.",
+          "wrong": [
+            "Every night before bed.",
+            "My sister every night.",
+            "Reads every night."
+          ],
+          "why": "It has a subject (my sister) and a verb (reads)."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the subject (who the sentence is about).",
+          "sentence": "Grandma baked muffins.",
+          "answer": [
+            "Grandma"
+          ],
+          "why": "Grandma is who the sentence is about."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the joining word that makes this a compound sentence.",
+          "sentence": "We can go sledding, or we can build a fort.",
+          "answer": [
+            "or"
+          ],
+          "why": "Or joins the two ideas and shows a choice."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the joining word.",
+          "sentence": "The lake was frozen, so we went skating.",
+          "answer": [
+            "so"
+          ],
+          "why": "So joins the two ideas."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the asking word that shows this is a question.",
+          "sentence": "When does the movie start",
+          "answer": [
+            "When"
+          ],
+          "why": "When is an asking word, so the sentence needs a question mark."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the joining word.",
+          "sentence": "Ben likes apples, but his brother likes pears.",
+          "answer": [
+            "but"
+          ],
+          "why": "But joins two ideas that are different."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the action word in this command.",
+          "sentence": "Hang your coat on the hook.",
+          "answer": [
+            "Hang"
+          ],
+          "why": "A command often starts with the action: Hang."
+        },
+        {
+          "type": "tap",
+          "q": "This is two sentences stuck together. Tap the word where the first sentence ends.",
+          "sentence": "We went to the park we played tag",
+          "answer": [
+            "park"
+          ],
+          "why": "We went to the park. We played tag. A period goes after park."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence ends with the correct mark?",
+          "answer": "What time is it?",
+          "wrong": [
+            "What time is it.",
+            "What time is it!",
+            "What time is it,"
+          ],
+          "why": "It is a question, so it needs a question mark."
+        }
+      ]
+    },
+    {
+      "id": "g3-capitals",
+      "title": "Capital letters",
+      "emoji": "🔠",
+      "lesson": [
+        {
+          "heading": "Start and I",
+          "text": "Every sentence starts with a capital letter. The word <b>I</b> is always a capital."
+        },
+        {
+          "heading": "Names of people and pets",
+          "text": "Names are proper nouns, so they start with a capital: <b>M</b>aya, <b>M</b>r. <b>L</b>ee, our dog <b>B</b>iscuit."
+        },
+        {
+          "heading": "Places",
+          "text": "Names of cities, provinces, countries, streets, rivers and lakes start with capitals: <b>O</b>ttawa, <b>O</b>ntario, <b>C</b>anada, <b>B</b>ank <b>S</b>treet, the <b>R</b>ideau <b>C</b>anal."
+        },
+        {
+          "heading": "Days, months and holidays",
+          "text": "Days, months and holidays start with capitals: <b>M</b>onday, <b>O</b>ctober, <b>C</b>anada <b>D</b>ay. Seasons do <i>not</i>: winter, spring, summer, fall."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which sentence uses capital letters correctly?",
+          "answer": "My friend Maya lives in Ottawa.",
+          "wrong": [
+            "my friend Maya lives in Ottawa.",
+            "My friend maya lives in Ottawa.",
+            "My friend Maya lives in ottawa."
+          ],
+          "why": "The first word, the name Maya and the place Ottawa all need capitals."
+        },
+        {
+          "type": "choice",
+          "q": "Which day is written correctly?",
+          "answer": "Saturday",
+          "wrong": [
+            "saturday",
+            "SaTurday",
+            "saturDay"
+          ],
+          "why": "Days of the week start with a capital letter."
+        },
+        {
+          "type": "choice",
+          "q": "Which month is written correctly?",
+          "answer": "October",
+          "wrong": [
+            "october",
+            "oCtober",
+            "octoBer"
+          ],
+          "why": "Months start with a capital letter."
+        },
+        {
+          "type": "choice",
+          "q": "Which word needs a capital letter?",
+          "answer": "canada",
+          "wrong": [
+            "river",
+            "city",
+            "country"
+          ],
+          "why": "Canada is the name of a country, so it needs a capital C."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "On Monday, I went to the library.",
+          "wrong": [
+            "On monday, I went to the library.",
+            "On Monday, i went to the library.",
+            "on Monday, I went to the library."
+          ],
+          "why": "The first word, Monday and I all need capitals."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "We skate on the Rideau Canal in winter.",
+          "wrong": [
+            "We skate on the rideau canal in winter.",
+            "We skate on the Rideau Canal in Winter.",
+            "we skate on the Rideau Canal in winter."
+          ],
+          "why": "Rideau Canal is a place name. Seasons like winter stay small."
+        },
+        {
+          "type": "choice",
+          "q": "Which word should NOT start with a capital letter (unless it begins a sentence)?",
+          "answer": "summer",
+          "wrong": [
+            "July",
+            "Friday",
+            "Toronto"
+          ],
+          "why": "Seasons are not capitalized. Months, days and cities are."
+        },
+        {
+          "type": "choice",
+          "q": "Which holiday is written correctly?",
+          "answer": "Canada Day",
+          "wrong": [
+            "canada day",
+            "Canada day",
+            "canada Day"
+          ],
+          "why": "Both words in a holiday name get a capital."
+        },
+        {
+          "type": "choice",
+          "q": "Which street name is written correctly?",
+          "answer": "Bank Street",
+          "wrong": [
+            "bank street",
+            "Bank street",
+            "bank Street"
+          ],
+          "why": "Both words in a street name get a capital."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "My dog Biscuit and I went for a walk.",
+          "wrong": [
+            "My dog biscuit and I went for a walk.",
+            "My dog Biscuit and i went for a walk.",
+            "my dog Biscuit and I went for a walk."
+          ],
+          "why": "The first word, the pet name Biscuit and I need capitals."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a capital letter.",
+          "sentence": "We visited quebec last summer.",
+          "answer": [
+            "quebec"
+          ],
+          "why": "Quebec is the name of a province."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a capital letter.",
+          "sentence": "My birthday is in june.",
+          "answer": [
+            "june"
+          ],
+          "why": "June is a month, so it needs a capital J."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a capital letter.",
+          "sentence": "Can you and i play after school?",
+          "answer": [
+            "i"
+          ],
+          "why": "The word I is always a capital."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need capital letters.",
+          "sentence": "Our teacher is mr. lee.",
+          "answer": [
+            "mr",
+            "lee"
+          ],
+          "why": "Mr. Lee is a name, so both parts need capitals."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the three words that need capital letters.",
+          "sentence": "Liam and zoe went to the ottawa river.",
+          "answer": [
+            "zoe",
+            "ottawa",
+            "river"
+          ],
+          "why": "Zoe is a name and Ottawa River is the name of a place."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a capital letter.",
+          "sentence": "the snow fell all night.",
+          "answer": [
+            "the"
+          ],
+          "why": "The first word of a sentence needs a capital letter."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a capital letter.",
+          "sentence": "Our class sang songs for halloween.",
+          "answer": [
+            "halloween"
+          ],
+          "why": "Halloween is a holiday, so it needs a capital H."
+        },
+        {
+          "type": "choice",
+          "q": "Why does <b>Ottawa</b> start with a capital letter?",
+          "answer": "It is the name of a place.",
+          "wrong": [
+            "It is a long word.",
+            "It is an action word.",
+            "It is at the end of the sentence."
+          ],
+          "why": "Names of places are proper nouns and need capitals."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "In March, we tap maple trees for syrup.",
+          "wrong": [
+            "In march, we tap maple trees for syrup.",
+            "In March, we tap Maple trees for syrup.",
+            "in March, we tap maple trees for syrup."
+          ],
+          "why": "March is a month and needs a capital. Maple is a common word here."
+        },
+        {
+          "type": "choice",
+          "q": "Which group has only words that always need capital letters?",
+          "answer": "Tuesday, Ontario, Ella",
+          "wrong": [
+            "Tuesday, winter, Ella",
+            "Ontario, school, Ella",
+            "dog, Tuesday, Ontario"
+          ],
+          "why": "A day, a province and a name always need capitals."
+        }
+      ]
+    },
+    {
+      "id": "g3-commas",
+      "title": "Commas in a list",
+      "emoji": "🧺",
+      "lesson": [
+        {
+          "heading": "What a comma does",
+          "text": "A comma (,) is a little pause. In a list of three or more things, commas keep the things apart."
+        },
+        {
+          "heading": "How to write a list",
+          "text": "Put a comma after each thing, and use <i>and</i> or <i>or</i> before the last one: I packed a sandwich<b>,</b> an apple and a juice box."
+        },
+        {
+          "heading": "Good to know",
+          "text": "Some writers also put a comma before <i>and</i> (apples, pears, and plums). Both ways are okay. Never put a comma after <i>and</i> or after the last thing."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which sentence uses commas correctly?",
+          "answer": "I packed a sandwich, an apple and a juice box.",
+          "wrong": [
+            "I packed a sandwich an apple and a juice box.",
+            "I packed a, sandwich, an apple and a juice box.",
+            "I packed a sandwich, an apple, and, a juice box."
+          ],
+          "why": "The commas go between the things in the list."
+        },
+        {
+          "type": "choice",
+          "q": "Where do commas go in a list?",
+          "answer": "Between the things in the list",
+          "wrong": [
+            "After every word in the sentence",
+            "Only at the end of the sentence",
+            "Before the first thing in the list"
+          ],
+          "why": "Commas keep the things in a list apart."
+        },
+        {
+          "type": "choice",
+          "q": "Which list is written correctly?",
+          "answer": "red, white and blue",
+          "wrong": [
+            "red white and blue",
+            "red, white, and, blue",
+            "red, white and, blue"
+          ],
+          "why": "A comma goes after red. No comma goes after and."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "We saw moose, beavers and loons at the lake.",
+          "wrong": [
+            "We saw moose beavers and loons at the lake.",
+            "We saw, moose, beavers and loons at the lake.",
+            "We saw moose, beavers and loons, at the lake."
+          ],
+          "why": "The commas only go between the animals in the list."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence has a list that needs commas?",
+          "answer": "I like hockey soccer and swimming.",
+          "wrong": [
+            "I like hockey.",
+            "I like hockey and soccer.",
+            "I like to swim."
+          ],
+          "why": "It lists three sports, so it needs commas: hockey, soccer and swimming."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence does NOT need a comma?",
+          "answer": "I have a cat and a dog.",
+          "wrong": [
+            "I have a cat a dog and a fish.",
+            "We ate pizza salad and cake.",
+            "She can run jump and climb."
+          ],
+          "why": "Two things joined by and do not need a comma."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Our snowman has a carrot nose, coal eyes and a red scarf.",
+          "wrong": [
+            "Our snowman has a carrot nose coal eyes and a red scarf.",
+            "Our snowman has, a carrot nose, coal eyes and a red scarf.",
+            "Our snowman has a carrot, nose coal eyes and a red scarf."
+          ],
+          "why": "The comma goes after carrot nose, the first thing in the list."
+        },
+        {
+          "type": "choice",
+          "q": "Which list of days is correct?",
+          "answer": "Monday, Wednesday and Friday",
+          "wrong": [
+            "Monday Wednesday and Friday",
+            "Monday, Wednesday, and, Friday",
+            "Monday Wednesday, and Friday"
+          ],
+          "why": "A comma goes after Monday. No comma goes after and."
+        },
+        {
+          "type": "choice",
+          "q": "Which word usually comes before the last thing in a list?",
+          "answer": "and",
+          "wrong": [
+            "but",
+            "so",
+            "because"
+          ],
+          "why": "We say: this, that and the other."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Should we play tag, hide-and-seek or soccer?",
+          "wrong": [
+            "Should we play tag hide-and-seek or soccer?",
+            "Should we play, tag, hide-and-seek or soccer?",
+            "Should we play tag, hide-and-seek or, soccer?"
+          ],
+          "why": "The comma goes between the games in the list."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need a comma after them.",
+          "sentence": "We bought milk eggs and bread.",
+          "answer": [
+            "milk",
+            "eggs"
+          ],
+          "why": "We bought milk, eggs and bread."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need a comma after them.",
+          "sentence": "Maya likes drawing reading and singing.",
+          "answer": [
+            "drawing",
+            "reading"
+          ],
+          "why": "Maya likes drawing, reading and singing."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need a comma after them.",
+          "sentence": "Pack your mitts boots and toque.",
+          "answer": [
+            "mitts",
+            "boots"
+          ],
+          "why": "Pack your mitts, boots and toque."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need a comma after them.",
+          "sentence": "Lions tigers and bears live at the zoo.",
+          "answer": [
+            "Lions",
+            "tigers"
+          ],
+          "why": "Lions, tigers and bears live at the zoo."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need a comma after them.",
+          "sentence": "We visited Ottawa Montreal and Toronto.",
+          "answer": [
+            "Ottawa",
+            "Montreal"
+          ],
+          "why": "We visited Ottawa, Montreal and Toronto."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that need a comma after them.",
+          "sentence": "I can see a robin a blue jay and a cardinal.",
+          "answer": [
+            "robin",
+            "jay"
+          ],
+          "why": "I can see a robin, a blue jay and a cardinal."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that has a comma after it that should not be there.",
+          "sentence": "My favourite colours are, green, purple and orange.",
+          "answer": [
+            "are"
+          ],
+          "why": "The list starts after are, so no comma goes there."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Dad, Mom and I went camping.",
+          "wrong": [
+            "Dad Mom and I went camping.",
+            "Dad, Mom, and, I went camping.",
+            "Dad, Mom and I, went camping."
+          ],
+          "why": "The comma goes between the people in the list."
+        },
+        {
+          "type": "choice",
+          "q": "Why does this sentence have commas? <i>We need paper, glue and scissors.</i>",
+          "answer": "To separate things in a list",
+          "wrong": [
+            "To show a question",
+            "To end the sentence",
+            "To show someone is talking"
+          ],
+          "why": "The commas keep paper, glue and scissors apart."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "The leaves turn red, orange and yellow.",
+          "wrong": [
+            "The leaves turn red orange and yellow.",
+            "The leaves turn, red, orange and yellow.",
+            "The leaves, turn red orange and yellow."
+          ],
+          "why": "The comma goes between the colours in the list."
+        }
+      ]
+    },
+    {
+      "id": "g3-quotes",
+      "title": "Quotation marks",
+      "emoji": "💬",
+      "lesson": [
+        {
+          "heading": "Showing who talks",
+          "text": "Quotation marks “ ” go around the <b>exact words</b> someone says: Ava said, <b>“</b>I love snow days.<b>”</b>"
+        },
+        {
+          "heading": "Commas and end marks",
+          "text": "Use a comma between the talking words and the rest of the sentence. The end mark goes <i>inside</i> the closing quotation mark: “Let’s go skating<b>,</b>” said Noah."
+        },
+        {
+          "heading": "Start with a capital",
+          "text": "The first spoken word starts with a capital letter: Mom asked, “<b>W</b>here are your mittens?”"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which sentence uses quotation marks correctly?",
+          "answer": "Ava said, “I love snow days.”",
+          "wrong": [
+            "“Ava said, I love snow days.”",
+            "Ava said, I love “snow days.”",
+            "Ava “said,” I love snow days."
+          ],
+          "why": "The quotation marks go around only the words Ava says."
+        },
+        {
+          "type": "choice",
+          "q": "What do quotation marks show?",
+          "answer": "the exact words someone says",
+          "wrong": [
+            "the name of a place",
+            "a list of things",
+            "the end of a question"
+          ],
+          "why": "Quotation marks go around spoken words."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "“Let’s go skating,” said Noah.",
+          "wrong": [
+            "“Let’s go skating” said Noah.",
+            "“Let’s go skating,” said “Noah.”",
+            "Let’s go skating, “said Noah.”"
+          ],
+          "why": "The comma goes inside the closing quotation mark, and only the spoken words are inside."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Mom asked, “Where are your mittens?”",
+          "wrong": [
+            "Mom asked, “Where are your mittens”?",
+            "Mom asked, “where are your mittens?”",
+            "Mom asked “Where are your mittens?"
+          ],
+          "why": "The question mark goes inside, and the spoken words start with a capital."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "“Watch out!” yelled the coach.",
+          "wrong": [
+            "“Watch out” yelled the coach!",
+            "“Watch out!” Yelled the coach.",
+            "Watch out! “yelled the coach.”"
+          ],
+          "why": "The exclamation mark goes inside, and yelled stays small."
+        },
+        {
+          "type": "choice",
+          "q": "Which word should start with a capital letter? <i>Ella said, “my cat is sleeping.”</i>",
+          "answer": "my",
+          "wrong": [
+            "said",
+            "cat",
+            "sleeping"
+          ],
+          "why": "The first spoken word starts with a capital: “My cat…”"
+        },
+        {
+          "type": "choice",
+          "q": "Where does the period go in this sentence? <i>Leo said, “It is my turn”</i>",
+          "answer": "Inside the quotation marks",
+          "wrong": [
+            "Outside the quotation marks",
+            "Before the word said",
+            "There is no period"
+          ],
+          "why": "The end mark goes inside: “It is my turn.”"
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence needs quotation marks?",
+          "answer": "Can I have a snack asked Sam.",
+          "wrong": [
+            "Sam asked for a snack.",
+            "Sam was hungry.",
+            "Sam ate an apple."
+          ],
+          "why": "It has Sam’s exact words: “Can I have a snack?” asked Sam."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Grandpa said, “Wear your toque.”",
+          "wrong": [
+            "Grandpa said, “wear your toque.”",
+            "Grandpa said “Wear your toque”.",
+            "“Grandpa said, Wear your toque.”"
+          ],
+          "why": "A comma after said, a capital W, and the period inside."
+        },
+        {
+          "type": "choice",
+          "q": "Who is speaking? <i>“I found a fossil!” shouted Priya.</i>",
+          "answer": "Priya",
+          "wrong": [
+            "the fossil",
+            "nobody",
+            "the teacher"
+          ],
+          "why": "Shouted Priya tells us Priya is talking."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the first word the person says.",
+          "sentence": "Kai said, “Pass me the ball.”",
+          "answer": [
+            "Pass"
+          ],
+          "why": "The spoken words start with Pass."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the name of the person who is talking.",
+          "sentence": "“I can help,” said Jordan.",
+          "answer": [
+            "Jordan"
+          ],
+          "why": "Said Jordan tells us who is talking."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the last word the person says.",
+          "sentence": "Mom said, “Dinner is ready.”",
+          "answer": [
+            "ready"
+          ],
+          "why": "The spoken words end with ready."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that tells how the person spoke.",
+          "sentence": "“We won the game!” cheered Lucas.",
+          "answer": [
+            "cheered"
+          ],
+          "why": "Cheered tells how Lucas said it."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the name of the person who is talking.",
+          "sentence": "Ms. Tran asked, “Who has a pencil?”",
+          "answer": [
+            "Tran"
+          ],
+          "why": "Ms. Tran is asking the question."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the first word the person says.",
+          "sentence": "“Look at the geese,” said Dad.",
+          "answer": [
+            "Look"
+          ],
+          "why": "Dad’s words start with Look."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that tells how the person spoke.",
+          "sentence": "Ana whispered, “The baby is asleep.”",
+          "answer": [
+            "whispered"
+          ],
+          "why": "Whispered tells how Ana said it."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence shows someone talking?",
+          "answer": "“I am ready,” said Owen.",
+          "wrong": [
+            "Owen was ready.",
+            "Owen got his backpack.",
+            "Owen is in Grade 3."
+          ],
+          "why": "The quotation marks show Owen’s exact words."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Tia asked, “Can we go to the park?”",
+          "wrong": [
+            "Tia asked, “Can we go to the park.”",
+            "Tia asked, “can we go to the park?”",
+            "Tia asked, Can we go to the park?"
+          ],
+          "why": "It is a question, starts with a capital, and has quotation marks."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "“My favourite season is winter,” said Zara.",
+          "wrong": [
+            "“My favourite season is winter” said Zara.",
+            "My favourite season is winter, said “Zara.”",
+            "“My favourite season is winter,” Said Zara."
+          ],
+          "why": "A comma inside the quotation marks, and said stays small."
+        }
+      ]
+    },
+    {
+      "id": "g3-contractions",
+      "title": "Apostrophes: contractions",
+      "emoji": "✂️",
+      "lesson": [
+        {
+          "heading": "Two words become one",
+          "text": "A <b>contraction</b> squeezes two words into one: do not → <b>don't</b>, I am → <b>I'm</b>."
+        },
+        {
+          "heading": "The apostrophe",
+          "text": "The apostrophe (') goes where letters are missing: is n<b>o</b>t → isn't (the o is gone)."
+        },
+        {
+          "heading": "A tricky one",
+          "text": "Will not becomes <b>won't</b>. It does not follow the usual pattern, so remember it!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>do not</b>?",
+          "answer": "don't",
+          "wrong": [
+            "dont",
+            "do'nt",
+            "doesn't"
+          ],
+          "why": "The apostrophe takes the place of the o in not."
+        },
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>I am</b>?",
+          "answer": "I'm",
+          "wrong": [
+            "Im",
+            "I'am",
+            "Iam'"
+          ],
+          "why": "The apostrophe takes the place of the a in am."
+        },
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>cannot</b>?",
+          "answer": "can't",
+          "wrong": [
+            "cant",
+            "ca'nt",
+            "can'not"
+          ],
+          "why": "Cannot becomes can't."
+        },
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>will not</b>?",
+          "answer": "won't",
+          "wrong": [
+            "willn't",
+            "wont",
+            "will'nt"
+          ],
+          "why": "Will not is a special one: won't."
+        },
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>she is</b>?",
+          "answer": "she's",
+          "wrong": [
+            "shes",
+            "she'is",
+            "sh'es"
+          ],
+          "why": "The apostrophe takes the place of the i in is."
+        },
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>we are</b>?",
+          "answer": "we're",
+          "wrong": [
+            "were",
+            "wer'e",
+            "we'are"
+          ],
+          "why": "The apostrophe takes the place of the a in are. Were (no apostrophe) is a different word."
+        },
+        {
+          "type": "choice",
+          "q": "What is the contraction for <b>they will</b>?",
+          "answer": "they'll",
+          "wrong": [
+            "theyll",
+            "they'ill",
+            "the'yll"
+          ],
+          "why": "The apostrophe takes the place of wi in will."
+        },
+        {
+          "type": "choice",
+          "q": "What two words make <b>isn't</b>?",
+          "answer": "is not",
+          "wrong": [
+            "it not",
+            "is it",
+            "in not"
+          ],
+          "why": "Isn't is short for is not."
+        },
+        {
+          "type": "choice",
+          "q": "What two words make <b>you'll</b>?",
+          "answer": "you will",
+          "wrong": [
+            "you all",
+            "you are",
+            "you would"
+          ],
+          "why": "You'll is short for you will."
+        },
+        {
+          "type": "choice",
+          "q": "What does the apostrophe in a contraction show?",
+          "answer": "where letters are missing",
+          "wrong": [
+            "who owns something",
+            "that someone is talking",
+            "the end of a sentence"
+          ],
+          "why": "In a contraction, the apostrophe stands for the missing letters."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence uses a contraction correctly?",
+          "answer": "We didn't forget our skates.",
+          "wrong": [
+            "We did'nt forget our skates.",
+            "We didnt forget our skates.",
+            "We didn't' forget our skates."
+          ],
+          "why": "Didn't is short for did not; the apostrophe replaces the o."
+        },
+        {
+          "type": "choice",
+          "q": "What two words make <b>let's</b>?",
+          "answer": "let us",
+          "wrong": [
+            "let is",
+            "let has",
+            "lets us"
+          ],
+          "why": "Let's is short for let us."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the contraction.",
+          "sentence": "I can't find my other boot.",
+          "answer": [
+            "can't"
+          ],
+          "why": "Can't is short for cannot."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the contraction.",
+          "sentence": "We're going to the sugar bush today.",
+          "answer": [
+            "We're"
+          ],
+          "why": "We're is short for we are."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that could be joined into a contraction.",
+          "sentence": "She is my best friend.",
+          "answer": [
+            "She",
+            "is"
+          ],
+          "why": "She is can become she's."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that could be joined into a contraction.",
+          "sentence": "They are late for the bus.",
+          "answer": [
+            "They",
+            "are"
+          ],
+          "why": "They are can become they're."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the contraction.",
+          "sentence": "The puppy won't stop barking.",
+          "answer": [
+            "won't"
+          ],
+          "why": "Won't is short for will not."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word with the apostrophe in the wrong place.",
+          "sentence": "My brother does'nt like peas.",
+          "answer": [
+            "does'nt"
+          ],
+          "why": "It should be doesn't. The apostrophe replaces the o in not."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is missing its apostrophe.",
+          "sentence": "I dont want to go to bed.",
+          "answer": [
+            "dont"
+          ],
+          "why": "It should be don't."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "It's time for recess.",
+          "wrong": [
+            "Its time for recess.",
+            "It's' time for recess.",
+            "I'ts time for recess."
+          ],
+          "why": "It's is short for it is."
+        }
+      ]
+    },
+    {
+      "id": "g3-possessives",
+      "title": "Apostrophes: who owns it",
+      "emoji": "🎒",
+      "lesson": [
+        {
+          "heading": "Showing who owns something",
+          "text": "Add <b>'s</b> to show that something belongs to one person or thing: Maya<b>'s</b> bike, the dog<b>'s</b> bowl."
+        },
+        {
+          "heading": "More than one owner",
+          "text": "If the owner word is plural and already ends in s, add just the apostrophe: the players<b>'</b> sticks."
+        },
+        {
+          "heading": "Plurals do not need one",
+          "text": "Do not use an apostrophe just to show more than one: I have three <b>cats</b> (not cat's)."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which shows that the bike belongs to Sam?",
+          "answer": "Sam's bike",
+          "wrong": [
+            "Sams bike",
+            "Sams' bike",
+            "Sam bike's"
+          ],
+          "why": "Add 's to Sam to show the bike is his."
+        },
+        {
+          "type": "choice",
+          "q": "Which is correct?",
+          "answer": "the dog's bowl",
+          "wrong": [
+            "the dogs bowl",
+            "the dog bowl's",
+            "the do'gs bowl"
+          ],
+          "why": "Add 's to dog to show the bowl belongs to it."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "My sister's room is purple.",
+          "wrong": [
+            "My sisters room is purple.",
+            "My sister room's is purple.",
+            "My sister's room's is purple."
+          ],
+          "why": "The room belongs to my sister, so sister gets 's."
+        },
+        {
+          "type": "choice",
+          "q": "What does <b>the teacher's desk</b> mean?",
+          "answer": "the desk that belongs to the teacher",
+          "wrong": [
+            "more than one teacher",
+            "the teacher is a desk",
+            "a desk with no owner"
+          ],
+          "why": "The 's shows the desk belongs to the teacher."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence uses apostrophes correctly?",
+          "answer": "Grandma's pies are the best.",
+          "wrong": [
+            "Grandmas pie's are the best.",
+            "Grandma's pie's are the best.",
+            "Grandmas' pie's are the best."
+          ],
+          "why": "The pies belong to Grandma. Pies is a plain plural, so no apostrophe."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence needs an apostrophe?",
+          "answer": "Liams coat is on the hook.",
+          "wrong": [
+            "The coats are on the hooks.",
+            "Liam has a coat.",
+            "The hooks are full."
+          ],
+          "why": "It should be Liam's coat, to show the coat is his."
+        },
+        {
+          "type": "choice",
+          "q": "Which is correct for ONE bird?",
+          "answer": "the bird's nest",
+          "wrong": [
+            "the birds nest",
+            "the birds' nest",
+            "the bird nest's"
+          ],
+          "why": "One bird owns the nest, so add 's."
+        },
+        {
+          "type": "choice",
+          "q": "Which is correct for MANY players?",
+          "answer": "the players' sticks",
+          "wrong": [
+            "the player's sticks",
+            "the players sticks'",
+            "the player sticks"
+          ],
+          "why": "Players already ends in s, so add just the apostrophe."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "I have three cats.",
+          "wrong": [
+            "I have three cat's.",
+            "I have three cats'.",
+            "I have three ca'ts."
+          ],
+          "why": "Cats just means more than one, so it needs no apostrophe."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Canada's flag has a maple leaf.",
+          "wrong": [
+            "Canadas flag has a maple leaf.",
+            "Canadas' flag has a maple leaf.",
+            "Canada's flag has a maple leaf's."
+          ],
+          "why": "The flag belongs to Canada, so add 's."
+        },
+        {
+          "type": "choice",
+          "q": "How do you show that the hat belongs to Mom?",
+          "answer": "Mom's hat",
+          "wrong": [
+            "Moms hat",
+            "Mom hat's",
+            "Moms' hat"
+          ],
+          "why": "Add 's to Mom."
+        },
+        {
+          "type": "choice",
+          "q": "What does <b>the kids' snacks</b> mean?",
+          "answer": "snacks that belong to more than one kid",
+          "wrong": [
+            "snacks that belong to one kid",
+            "kids who are eating",
+            "snacks with no owner"
+          ],
+          "why": "The apostrophe after the s means many kids own the snacks."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that shows who owns something.",
+          "sentence": "Ali's sled is fast.",
+          "answer": [
+            "Ali's"
+          ],
+          "why": "Ali's shows the sled belongs to Ali."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs an apostrophe to show who owns something.",
+          "sentence": "We played with Rubys puppy.",
+          "answer": [
+            "Rubys"
+          ],
+          "why": "It should be Ruby's puppy."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that shows who owns something.",
+          "sentence": "The hockey team's bus was late.",
+          "answer": [
+            "team's"
+          ],
+          "why": "Team's shows the bus belongs to the team."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs an apostrophe.",
+          "sentence": "My dads truck is red.",
+          "answer": [
+            "dads"
+          ],
+          "why": "It should be my dad's truck."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word with an apostrophe it should not have.",
+          "sentence": "The apple's are in the bowl.",
+          "answer": [
+            "apple's"
+          ],
+          "why": "Apples just means more than one, so no apostrophe."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that shows who owns something.",
+          "sentence": "We ate at my uncle's house.",
+          "answer": [
+            "uncle's"
+          ],
+          "why": "Uncle's shows the house belongs to my uncle."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs an apostrophe.",
+          "sentence": "Is that Owens mitten?",
+          "answer": [
+            "Owens"
+          ],
+          "why": "It should be Owen's mitten."
+        },
+        {
+          "type": "choice",
+          "q": "Which shows that the toys belong to the baby?",
+          "answer": "the baby's toys",
+          "wrong": [
+            "the babys toys",
+            "the baby toy's",
+            "the babies toys"
+          ],
+          "why": "Add 's to baby to show the toys are the baby's."
+        }
+      ]
+    },
+    {
+      "id": "g3-nouns",
+      "title": "Nouns: common and proper",
+      "emoji": "🏷️",
+      "lesson": [
+        {
+          "heading": "What is a noun?",
+          "text": "A <b>noun</b> names a person, place, animal, thing or idea: girl, park, moose, pencil, kindness."
+        },
+        {
+          "heading": "Common nouns",
+          "text": "A <b>common noun</b> is a general name. It starts with a small letter unless it begins a sentence: city, river, teacher, day."
+        },
+        {
+          "heading": "Proper nouns",
+          "text": "A <b>proper noun</b> is the special name of one person, place or thing. It always starts with a capital: Ottawa, Rideau River, Ms. Patel, Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which word is a noun?",
+          "answer": "library",
+          "wrong": [
+            "quickly",
+            "jump",
+            "happy"
+          ],
+          "why": "A library is a place, so it is a noun."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a proper noun?",
+          "answer": "Ottawa",
+          "wrong": [
+            "city",
+            "river",
+            "school"
+          ],
+          "why": "Ottawa is the special name of one city."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a common noun?",
+          "answer": "teacher",
+          "wrong": [
+            "Ms. Patel",
+            "Monday",
+            "Canada"
+          ],
+          "why": "Teacher is a general name, not a special name."
+        },
+        {
+          "type": "choice",
+          "q": "Which proper noun is the name of a <b>river</b>?",
+          "answer": "Rideau River",
+          "wrong": [
+            "Lake Ontario",
+            "Parliament Hill",
+            "Toronto"
+          ],
+          "why": "The Rideau River is a river. The others are a lake, a hill and a city."
+        },
+        {
+          "type": "choice",
+          "q": "Which common noun goes with <b>Saturday</b>?",
+          "answer": "day",
+          "wrong": [
+            "month",
+            "season",
+            "holiday"
+          ],
+          "why": "Saturday is the name of a day."
+        },
+        {
+          "type": "choice",
+          "q": "Which common noun goes with <b>Ontario</b>?",
+          "answer": "province",
+          "wrong": [
+            "city",
+            "country",
+            "street"
+          ],
+          "why": "Ontario is a province."
+        },
+        {
+          "type": "choice",
+          "q": "Which group has only nouns?",
+          "answer": "dog, park, ball",
+          "wrong": [
+            "dog, run, ball",
+            "park, happy, ball",
+            "dog, park, slowly"
+          ],
+          "why": "Dog, park and ball all name things."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence has a proper noun?",
+          "answer": "We swam in Lake Huron.",
+          "wrong": [
+            "We swam in the lake.",
+            "The water was cold.",
+            "We had fun all day."
+          ],
+          "why": "Lake Huron is the special name of a lake."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a proper noun?",
+          "answer": "Halloween",
+          "wrong": [
+            "costume",
+            "pumpkin",
+            "candy"
+          ],
+          "why": "Halloween is the name of a holiday."
+        },
+        {
+          "type": "choice",
+          "q": "Which noun names a place?",
+          "answer": "kitchen",
+          "wrong": [
+            "sister",
+            "spoon",
+            "stir"
+          ],
+          "why": "A kitchen is a place."
+        },
+        {
+          "type": "choice",
+          "q": "Which noun names an idea or a feeling?",
+          "answer": "kindness",
+          "wrong": [
+            "kind",
+            "kindly",
+            "kinder"
+          ],
+          "why": "Kindness names an idea. The others describe."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is NOT a noun?",
+          "answer": "quickly",
+          "wrong": [
+            "toque",
+            "beaver",
+            "Ottawa"
+          ],
+          "why": "Quickly tells how something is done. It does not name anything."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two nouns.",
+          "sentence": "The beaver built a dam.",
+          "answer": [
+            "beaver",
+            "dam"
+          ],
+          "why": "Beaver names an animal and dam names a thing."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the proper noun.",
+          "sentence": "My cousin lives in Halifax.",
+          "answer": [
+            "Halifax"
+          ],
+          "why": "Halifax is the special name of a city."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the three nouns.",
+          "sentence": "The boy put his skates in the bag.",
+          "answer": [
+            "boy",
+            "skates",
+            "bag"
+          ],
+          "why": "Boy, skates and bag name a person and things."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the three proper nouns.",
+          "sentence": "Mia and Jacob went to Ottawa.",
+          "answer": [
+            "Mia",
+            "Jacob",
+            "Ottawa"
+          ],
+          "why": "Mia and Jacob are names of people, and Ottawa is the name of a city."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the common noun.",
+          "sentence": "Leo fed the goldfish.",
+          "answer": [
+            "goldfish"
+          ],
+          "why": "Goldfish is a general name. Leo is a proper noun."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the proper noun.",
+          "sentence": "We go to the cottage every July.",
+          "answer": [
+            "July"
+          ],
+          "why": "July is the name of a month."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two nouns.",
+          "sentence": "A squirrel hid an acorn.",
+          "answer": [
+            "squirrel",
+            "acorn"
+          ],
+          "why": "Squirrel names an animal and acorn names a thing."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a proper noun? <i>On Friday, my class visited the museum.</i>",
+          "answer": "Friday",
+          "wrong": [
+            "class",
+            "museum",
+            "visited"
+          ],
+          "why": "Friday is the name of a day."
+        }
+      ]
+    },
+    {
+      "id": "g3-plurals",
+      "title": "Plural nouns",
+      "emoji": "🐑",
+      "lesson": [
+        {
+          "heading": "Add s or es",
+          "text": "Most nouns add <b>s</b>: cat → cats. Nouns that end in s, x, ch, sh or z add <b>es</b>: fox → fox<b>es</b>, lunch → lunch<b>es</b>."
+        },
+        {
+          "heading": "y to ies",
+          "text": "If a noun ends in a consonant + y, change y to i and add es: baby → bab<b>ies</b>, berry → berr<b>ies</b>."
+        },
+        {
+          "heading": "Special plurals",
+          "text": "Some nouns change: child → <b>children</b>, mouse → <b>mice</b>, foot → <b>feet</b>, tooth → <b>teeth</b>, goose → <b>geese</b>, man → <b>men</b>."
+        },
+        {
+          "heading": "Same for one and many",
+          "text": "Some nouns stay the same: one <b>sheep</b>, two <b>sheep</b>; one <b>moose</b>, three <b>moose</b>; <b>deer</b>, <b>fish</b>."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>fox</b>?",
+          "answer": "foxes",
+          "wrong": [
+            "foxs",
+            "foxies",
+            "fox's"
+          ],
+          "why": "Words that end in x add es."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>bus</b>?",
+          "answer": "buses",
+          "wrong": [
+            "buss",
+            "busies",
+            "bus's"
+          ],
+          "why": "Words that end in s add es."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>baby</b>?",
+          "answer": "babies",
+          "wrong": [
+            "babys",
+            "babyes",
+            "baby's"
+          ],
+          "why": "Change y to i and add es."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>child</b>?",
+          "answer": "children",
+          "wrong": [
+            "childs",
+            "childes",
+            "childrens"
+          ],
+          "why": "Child is special: one child, many children."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>mouse</b>?",
+          "answer": "mice",
+          "wrong": [
+            "mouses",
+            "mices",
+            "mousies"
+          ],
+          "why": "Mouse is special: one mouse, many mice."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>tooth</b>?",
+          "answer": "teeth",
+          "wrong": [
+            "tooths",
+            "teeths",
+            "toothes"
+          ],
+          "why": "Tooth is special: one tooth, many teeth."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>moose</b>?",
+          "answer": "moose",
+          "wrong": [
+            "mooses",
+            "meese",
+            "moosies"
+          ],
+          "why": "Moose stays the same: one moose, two moose."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>lunch</b>?",
+          "answer": "lunches",
+          "wrong": [
+            "lunchs",
+            "lunchies",
+            "lunch's"
+          ],
+          "why": "Words that end in ch add es."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>berry</b>?",
+          "answer": "berries",
+          "wrong": [
+            "berrys",
+            "berryes",
+            "berry's"
+          ],
+          "why": "Change y to i and add es."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>foot</b>?",
+          "answer": "feet",
+          "wrong": [
+            "foots",
+            "feets",
+            "footes"
+          ],
+          "why": "Foot is special: one foot, two feet."
+        },
+        {
+          "type": "choice",
+          "q": "What is the plural of <b>goose</b>?",
+          "answer": "geese",
+          "wrong": [
+            "gooses",
+            "geeses",
+            "goosies"
+          ],
+          "why": "Goose is special: one goose, many geese."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence uses the right plural?",
+          "answer": "Three deer ran across the road.",
+          "wrong": [
+            "Three deers ran across the road.",
+            "Three deeres ran across the road.",
+            "Three deer's ran across the road."
+          ],
+          "why": "Deer stays the same for one or many."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the plural noun.",
+          "sentence": "The boxes were heavy.",
+          "answer": [
+            "boxes"
+          ],
+          "why": "Boxes means more than one box."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the plural that is spelled wrong.",
+          "sentence": "We saw two foxs in the field.",
+          "answer": [
+            "foxs"
+          ],
+          "why": "It should be foxes."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the plural that is spelled wrong.",
+          "sentence": "My little brother lost two tooths.",
+          "answer": [
+            "tooths"
+          ],
+          "why": "It should be teeth."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two plural nouns.",
+          "sentence": "The children fed the geese.",
+          "answer": [
+            "children",
+            "geese"
+          ],
+          "why": "Children and geese are special plurals."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the plural that is spelled wrong.",
+          "sentence": "The puppys chased a ball.",
+          "answer": [
+            "puppys"
+          ],
+          "why": "It should be puppies: change y to i and add es."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the plural noun.",
+          "sentence": "A family of mice lived in the barn.",
+          "answer": [
+            "mice"
+          ],
+          "why": "Mice means more than one mouse."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the plural that is spelled wrong.",
+          "sentence": "We packed our lunchs for the trip.",
+          "answer": [
+            "lunchs"
+          ],
+          "why": "It should be lunches."
+        },
+        {
+          "type": "choice",
+          "q": "Which word stays the same when there is more than one?",
+          "answer": "sheep",
+          "wrong": [
+            "cow",
+            "horse",
+            "goat"
+          ],
+          "why": "One sheep, two sheep."
+        }
+      ]
+    },
+    {
+      "id": "g3-pronouns",
+      "title": "Pronouns",
+      "emoji": "👉",
+      "lesson": [
+        {
+          "heading": "What is a pronoun?",
+          "text": "A <b>pronoun</b> takes the place of a noun so we do not repeat it: <i>Lily</i> loves hockey, and <b>she</b> plays every Saturday."
+        },
+        {
+          "heading": "Doing the action",
+          "text": "Use <b>I, you, he, she, it, we, they</b> for who does the action: <b>We</b> built a fort."
+        },
+        {
+          "heading": "After the action",
+          "text": "Use <b>me, you, him, her, it, us, them</b> after a verb or a word like <i>to</i> or <i>for</i>: Dad drove <b>us</b>. Give it to <b>me</b>."
+        },
+        {
+          "heading": "Showing who owns",
+          "text": "<b>my, your, his, her, its, our, their</b> show who owns something: <b>its</b> tail, <b>our</b> class."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which pronoun can take the place of <b>Maria</b>? <i>Maria plays the piano.</i>",
+          "answer": "She",
+          "wrong": [
+            "He",
+            "It",
+            "They"
+          ],
+          "why": "Maria is one girl, so we use she."
+        },
+        {
+          "type": "choice",
+          "q": "Which pronoun can take the place of <b>the bikes</b>? <i>The bikes are in the garage.</i>",
+          "answer": "They",
+          "wrong": [
+            "It",
+            "He",
+            "We"
+          ],
+          "why": "The bikes are more than one thing, so we use they."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a pronoun?",
+          "answer": "we",
+          "wrong": [
+            "went",
+            "wet",
+            "west"
+          ],
+          "why": "We takes the place of names, like Sam and I."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Jake and I built a snow fort.",
+          "wrong": [
+            "Jake and me built a snow fort.",
+            "Me and Jake built a snow fort.",
+            "Him and Jake built a snow fort."
+          ],
+          "why": "Use I for someone doing the action. Try it alone: I built a snow fort."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Grandpa gave the book to me.",
+          "wrong": [
+            "Grandpa gave the book to I.",
+            "Grandpa gave the book to we.",
+            "Grandpa gave the book to she."
+          ],
+          "why": "After to, use me."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the pronoun: <i>The dog wagged ___ tail.</i>",
+          "answer": "its",
+          "wrong": [
+            "it's",
+            "their",
+            "its'"
+          ],
+          "why": "Its shows the tail belongs to the dog. It's means it is."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the pronoun: <i>Ben and Ali said ___ were hungry.</i>",
+          "answer": "they",
+          "wrong": [
+            "them",
+            "he",
+            "it"
+          ],
+          "why": "Ben and Ali are two people doing something, so we use they."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the pronoun for Sara: <i>Please give the ball to ___.</i>",
+          "answer": "her",
+          "wrong": [
+            "she",
+            "he",
+            "it"
+          ],
+          "why": "After to, use her."
+        },
+        {
+          "type": "choice",
+          "q": "Which pronoun can take the place of <b>my friends and I</b>? <i>My friends and I went sledding.</i>",
+          "answer": "We",
+          "wrong": [
+            "They",
+            "Us",
+            "You"
+          ],
+          "why": "My friends and I includes me, so we use we."
+        },
+        {
+          "type": "choice",
+          "q": "Which pronoun can take the place of <b>the snowball</b>? <i>The snowball melted in the sun.</i>",
+          "answer": "It",
+          "wrong": [
+            "He",
+            "She",
+            "They"
+          ],
+          "why": "A snowball is one thing, so we use it."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the pronoun: <i>This is ___ classroom. It belongs to us.</i>",
+          "answer": "our",
+          "wrong": [
+            "we",
+            "us",
+            "ours'"
+          ],
+          "why": "Our shows the classroom belongs to us."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the pronoun: <i>Noah fell, so I helped ___.</i>",
+          "answer": "him",
+          "wrong": [
+            "he",
+            "his",
+            "it"
+          ],
+          "why": "After the action helped, use him."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the pronoun.",
+          "sentence": "She painted a picture.",
+          "answer": [
+            "She"
+          ],
+          "why": "She takes the place of a girl’s name."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two pronouns.",
+          "sentence": "We gave them some cookies.",
+          "answer": [
+            "We",
+            "them"
+          ],
+          "why": "We and them take the place of names."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the pronoun.",
+          "sentence": "Dad drove us to the rink.",
+          "answer": [
+            "us"
+          ],
+          "why": "Us takes the place of the names of the people Dad drove."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the pronoun that is wrong.",
+          "sentence": "Me and my sister walked to school.",
+          "answer": [
+            "Me"
+          ],
+          "why": "It should be: My sister and I walked to school."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two pronouns.",
+          "sentence": "He lost his mitten.",
+          "answer": [
+            "He",
+            "his"
+          ],
+          "why": "He and his take the place of a boy’s name."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the pronoun that is wrong.",
+          "sentence": "Mom made lunch for Kai and I.",
+          "answer": [
+            "I"
+          ],
+          "why": "After for, use me: for Kai and me."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the pronoun.",
+          "sentence": "The cat licked its paw.",
+          "answer": [
+            "its"
+          ],
+          "why": "Its shows the paw belongs to the cat."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence uses a pronoun so a name is not repeated?",
+          "answer": "Lily loves hockey, and she plays every Saturday.",
+          "wrong": [
+            "Lily loves hockey, and Lily plays every Saturday.",
+            "Lily loves hockey every Saturday.",
+            "Lily, Lily loves hockey."
+          ],
+          "why": "She takes the place of Lily the second time."
+        }
+      ]
+    },
+    {
+      "id": "g3-verbs",
+      "title": "Verbs and tense",
+      "emoji": "⏰",
+      "lesson": [
+        {
+          "heading": "What is a verb?",
+          "text": "A <b>verb</b> shows an action (run, bake, throw) or a state of being (is, are, was)."
+        },
+        {
+          "heading": "Past, present, future",
+          "text": "<b>Past</b>: it already happened (I walk<b>ed</b>). <b>Present</b>: it happens now (I walk, she walk<b>s</b>). <b>Future</b>: it will happen (I <b>will</b> walk)."
+        },
+        {
+          "heading": "Tricky past verbs",
+          "text": "Some verbs do not use -ed in the past: run → <b>ran</b>, go → <b>went</b>, see → <b>saw</b>, eat → <b>ate</b>, swim → <b>swam</b>, write → <b>wrote</b>, fly → <b>flew</b>, build → <b>built</b>."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which word is a verb?",
+          "answer": "climbed",
+          "wrong": [
+            "climber",
+            "ladder",
+            "tall"
+          ],
+          "why": "Climbed shows an action."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is in the past tense?",
+          "answer": "We walked to the park.",
+          "wrong": [
+            "We walk to the park.",
+            "We will walk to the park.",
+            "We are walking to the park."
+          ],
+          "why": "Walked ends in -ed and tells about the past."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is in the future tense?",
+          "answer": "I will play outside.",
+          "wrong": [
+            "I played outside.",
+            "I play outside.",
+            "I am playing outside."
+          ],
+          "why": "Will play tells about the future."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is in the present tense?",
+          "answer": "The baby sleeps.",
+          "wrong": [
+            "The baby slept.",
+            "The baby will sleep.",
+            "The baby sleeped."
+          ],
+          "why": "Sleeps tells what happens now."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>Yesterday we ___ around the track. (run)</i>",
+          "answer": "ran",
+          "wrong": [
+            "runned",
+            "run",
+            "runs"
+          ],
+          "why": "The past of run is ran."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>Last week, Mom ___ to the store. (go)</i>",
+          "answer": "went",
+          "wrong": [
+            "goed",
+            "go",
+            "gone"
+          ],
+          "why": "The past of go is went."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>Yesterday I ___ a moose. (see)</i>",
+          "answer": "saw",
+          "wrong": [
+            "seed",
+            "seen",
+            "sees"
+          ],
+          "why": "The past of see is saw."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>I ___ my lunch at noon yesterday. (eat)</i>",
+          "answer": "ate",
+          "wrong": [
+            "eated",
+            "eats",
+            "eaten"
+          ],
+          "why": "The past of eat is ate."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>Tomorrow, we ___ to the museum.</i>",
+          "answer": "will go",
+          "wrong": [
+            "went",
+            "goed",
+            "going"
+          ],
+          "why": "Tomorrow is the future, so we use will go."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>Last summer, I ___ in the lake. (swim)</i>",
+          "answer": "swam",
+          "wrong": [
+            "swimmed",
+            "swims",
+            "swum"
+          ],
+          "why": "The past of swim is swam."
+        },
+        {
+          "type": "choice",
+          "q": "Fill in: <i>She ___ a card to her grandma last week. (write)</i>",
+          "answer": "wrote",
+          "wrong": [
+            "writed",
+            "writes",
+            "written"
+          ],
+          "why": "The past of write is wrote."
+        },
+        {
+          "type": "choice",
+          "q": "Which verb does NOT show an action?",
+          "answer": "is",
+          "wrong": [
+            "hop",
+            "bake",
+            "throw"
+          ],
+          "why": "Is is a being verb. It tells what something is."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb.",
+          "sentence": "The geese flew south.",
+          "answer": [
+            "flew"
+          ],
+          "why": "Flew is the action. It is the past of fly."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb.",
+          "sentence": "My brother laughs at my jokes.",
+          "answer": [
+            "laughs"
+          ],
+          "why": "Laughs is the action."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that is in the wrong tense.",
+          "sentence": "Yesterday I go to the dentist.",
+          "answer": [
+            "go"
+          ],
+          "why": "Yesterday is the past, so it should be went."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that is spelled wrong.",
+          "sentence": "We runned all the way home.",
+          "answer": [
+            "runned"
+          ],
+          "why": "The past of run is ran."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two words that tell about the future.",
+          "sentence": "Our class will visit the farm.",
+          "answer": [
+            "will",
+            "visit"
+          ],
+          "why": "Will visit tells about something that has not happened yet."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that is used the wrong way.",
+          "sentence": "I seen a rainbow after the storm.",
+          "answer": [
+            "seen"
+          ],
+          "why": "It should be: I saw a rainbow."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb.",
+          "sentence": "The children built a snowman.",
+          "answer": [
+            "built"
+          ],
+          "why": "Built is the action. It is the past of build."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "Last night, we ate pancakes for dinner.",
+          "wrong": [
+            "Last night, we eat pancakes for dinner.",
+            "Last night, we eated pancakes for dinner.",
+            "Last night, we will eat pancakes for dinner."
+          ],
+          "why": "Last night is the past, and the past of eat is ate."
+        }
+      ]
+    },
+    {
+      "id": "g3-agreement",
+      "title": "Subjects and verbs that match",
+      "emoji": "🤝",
+      "lesson": [
+        {
+          "heading": "One or many?",
+          "text": "The verb must match its subject. For one (he, she, it, the dog), present verbs often end in <b>s</b>: The dog bark<b>s</b>. For many, they do not: The dogs bark."
+        },
+        {
+          "heading": "I and you",
+          "text": "With <b>I</b> and <b>you</b>, do not add s: I run. You run."
+        },
+        {
+          "heading": "Special pairs",
+          "text": "One: <b>is, was, has</b> (The bus is late.). Many: <b>are, were, have</b> (The buses are late.). With I: <b>I am</b>, I was, I have."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>The bird ___ in the tree.</i>",
+          "answer": "sings",
+          "wrong": [
+            "sing",
+            "singing",
+            "are sing"
+          ],
+          "why": "One bird, so the verb ends in s."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>The birds ___ in the tree.</i>",
+          "answer": "sing",
+          "wrong": [
+            "sings",
+            "singes",
+            "is sing"
+          ],
+          "why": "Many birds, so no s."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>My friends ___ coming over.</i>",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "am",
+            "be"
+          ],
+          "why": "Friends is many, so we use are."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>She ___ a red toque.</i>",
+          "answer": "has",
+          "wrong": [
+            "have",
+            "haves",
+            "having"
+          ],
+          "why": "She is one person, so we use has."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>I ___ eight years old.</i>",
+          "answer": "am",
+          "wrong": [
+            "is",
+            "are",
+            "be"
+          ],
+          "why": "With I, we use am."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>Yesterday, the kittens ___ hungry.</i>",
+          "answer": "were",
+          "wrong": [
+            "was",
+            "is",
+            "be"
+          ],
+          "why": "Kittens is many and it was yesterday, so we use were."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>He ___ his teeth every night.</i>",
+          "answer": "brushes",
+          "wrong": [
+            "brush",
+            "brushs",
+            "brushing"
+          ],
+          "why": "He is one person, and brush adds es."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "The boys play hockey.",
+          "wrong": [
+            "The boys plays hockey.",
+            "The boy play hockey.",
+            "The boys is play hockey."
+          ],
+          "why": "Boys is many, so play has no s."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "My cat sleeps on my bed.",
+          "wrong": [
+            "My cat sleep on my bed.",
+            "My cats sleeps on my bed.",
+            "My cat sleepies on my bed."
+          ],
+          "why": "One cat, so sleeps ends in s."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>You ___ my best friend.</i>",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "am",
+            "be"
+          ],
+          "why": "With you, we use are."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>Dad and Mom ___ cooking dinner.</i>",
+          "answer": "are",
+          "wrong": [
+            "is",
+            "am",
+            "was"
+          ],
+          "why": "Dad and Mom are two people, so we use are."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the verb: <i>The bus ___ late today.</i>",
+          "answer": "is",
+          "wrong": [
+            "are",
+            "were",
+            "am"
+          ],
+          "why": "One bus, so we use is."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "The dogs barks at the mail carrier.",
+          "answer": [
+            "barks"
+          ],
+          "why": "Dogs is many, so it should be bark."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "My sister play the violin.",
+          "answer": [
+            "play"
+          ],
+          "why": "Sister is one, so it should be plays."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "The cookies is in the jar.",
+          "answer": [
+            "is"
+          ],
+          "why": "Cookies is many, so it should be are."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "We was late for school.",
+          "answer": [
+            "was"
+          ],
+          "why": "With we, use were."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "He have a new bike.",
+          "answer": [
+            "have"
+          ],
+          "why": "He is one, so it should be has."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "The trees loses their leaves in the fall.",
+          "answer": [
+            "loses"
+          ],
+          "why": "Trees is many, so it should be lose."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the verb that does not match its subject.",
+          "sentence": "The horse run in the field.",
+          "answer": [
+            "run"
+          ],
+          "why": "Horse is one, so it should be runs."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "The puppy chews my slippers.",
+          "wrong": [
+            "The puppy chew my slippers.",
+            "The puppies chews my slippers.",
+            "The puppy chewing my slippers."
+          ],
+          "why": "One puppy, so chews ends in s."
+        }
+      ]
+    },
+    {
+      "id": "g3-adj-adv",
+      "title": "Adjectives and adverbs",
+      "emoji": "🎨",
+      "lesson": [
+        {
+          "heading": "Adjectives describe nouns",
+          "text": "An <b>adjective</b> tells more about a noun: what kind, what colour or how many. A <b>fluffy</b> cat. <b>Three</b> red apples."
+        },
+        {
+          "heading": "Comparing with -er and -est",
+          "text": "Use <b>-er</b> to compare two things (tall<b>er</b>) and <b>-est</b> for three or more (tall<b>est</b>). Some change: good → <b>better</b> → <b>best</b>; big → bi<b>gg</b>er → bi<b>gg</b>est."
+        },
+        {
+          "heading": "Adverbs describe verbs",
+          "text": "An <b>adverb</b> tells how, when or where something happens. Many end in <b>-ly</b>: The turtle walked <b>slowly</b>. We will skate <b>tomorrow</b>."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which word is an adjective?",
+          "answer": "fluffy",
+          "wrong": [
+            "jumped",
+            "quickly",
+            "kitten"
+          ],
+          "why": "Fluffy describes a noun, like a fluffy kitten."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is an adverb?",
+          "answer": "quietly",
+          "wrong": [
+            "quiet",
+            "library",
+            "whisper"
+          ],
+          "why": "Quietly tells how something is done."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the adjective: <i>We built a ___ snowman.</i>",
+          "answer": "huge",
+          "wrong": [
+            "hugely",
+            "hug",
+            "hugging"
+          ],
+          "why": "Huge describes the snowman."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the adverb: <i>The turtle walked ___.</i>",
+          "answer": "slowly",
+          "wrong": [
+            "slow",
+            "slower",
+            "slowest"
+          ],
+          "why": "Slowly tells how the turtle walked."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word that compares two dogs: <i>My dog is ___ than your dog.</i>",
+          "answer": "bigger",
+          "wrong": [
+            "big",
+            "biggest",
+            "more big"
+          ],
+          "why": "Comparing two things uses -er: bigger."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>This is the ___ day of the year.</i>",
+          "answer": "coldest",
+          "wrong": [
+            "colder",
+            "cold",
+            "more coldest"
+          ],
+          "why": "Comparing one day with all the others uses -est."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>Ali is ___ than his brother.</i>",
+          "answer": "taller",
+          "wrong": [
+            "tallest",
+            "tall",
+            "more taller"
+          ],
+          "why": "Comparing two people uses -er: taller."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "This is the best pizza ever!",
+          "wrong": [
+            "This is the goodest pizza ever!",
+            "This is the bestest pizza ever!",
+            "This is the better pizza ever!"
+          ],
+          "why": "Good changes to better and best."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the adverb that tells HOW: <i>She sang ___.</i>",
+          "answer": "loudly",
+          "wrong": [
+            "loud",
+            "song",
+            "singer"
+          ],
+          "why": "Loudly tells how she sang."
+        },
+        {
+          "type": "choice",
+          "q": "Which adjective tells HOW MANY?",
+          "answer": "three",
+          "wrong": [
+            "red",
+            "soft",
+            "happy"
+          ],
+          "why": "Three tells how many."
+        },
+        {
+          "type": "choice",
+          "q": "What does an adjective describe?",
+          "answer": "a noun",
+          "wrong": [
+            "a verb",
+            "a period",
+            "a comma"
+          ],
+          "why": "Adjectives tell more about nouns."
+        },
+        {
+          "type": "choice",
+          "q": "What does an adverb often describe?",
+          "answer": "a verb",
+          "wrong": [
+            "a noun",
+            "a capital letter",
+            "a question mark"
+          ],
+          "why": "Adverbs tell how, when or where an action happens."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the adjective.",
+          "sentence": "A red cardinal sat on the fence.",
+          "answer": [
+            "red"
+          ],
+          "why": "Red describes the cardinal."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two adjectives.",
+          "sentence": "The small puppy has soft fur.",
+          "answer": [
+            "small",
+            "soft"
+          ],
+          "why": "Small describes the puppy and soft describes the fur."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the adverb.",
+          "sentence": "The children played happily.",
+          "answer": [
+            "happily"
+          ],
+          "why": "Happily tells how the children played."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the adverb.",
+          "sentence": "Grandpa carefully carried the cake.",
+          "answer": [
+            "carefully"
+          ],
+          "why": "Carefully tells how Grandpa carried the cake."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that compares.",
+          "sentence": "The giraffe is taller than the zebra.",
+          "answer": [
+            "taller"
+          ],
+          "why": "Taller compares two animals."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the comparing word that is wrong.",
+          "sentence": "My hat is gooder than yours.",
+          "answer": [
+            "gooder"
+          ],
+          "why": "It should be better."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the adverb that tells WHEN.",
+          "sentence": "We will go skating tomorrow.",
+          "answer": [
+            "tomorrow"
+          ],
+          "why": "Tomorrow tells when we will go."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence uses an adverb?",
+          "answer": "The fox ran quickly into the woods.",
+          "wrong": [
+            "The quick fox ran into the woods.",
+            "The fox ran into the dark woods.",
+            "The red fox ran into the woods."
+          ],
+          "why": "Quickly tells how the fox ran."
+        }
+      ]
+    },
+    {
+      "id": "g3-joining",
+      "title": "Joining words and place words",
+      "emoji": "🔗",
+      "lesson": [
+        {
+          "heading": "Joining words",
+          "text": "<b>And, but, or, so</b> are joining words (conjunctions). <i>And</i> adds, <i>but</i> shows something different, <i>or</i> gives a choice, <i>so</i> tells what happened because of it."
+        },
+        {
+          "heading": "Making compound sentences",
+          "text": "Join two sentences with a comma and a joining word: Sara likes soccer<b>, and</b> Tom likes hockey."
+        },
+        {
+          "heading": "Place and time words",
+          "text": "<b>Prepositions</b> show where or when: in, on, under, over, behind, beside, before, after. The cat is <b>under</b> the bed. We read <b>after</b> supper."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Choose the joining word: <i>I like apples ___ bananas.</i>",
+          "answer": "and",
+          "wrong": [
+            "but",
+            "so",
+            "under"
+          ],
+          "why": "And adds one more thing."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the joining word: <i>I wanted to swim, ___ the pool was closed.</i>",
+          "answer": "but",
+          "wrong": [
+            "so",
+            "or",
+            "under"
+          ],
+          "why": "But shows something different from what you wanted."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the joining word: <i>Do you want juice ___ milk?</i>",
+          "answer": "or",
+          "wrong": [
+            "so",
+            "but",
+            "on"
+          ],
+          "why": "Or gives a choice."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the joining word: <i>It started to snow, ___ we put on our boots.</i>",
+          "answer": "so",
+          "wrong": [
+            "or",
+            "but",
+            "behind"
+          ],
+          "why": "So tells what we did because it snowed."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence joins two ideas correctly?",
+          "answer": "I am tired, so I will go to bed.",
+          "wrong": [
+            "I am tired so, I will go to bed.",
+            "I am tired I will go to bed so.",
+            "I am tired, or I will go to bed."
+          ],
+          "why": "The comma comes before so, and so tells what happens because I am tired."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a preposition (a place word)?",
+          "answer": "under",
+          "wrong": [
+            "happy",
+            "jump",
+            "and"
+          ],
+          "why": "Under tells where something is."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the place word: <i>The cat is hiding ___ the bed.</i>",
+          "answer": "under",
+          "wrong": [
+            "and",
+            "so",
+            "quickly"
+          ],
+          "why": "Under tells where the cat is hiding."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the time word: <i>We brush our teeth ___ breakfast.</i>",
+          "answer": "after",
+          "wrong": [
+            "but",
+            "or",
+            "beside"
+          ],
+          "why": "After tells when we brush our teeth."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is a compound sentence?",
+          "answer": "Sara likes soccer, and Tom likes hockey.",
+          "wrong": [
+            "Sara and Tom like sports.",
+            "Sara likes soccer and hockey.",
+            "Sara likes soccer."
+          ],
+          "why": "It joins two complete sentences with a comma and and."
+        },
+        {
+          "type": "choice",
+          "q": "Where does the comma go when you join two sentences?",
+          "answer": "Before the joining word",
+          "wrong": [
+            "After the joining word",
+            "At the very end",
+            "Before the first word"
+          ],
+          "why": "Sara likes soccer, and Tom likes hockey."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the place word: <i>The picture hangs ___ the wall.</i>",
+          "answer": "on",
+          "wrong": [
+            "but",
+            "so",
+            "or"
+          ],
+          "why": "On tells where the picture is."
+        },
+        {
+          "type": "choice",
+          "q": "Which joining word gives a choice?",
+          "answer": "or",
+          "wrong": [
+            "so",
+            "but",
+            "and"
+          ],
+          "why": "Or gives a choice: this or that."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the joining word.",
+          "sentence": "I can draw, but I cannot paint.",
+          "answer": [
+            "but"
+          ],
+          "why": "But joins two different ideas."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the place word.",
+          "sentence": "The ball rolled behind the couch.",
+          "answer": [
+            "behind"
+          ],
+          "why": "Behind tells where the ball rolled."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the joining word.",
+          "sentence": "Dad was hungry, so he made a sandwich.",
+          "answer": [
+            "so"
+          ],
+          "why": "So tells what Dad did because he was hungry."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the place word.",
+          "sentence": "We had a picnic beside the river.",
+          "answer": [
+            "beside"
+          ],
+          "why": "Beside tells where the picnic was."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the two joining words.",
+          "sentence": "We can paint or draw, and then we can play.",
+          "answer": [
+            "or",
+            "and"
+          ],
+          "why": "Or gives a choice, and and adds another idea."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the place word.",
+          "sentence": "The plane flew over the mountains.",
+          "answer": [
+            "over"
+          ],
+          "why": "Over tells where the plane flew."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that tells when.",
+          "sentence": "We went sledding after school.",
+          "answer": [
+            "after"
+          ],
+          "why": "After tells when we went sledding."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence uses the joining word correctly?",
+          "answer": "The movie was long, but it was funny.",
+          "wrong": [
+            "The movie was long, or it was funny.",
+            "The movie was long, so it was funny.",
+            "The movie was long, but."
+          ],
+          "why": "But joins two ideas that are different."
+        }
+      ]
+    },
+    {
+      "id": "g3-homophones",
+      "title": "Sound-alike words",
+      "emoji": "👂",
+      "lesson": [
+        {
+          "heading": "Same sound, different meaning",
+          "text": "<b>Homophones</b> sound the same but are spelled differently and mean different things."
+        },
+        {
+          "heading": "to, too, two",
+          "text": "<b>to</b> = toward (go <b>to</b> school). <b>too</b> = also, or more than enough (me <b>too</b>; <b>too</b> cold). <b>two</b> = the number 2."
+        },
+        {
+          "heading": "there, their, they're",
+          "text": "<b>there</b> = a place (over <b>there</b>). <b>their</b> = belongs to them (<b>their</b> boots). <b>they're</b> = they are."
+        },
+        {
+          "heading": "your, you're, its, it's",
+          "text": "<b>your</b> = belongs to you. <b>you're</b> = you are. <b>its</b> = belongs to it. <b>it's</b> = it is."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>I have ___ sisters.</i>",
+          "answer": "two",
+          "wrong": [
+            "to",
+            "too",
+            "tow"
+          ],
+          "why": "Two is the number 2."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>We are going ___ the park.</i>",
+          "answer": "to",
+          "wrong": [
+            "two",
+            "too",
+            "toe"
+          ],
+          "why": "To means toward the park."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>Can I come ___?</i>",
+          "answer": "too",
+          "wrong": [
+            "to",
+            "two",
+            "toe"
+          ],
+          "why": "Too means also."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>The kids put on ___ skates.</i>",
+          "answer": "their",
+          "wrong": [
+            "there",
+            "they're",
+            "thier"
+          ],
+          "why": "Their means the skates belong to them."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>___ going to be late!</i>",
+          "answer": "They're",
+          "wrong": [
+            "Their",
+            "There",
+            "Thier"
+          ],
+          "why": "They're means they are."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>Put the box over ___.</i>",
+          "answer": "there",
+          "wrong": [
+            "their",
+            "they're",
+            "thare"
+          ],
+          "why": "There tells a place."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>Is this ___ backpack?</i>",
+          "answer": "your",
+          "wrong": [
+            "you're",
+            "yore",
+            "youre"
+          ],
+          "why": "Your means it belongs to you."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>___ my best friend.</i>",
+          "answer": "You're",
+          "wrong": [
+            "Your",
+            "Yore",
+            "Youre"
+          ],
+          "why": "You're means you are."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>___ snowing outside!</i>",
+          "answer": "It's",
+          "wrong": [
+            "Its",
+            "Its'",
+            "It"
+          ],
+          "why": "It's means it is."
+        },
+        {
+          "type": "choice",
+          "q": "Choose the word: <i>The bird flapped ___ wings.</i>",
+          "answer": "its",
+          "wrong": [
+            "it's",
+            "its'",
+            "it"
+          ],
+          "why": "Its means the wings belong to the bird."
+        },
+        {
+          "type": "choice",
+          "q": "What does <b>they're</b> mean?",
+          "answer": "they are",
+          "wrong": [
+            "over there",
+            "belongs to them",
+            "they were"
+          ],
+          "why": "They're is short for they are."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "It's too cold to swim.",
+          "wrong": [
+            "Its too cold to swim.",
+            "It's to cold to swim.",
+            "It's two cold to swim."
+          ],
+          "why": "It's means it is, and too means more than enough."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "I ate to cookies.",
+          "answer": [
+            "to"
+          ],
+          "why": "It should be two, the number."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "There dog is very friendly.",
+          "answer": [
+            "There"
+          ],
+          "why": "It should be their, because the dog belongs to them."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "Your going to love this book.",
+          "answer": [
+            "Your"
+          ],
+          "why": "It should be you're, which means you are."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "The cat licked it's paw.",
+          "answer": [
+            "it's"
+          ],
+          "why": "It should be its, because the paw belongs to the cat."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "I want to go two.",
+          "answer": [
+            "two"
+          ],
+          "why": "It should be too, which means also."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "Their is a moose in the yard.",
+          "answer": [
+            "Their"
+          ],
+          "why": "It should be there, which tells a place."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that is wrong.",
+          "sentence": "Is that you're hat?",
+          "answer": [
+            "you're"
+          ],
+          "why": "It should be your, because the hat belongs to you."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence is correct?",
+          "answer": "They're putting their boots over there.",
+          "wrong": [
+            "Their putting there boots over they're.",
+            "There putting their boots over there.",
+            "They're putting there boots over their."
+          ],
+          "why": "They're = they are, their = belongs to them, there = a place."
+        }
+      ]
+    }
+  ]
+}

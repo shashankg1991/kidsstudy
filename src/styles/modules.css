@@ -150,6 +150,7 @@
 .sci-words { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; }
 .sci-words dt { font-weight: 700; }
 .sci-words dd { margin: 0; }
+.sci-fr { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
 
 /* year plan (from the original Academic Excellence Plan) */
 .yearplan { --c: #0f766e; --tint: #f0fdfa; }
@@ -204,4 +205,65 @@
   .key { width: 26px; height: 32px; font-size: .8rem; }
   .key.space { width: 160px; }
   .type-text { font-size: 1.2rem; }
+}
+
+/* Due today (home page) */
+.due-today h2 small { font-size: .9rem; color: var(--muted); font-weight: 600; margin-left: 8px; }
+.due-today h3 { margin: 14px 0 6px; font-size: 1rem; }
+.due-list { display: grid; gap: 6px; }
+.due-item { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); text-decoration: none; background: #fff; }
+.due-item:hover { border-color: var(--c); }
+.due-item .di-label { flex: 1; }
+.due-item small { color: var(--muted); white-space: nowrap; }
+.due-item.done { background: #f0fdf4; border-color: #bbf7d0; }
+.due-item.done .di-label { color: var(--muted); }
+
+/* Spelling bee */
+.spell-card { text-align: center; }
+.spell-emoji { font-size: 4rem; line-height: 1.2; }
+.spell-sentence { font-size: 1.25rem; margin: 12px 0; }
+.row.center { justify-content: center; }
+.spell-type { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 10px; }
+.spell-input { font-size: 1.6rem; padding: 10px 14px; border: 2px solid var(--line); border-radius: 12px; width: min(360px, 90%); text-align: center; letter-spacing: .05em; }
+.spell-input:focus { outline: none; border-color: var(--c); }
+.accent-row { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.accent-row .acc { min-width: 40px; font-size: 1.1rem; }
+.spell-tiles { margin-top: 12px; }
+.slots, .tiles { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 12px 0; }
+.slot { width: 64px; height: 72px; border: 3px dashed #cbd5e1; border-radius: 12px; background: #fff; font-size: 2.2rem; font-weight: 800; color: var(--ink); }
+.slot.full { border-style: solid; border-color: var(--c); background: var(--tint); cursor: pointer; }
+.tile { width: 64px; height: 64px; border-radius: 12px; border: 2px solid #f59e0b; background: #fef3c7; font-size: 2rem; font-weight: 800; color: #92400e; cursor: pointer; box-shadow: 0 3px 0 #f59e0b; }
+.tile:disabled { opacity: .25; box-shadow: none; cursor: default; }
+.spell-correct { font-size: 2rem; font-weight: 800; letter-spacing: .08em; margin: 6px 0; }
+.spell-correct .miss { color: var(--bad); text-decoration: underline; }
+.spell-results { columns: 2; padding-left: 18px; }
+.spell-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 14px 0; }
+.spell-word { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; font: inherit; }
+.spell-word:hover { border-color: var(--c); }
+.sw-emoji { font-size: 2rem; }
+.sw-word { font-size: 1.35rem; font-weight: 800; }
+.hidden-words .sw-word, .hidden-words .sw-emoji, .hidden-words small { visibility: hidden; }
+.topic-card.challenge { border-color: #f59e0b; }
+.pledge { font-size: 1.15rem; background: #fef9c3; border-radius: 10px; padding: 10px; }
+.print-list li { margin: 6px 0; }
+.answer-lines { padding-left: 28px; }
+.answer-lines li { height: 2.6em; border-bottom: 1px solid #94a3b8; margin-bottom: 4px; }
+@media print {
+  .topbar, .crumbs, .no-print { display: none !important; }
+  body { background: #fff; }
+  .page-break { break-before: page; }
+  .print-sheet h1 { font-size: 1.3rem; }
+}
+
+/* Grammar: tap the word */
+.tap-sentence { font-size: 1.45rem; line-height: 2.4; text-align: center; margin: 14px 0; }
+.tap-word { font: inherit; padding: 2px 8px; margin: 0 1px; border: 2px solid transparent; border-radius: 8px; background: #f1f5f9; cursor: pointer; color: var(--ink); }
+.tap-word.selected { border-color: var(--c); background: var(--tint); }
+.tap-word.correct { border-color: var(--good); background: #dcfce7; }
+.tap-word.wrong { border-color: var(--bad); background: #fee2e2; }
+.tap-quote { font-size: 1.2rem; font-style: italic; }
+.tap-quote .hl { background: #dcfce7; padding: 0 4px; border-radius: 4px; font-style: normal; }
+@media (max-width: 560px) {
+  .slot, .tile { width: 52px; height: 56px; font-size: 1.7rem; }
+  .spell-results { columns: 1; }
 }

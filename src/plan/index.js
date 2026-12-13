@@ -14,7 +14,9 @@ const DEFAULT_PLAN = {
     { module: 'phonics', label: 'Letter sounds game', goal: { answers: 10 } },
     { module: 'vocab', label: "Today's words", goal: { answers: 6 } },
     { module: 'math', label: 'Math', goal: { answers: 10 } },
+    { module: 'spelling', label: 'Spelling: build 5 words', goal: { answers: 5 } },
     { module: 'coding', label: 'One coding puzzle', goal: { done: 1 } },
+    { module: 'grammar', label: 'Sentence game', goal: { answers: 6 }, optional: true },
     { module: 'science', label: 'Science lesson (2–3 times a week)', goal: { done: 1 }, optional: true },
     { module: 'typing', label: 'Find the letter', goal: { done: 1 }, optional: true },
   ],
@@ -23,6 +25,8 @@ const DEFAULT_PLAN = {
     { module: 'math', label: 'Math practice or a sprint', goal: { answers: 15 } },
     { module: 'ccat', label: 'CCAT puzzles', goal: { answers: 10 } },
     { module: 'vocab', label: "Today's words (English or French)", goal: { answers: 8 } },
+    { module: 'spelling', label: 'Spelling list or dictée', goal: { answers: 10 } },
+    { module: 'grammar', label: 'Grammar practice', goal: { answers: 8 } },
     { module: 'coding', label: 'Two coding puzzles', goal: { done: 2 } },
     { module: 'typing', label: 'A typing lesson', goal: { done: 1 } },
     { module: 'science', label: 'Science lesson or quiz', goal: { done: 1 }, optional: true },
@@ -188,7 +192,27 @@ export function register() {
   route('plan/reading', readingPage);
 }
 
+// The "Due today" card on the home page: today's checklist, plus reviews other modules report as due
+// (a module's info.due() returns [{ label, n, href }]).
+function homeCard() {
+  const d = today();
+  const items = planFor();
+  const core = items.filter((x) => !x.optional);
+  const left = core.filter((x) => progressOf(x, d).pct < 1);
+  const reviews = modules.flatMap((m) => (m.due ? m.due(activeTrack()) || [] : [])).filter((r) => r.n > 0);
+  const row = (x) => {
+    const pr = progressOf(x, d);
+    const mod = modules.find((m) => m.id === x.module) || { emoji: '📚', href: HREF[x.module] || '#/' };
+    return `<a class="due-item ${pr.pct >= 1 ? 'done' : ''}" href="${HREF[x.module] || mod.href}"><span>${pr.pct >= 1 ? '✅' : '⬜'}</span><span>${mod.emoji}</span><span class="di-label">${U.esc(x.label)}${x.optional ? ' <small class="muted">(bonus)</small>' : ''}</span><small>${pr.have}/${pr.goal} ${unitWord[pr.unit]}</small></a>`;
+  };
+  return `<section class="card due-today"><h2>📌 Due today ${left.length ? `<small>${core.length - left.length} of ${core.length} done</small>` : '<small>🎉 all done!</small>'}</h2>
+<div class="due-list">${items.map(row).join('')}</div>
+${reviews.length ? `<h3>🔁 Ready to review</h3><div class="due-list">${reviews.map((r) => `<a class="due-item" href="${r.href}"><span>🔁</span><span class="di-label">${U.esc(r.label)}</span><small>${r.n} word${r.n === 1 ? '' : 's'}</small></a>`).join('')}</div>` : ''}
+<div class="row"><a class="btn small" href="#/plan">Open today's plan</a><a class="btn small" href="#/plan/edit">Change the plan</a></div></section>`;
+}
+
 export const info = {
+  homeCard,
   id: 'plan',
   href: '#/plan',
   emoji: '📅',

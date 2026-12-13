@@ -4,15 +4,17 @@ A small website for practising at home, built for two children: one in kindergar
 
 | Module | For | What it has |
 |---|---|---|
-| 📅 Today and reading log | Both | A daily checklist that ticks itself as the child works, a 7-day view, and a reading log (books, minutes, a 14-day chart) |
+| 📅 Today and reading log | Both | A daily checklist that ticks itself as the child works (also shown on the home page as "Due today", with words due for review), a 7-day view, and a reading log (books, minutes, a 14-day chart) |
 | 🗓️ Year plan | Both | The original 5-year Academic Excellence Plan: a weekly rhythm per year, 7 different days (Monday–Sunday) by season, each session tagged Parent, Tutor or Self-directed with steps and materials, book lists that feed the reading log, milestones, and the Ottawa resource library |
 | 🏅 Check-ups | Both | Tests of what has been learned in each module, unlocked after practice; 80% earns a badge |
+| 🐝 Spelling bee | Both | Kindergarten: hear a word, build it from letter tiles (15 lists). Grade 3: hear the word in a sentence and type it, 33 English lists by spelling pattern (Canadian spelling) and 22 French dictées with accent buttons. Missed words come back on later days; a Spell-a-thon with family pledges; printable sheets |
+| ✏️ Grammar | Both | Kindergarten: sentence games read aloud (capitals, periods, naming and action words). Grade 3: Ontario English grammar and conventions, and French grammar for immersion (le/la, un/une, plurals, agreement, être, avoir, -er verbs, questions). Multiple choice and "tap the word" |
 | 🔢 Math | Both | Kindergarten: counting, numbers, ten frames, adding, taking away, shapes, patterns, measuring. Grade 3: 12 Ontario curriculum topics. Both: 60-second fact sprints |
 | 🤖 Coding | Both | 100 robot-maze puzzles. Kindergarten: arrow sequences, stars, debugging, repeat. Grade 3: turning, debugging, loops, nested loops, functions, if/until, with a Python-style code view |
 | 🔬 Science | Both | 14 kindergarten and 18 Grade 3 (Ontario) units: lessons read aloud, wow facts, a home experiment, key words and a quiz |
 | ⌨️ Typing | Both | Kindergarten: find the letter, type small picture words. Grade 3: 13 touch-typing lessons and a 1-minute speed test |
 | 🧠 CCAT prep | Grade 3 | A lesson and practice for each of the 9 CCAT-7 question types, plus 10 fixed full-length tests (170 questions, 9 timed sections of 10 minutes), one part at a time, or a 15-minute quick mix |
-| 🌍 IB prep | Grade 3 and up | Multi-step math word problems, 22 reading passages, paragraph writing, and a roadmap for Ontario IB entry |
+| 🌍 IB prep | Grade 3 and up | Multi-step math word problems, 22 reading passages, paragraph writing, and a roadmap for parents: Ottawa IB schools (OCDSB, CEPEO, French Catholic, independent) and how entry works |
 | 🔤 Letter sounds | Kindergarten | 31 sounds (a to z, qu, sh, ch, th, ng, ck), up to 100 words each with tap-to-hear, a listening game, and matching big and small letters |
 | 🗣️ Words · Mots | Both | English and French word lists (200 for kindergarten, 300 for Grade 3, in each language), with pictures, pronunciation, a daily review and quizzes |
 
@@ -124,6 +126,8 @@ src/science/          science units
 src/typing/           typing games, lessons and speed test
 src/plan/             today's plan and reading log
 src/yearplan/         5-year plan, day explorer, resources (data in content/yearplan/)
+src/spelling/         spelling bee: lists, tests (tiles or typing), review, Spell-a-thon, print (content/spelling/)
+src/grammar/          grammar lessons and practice, choice and tap questions (content/grammar/)
 src/parent/           children (profiles), cloud sign-in, add questions
 src/core/checkup.js   check-ups (tests of what was learned)
 src/core/cloud.js     Supabase sync (optional)

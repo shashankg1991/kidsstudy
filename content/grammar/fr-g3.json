@@ -1,0 +1,234 @@
+{
+  "lang": "fr",
+  "level": "g3",
+  "title": "Grammaire · 3e année",
+  "topics": [
+    {
+      "id": "f3-le-la-les",
+      "title": "Le, la, l' ou les ?",
+      "titleEn": "The: le, la, l' or les",
+      "emoji": "⚖️",
+      "lesson": [
+        { "heading": "Chaque nom a un genre", "text": "En français, chaque nom est <b>masculin</b> ou <b>féminin</b>. On dit <b>le</b> soleil (masculin) et <b>la</b> lune (féminin).", "en": "In French, every noun is masculine or feminine. We say le soleil (the sun, masculine) and la lune (the moon, feminine)." },
+        { "heading": "L'apostrophe", "text": "Devant une voyelle ou un <i>h</i> muet, <b>le</b> et <b>la</b> deviennent <b>l'</b> : <b>l'</b>école, <b>l'</b>hiver.", "en": "Before a vowel or a silent h, le and la become l': l'école (the school), l'hiver (the winter)." },
+        { "heading": "Plusieurs choses", "text": "Au pluriel, on utilise toujours <b>les</b> : <b>les</b> chats, <b>les</b> pommes.", "en": "For more than one thing, we always use les: les chats (the cats), les pommes (the apples)." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Choisis le bon mot : ___ soleil brille.", "answer": "Le", "wrong": ["La", "L'", "Les"], "why": "Soleil est masculin et commence par une consonne : le soleil.", "whyEn": "Soleil (sun) is masculine and starts with a consonant: le soleil." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ lune est ronde.", "answer": "La", "wrong": ["Le", "L'", "Les"], "why": "Lune est féminin : la lune.", "whyEn": "Lune (moon) is feminine: la lune." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ école est grande.", "answer": "L'", "wrong": ["Le", "La", "Les"], "why": "École commence par une voyelle, alors on écrit l'école.", "whyEn": "École (school) starts with a vowel, so we write l'école." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ enfants jouent dehors.", "answer": "Les", "wrong": ["Le", "La", "L'"], "why": "Enfants est au pluriel : les enfants.", "whyEn": "Enfants (children) is plural: les enfants." },
+        { "type": "choice", "q": "Choisis le bon mot : J'aime ___ hiver à Ottawa.", "answer": "l'", "wrong": ["le", "la", "les"], "why": "Hiver commence par un h muet : l'hiver.", "whyEn": "Hiver (winter) starts with a silent h: l'hiver." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ tuque de Léa est rouge.", "answer": "La", "wrong": ["Le", "L'", "Les"], "why": "Tuque est féminin : la tuque.", "whyEn": "Tuque (winter hat) is feminine: la tuque." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ chandail est chaud.", "answer": "Le", "wrong": ["La", "L'", "Les"], "why": "Chandail est masculin : le chandail.", "whyEn": "Chandail (sweater) is masculine: le chandail." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ arbres perdent leurs feuilles.", "answer": "Les", "wrong": ["Le", "La", "L'"], "why": "Arbres est au pluriel : les arbres.", "whyEn": "Arbres (trees) is plural: les arbres." },
+        { "type": "choice", "q": "Choisis le bon mot : Je mange ___ orange de ma boîte à lunch.", "answer": "l'", "wrong": ["le", "la", "les"], "why": "Orange commence par une voyelle : l'orange.", "whyEn": "Orange starts with a vowel: l'orange." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ maison de mon ami est bleue.", "answer": "La", "wrong": ["Le", "L'", "Les"], "why": "Maison est féminin : la maison.", "whyEn": "Maison (house) is feminine: la maison." },
+        { "type": "choice", "q": "Pourquoi écrit-on « l'ami » et pas « le ami » ?", "answer": "Ami commence par une voyelle.", "wrong": ["Ami est féminin.", "Ami est au pluriel.", "Ami est un verbe."], "why": "Devant une voyelle, le devient l'.", "whyEn": "Before a vowel, le becomes l'." },
+        { "type": "tap", "q": "Touche l'article féminin.", "sentence": "Le chien dort sous la table.", "answer": ["la"], "why": "La est féminin : la table.", "whyEn": "La is feminine: la table (the table)." },
+        { "type": "tap", "q": "Touche le nom au pluriel.", "sentence": "Le garçon lit les livres.", "answer": ["livres"], "why": "Livres est au pluriel, avec les.", "whyEn": "Livres (books) is plural, with les." },
+        { "type": "tap", "q": "Touche le mot avec une apostrophe.", "sentence": "Mon frère va à l'école en autobus.", "answer": ["l'école"], "why": "L'école a une apostrophe parce que école commence par une voyelle.", "whyEn": "L'école has an apostrophe because école starts with a vowel." },
+        { "type": "tap", "q": "Touche les deux mots qui commencent par l'.", "sentence": "L'oiseau chante dans l'arbre.", "answer": ["L'oiseau", "l'arbre"], "why": "Oiseau et arbre commencent par une voyelle.", "whyEn": "Oiseau (bird) and arbre (tree) start with a vowel." }
+      ]
+    },
+    {
+      "id": "f3-un-une",
+      "title": "Un ou une ?",
+      "titleEn": "A: un or une",
+      "emoji": "🎁",
+      "lesson": [
+        { "heading": "Un pour le masculin", "text": "On utilise <b>un</b> devant un nom masculin : <b>un</b> chat, <b>un</b> vélo.", "en": "We use un (a) before a masculine noun: un chat (a cat), un vélo (a bike)." },
+        { "heading": "Une pour le féminin", "text": "On utilise <b>une</b> devant un nom féminin : <b>une</b> tuque, <b>une</b> pomme.", "en": "We use une (a) before a feminine noun: une tuque (a winter hat), une pomme (an apple)." },
+        { "heading": "Des pour plusieurs", "text": "Au pluriel, <b>un</b> et <b>une</b> deviennent <b>des</b> : <b>des</b> chats, <b>des</b> pommes.", "en": "For more than one, un and une become des (some): des chats, des pommes." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Choisis le bon mot : J'ai ___ chat noir.", "answer": "un", "wrong": ["une", "des", "deux"], "why": "Chat est masculin et singulier : un chat.", "whyEn": "Chat (cat) is masculine and singular: un chat." },
+        { "type": "choice", "q": "Choisis le bon mot : Maman achète ___ tuque.", "answer": "une", "wrong": ["un", "des", "deux"], "why": "Tuque est féminin : une tuque.", "whyEn": "Tuque (winter hat) is feminine: une tuque." },
+        { "type": "choice", "q": "Choisis le bon mot : Il y a ___ crayons sur la table.", "answer": "des", "wrong": ["un", "une", "du"], "why": "Crayons est au pluriel : des crayons.", "whyEn": "Crayons (pencils) is plural: des crayons." },
+        { "type": "choice", "q": "Choisis le bon mot : Je vois ___ étoile dans le ciel.", "answer": "une", "wrong": ["un", "des", "deux"], "why": "Étoile est féminin : une étoile.", "whyEn": "Étoile (star) is feminine: une étoile." },
+        { "type": "choice", "q": "Choisis le bon mot : Paul a ___ vélo neuf.", "answer": "un", "wrong": ["une", "des", "deux"], "why": "Vélo est masculin : un vélo.", "whyEn": "Vélo (bike) is masculine: un vélo." },
+        { "type": "choice", "q": "Choisis le bon mot : Nous avons ___ fleurs dans le jardin.", "answer": "des", "wrong": ["un", "une", "du"], "why": "Fleurs est au pluriel : des fleurs.", "whyEn": "Fleurs (flowers) is plural: des fleurs." },
+        { "type": "choice", "q": "Choisis le bon mot : C'est ___ fille gentille.", "answer": "une", "wrong": ["un", "des", "deux"], "why": "Fille est féminin : une fille.", "whyEn": "Fille (girl) is feminine: une fille." },
+        { "type": "choice", "q": "Choisis le bon mot : C'est ___ garçon drôle.", "answer": "un", "wrong": ["une", "des", "deux"], "why": "Garçon est masculin : un garçon.", "whyEn": "Garçon (boy) is masculine: un garçon." },
+        { "type": "choice", "q": "Choisis le bon mot : Mon ami porte ___ chandail vert.", "answer": "un", "wrong": ["une", "des", "deux"], "why": "Chandail est masculin : un chandail.", "whyEn": "Chandail (sweater) is masculine: un chandail." },
+        { "type": "choice", "q": "Choisis le bon mot : Au dîner, il mange ___ banane.", "answer": "une", "wrong": ["un", "des", "deux"], "why": "Banane est féminin : une banane.", "whyEn": "Banane (banana) is feminine: une banane." },
+        { "type": "choice", "q": "Quel nom va avec « un » ?", "answer": "livre", "wrong": ["table", "maison", "chaise"], "why": "Livre est masculin : un livre.", "whyEn": "Livre (book) is masculine: un livre." },
+        { "type": "tap", "q": "Touche l'article féminin.", "sentence": "Un oiseau dort dans une cage.", "answer": ["une"], "why": "Une va avec un nom féminin : une cage.", "whyEn": "Une goes with a feminine noun: une cage." },
+        { "type": "tap", "q": "Touche le nom masculin.", "sentence": "J'ai une pomme et un biscuit.", "answer": ["biscuit"], "why": "On dit un biscuit, donc biscuit est masculin.", "whyEn": "We say un biscuit (a cookie), so biscuit is masculine." },
+        { "type": "tap", "q": "Touche le nom féminin.", "sentence": "Il y a un chien et une vache.", "answer": ["vache"], "why": "On dit une vache, donc vache est féminin.", "whyEn": "We say une vache (a cow), so vache is feminine." },
+        { "type": "tap", "q": "Touche les deux articles un et une.", "sentence": "Léa a un frère et une sœur.", "answer": ["un", "une"], "why": "Un va avec frère et une va avec sœur.", "whyEn": "Un goes with frère (brother) and une goes with sœur (sister)." }
+      ]
+    },
+    {
+      "id": "f3-pluriel",
+      "title": "Singulier et pluriel",
+      "titleEn": "Singular and plural",
+      "emoji": "🐑",
+      "lesson": [
+        { "heading": "Un ou plusieurs", "text": "Un nom au <b>singulier</b> parle d'une seule chose. Un nom au <b>pluriel</b> parle de plusieurs choses.", "en": "A singular noun names one thing. A plural noun names more than one thing." },
+        { "heading": "On ajoute un s", "text": "Souvent, on ajoute un <b>s</b> : un chat, des chat<b>s</b>. On n'entend pas le <b>s</b>, mais on l'écrit !", "en": "Often we add an s: un chat, des chats. We don't hear the s, but we write it!" },
+        { "heading": "Parfois un x", "text": "Les noms en <b>-eau</b> et <b>-eu</b> prennent un <b>x</b> : des gâteau<b>x</b>, des jeu<b>x</b>. Les noms en <b>-al</b> deviennent <b>-aux</b> : des chev<b>aux</b>.", "en": "Nouns ending in -eau and -eu take an x: des gâteaux (cakes), des jeux (games). Nouns ending in -al become -aux: des chevaux (horses)." },
+        { "heading": "Le s qui reste", "text": "Un nom qui finit déjà par <b>s</b> ne change pas : une souris, des souris.", "en": "A noun that already ends in s does not change: une souris, des souris (mice)." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Un chat, deux ___", "answer": "chats", "wrong": ["chat", "chates", "chatx"], "why": "On ajoute un s : des chats.", "whyEn": "We add an s: chats (cats)." },
+        { "type": "choice", "q": "Un gâteau, des ___", "answer": "gâteaux", "wrong": ["gâteaus", "gâteau", "gâteauxs"], "why": "Les noms en -eau prennent un x.", "whyEn": "Nouns ending in -eau take an x." },
+        { "type": "choice", "q": "Un cheval, des ___", "answer": "chevaux", "wrong": ["chevals", "chevaus", "chevales"], "why": "Cheval devient chevaux au pluriel.", "whyEn": "Cheval (horse) becomes chevaux in the plural." },
+        { "type": "choice", "q": "Un jeu, des ___", "answer": "jeux", "wrong": ["jeus", "jeu", "jeuxs"], "why": "Les noms en -eu prennent un x.", "whyEn": "Nouns ending in -eu take an x." },
+        { "type": "choice", "q": "Une souris, des ___", "answer": "souris", "wrong": ["sourises", "sourisx", "sourie"], "why": "Souris finit déjà par s, alors il ne change pas.", "whyEn": "Souris (mouse) already ends in s, so it does not change." },
+        { "type": "choice", "q": "Choisis le bon mot : Les ___ jouent au parc.", "answer": "amis", "wrong": ["ami", "amix", "amie"], "why": "Après les, le nom est au pluriel : les amis.", "whyEn": "After les, the noun is plural: les amis (friends)." },
+        { "type": "choice", "q": "Quel est le pluriel de « le hibou » ?", "answer": "les hiboux", "wrong": ["les hibous", "le hiboux", "les hibou"], "why": "Hibou prend un x au pluriel : les hiboux.", "whyEn": "Hibou (owl) takes an x in the plural: les hiboux." },
+        { "type": "choice", "q": "Un oiseau, des ___", "answer": "oiseaux", "wrong": ["oiseaus", "oiseau", "oiseauxs"], "why": "Les noms en -eau prennent un x.", "whyEn": "Nouns ending in -eau take an x." },
+        { "type": "choice", "q": "Une fleur, trois ___", "answer": "fleurs", "wrong": ["fleur", "fleurx", "fleures"], "why": "On ajoute un s : trois fleurs.", "whyEn": "We add an s: trois fleurs (three flowers)." },
+        { "type": "choice", "q": "Quelle lettre ajoute-t-on le plus souvent au pluriel ?", "answer": "s", "wrong": ["e", "t", "a"], "why": "La plupart des noms prennent un s au pluriel.", "whyEn": "Most nouns take an s in the plural." },
+        { "type": "choice", "q": "Le mot « bateaux » est…", "answer": "au pluriel", "wrong": ["au singulier", "un verbe", "un adjectif"], "why": "Bateaux finit par x : c'est le pluriel de bateau.", "whyEn": "Bateaux ends in x: it is the plural of bateau (boat)." },
+        { "type": "tap", "q": "Touche le nom au pluriel.", "sentence": "Le chat regarde les oiseaux.", "answer": ["oiseaux"], "why": "Oiseaux est au pluriel, avec les.", "whyEn": "Oiseaux (birds) is plural, with les." },
+        { "type": "tap", "q": "Touche le nom au singulier.", "sentence": "Les enfants mangent une pomme.", "answer": ["pomme"], "why": "Une pomme, c'est une seule pomme.", "whyEn": "Une pomme is only one apple." },
+        { "type": "tap", "q": "Touche les deux noms au pluriel.", "sentence": "Mes amis aiment les chevaux.", "answer": ["amis", "chevaux"], "why": "Amis et chevaux parlent de plusieurs.", "whyEn": "Amis (friends) and chevaux (horses) name more than one." },
+        { "type": "tap", "q": "Touche le nom au pluriel qui finit par x.", "sentence": "Les gâteaux de grand-maman sont délicieux.", "answer": ["gâteaux"], "why": "Gâteaux est un nom ; délicieux est un adjectif.", "whyEn": "Gâteaux (cakes) is a noun; délicieux (delicious) is an adjective." }
+      ]
+    },
+    {
+      "id": "f3-adjectifs",
+      "title": "Les adjectifs s'accordent",
+      "titleEn": "Adjectives agree",
+      "emoji": "🎨",
+      "lesson": [
+        { "heading": "L'adjectif décrit le nom", "text": "Un <b>adjectif</b> dit comment est le nom : un chat <b>gris</b>, une <b>grande</b> maison.", "en": "An adjective tells what the noun is like: un chat gris (a grey cat), une grande maison (a big house)." },
+        { "heading": "Au féminin", "text": "Avec un nom féminin, on ajoute souvent un <b>e</b> : un chandail vert, une tuque vert<b>e</b>.", "en": "With a feminine noun, we often add an e: un chandail vert (a green sweater), une tuque verte (a green hat)." },
+        { "heading": "Au pluriel", "text": "Avec un nom au pluriel, on ajoute un <b>s</b> : des chats noir<b>s</b>, des fleurs joli<b>es</b>.", "en": "With a plural noun, we add an s: des chats noirs (black cats), des fleurs jolies (pretty flowers)." },
+        { "heading": "Des adjectifs spéciaux", "text": "Certains changent plus : blanc → <b>blanche</b>, gentil → <b>gentille</b>. Un adjectif qui finit par <b>e</b> ne change pas au féminin : rouge.", "en": "Some change more: blanc → blanche (white), gentil → gentille (kind). An adjective ending in e stays the same in the feminine: rouge (red)." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Choisis le bon mot : J'ai une robe ___.", "answer": "verte", "wrong": ["vert", "verts", "vertes"], "why": "Robe est féminin singulier : verte.", "whyEn": "Robe (dress) is feminine singular: verte." },
+        { "type": "choice", "q": "Choisis le bon mot : Je vois des chats ___.", "answer": "noirs", "wrong": ["noir", "noire", "noires"], "why": "Chats est masculin pluriel : noirs.", "whyEn": "Chats (cats) is masculine plural: noirs." },
+        { "type": "choice", "q": "Choisis le bon mot : Ma sœur est ___.", "answer": "petite", "wrong": ["petit", "petits", "petites"], "why": "Ma sœur est féminin singulier : petite.", "whyEn": "Ma sœur (my sister) is feminine singular: petite." },
+        { "type": "choice", "q": "Choisis le bon mot : Mon père est ___.", "answer": "grand", "wrong": ["grande", "grands", "grandes"], "why": "Mon père est masculin singulier : grand.", "whyEn": "Mon père (my father) is masculine singular: grand." },
+        { "type": "choice", "q": "Choisis le bon mot : Les fleurs sont ___.", "answer": "jolies", "wrong": ["joli", "jolie", "jolis"], "why": "Fleurs est féminin pluriel : jolies.", "whyEn": "Fleurs (flowers) is feminine plural: jolies." },
+        { "type": "choice", "q": "Choisis le bon mot : La neige est ___.", "answer": "blanche", "wrong": ["blanc", "blancs", "blanches"], "why": "Neige est féminin singulier : blanche.", "whyEn": "Neige (snow) is feminine singular: blanche." },
+        { "type": "choice", "q": "Choisis le bon mot : Les garçons sont ___.", "answer": "contents", "wrong": ["content", "contente", "contentes"], "why": "Garçons est masculin pluriel : contents.", "whyEn": "Garçons (boys) is masculine plural: contents." },
+        { "type": "choice", "q": "Choisis le bon mot : Je porte une tuque ___.", "answer": "bleue", "wrong": ["bleu", "bleus", "bleues"], "why": "Tuque est féminin singulier : bleue.", "whyEn": "Tuque (winter hat) is feminine singular: bleue." },
+        { "type": "choice", "q": "Choisis le bon mot : Il porte des bottes ___.", "answer": "noires", "wrong": ["noir", "noire", "noirs"], "why": "Bottes est féminin pluriel : noires.", "whyEn": "Bottes (boots) is feminine plural: noires." },
+        { "type": "choice", "q": "Choisis le bon mot : Mes deux amies sont ___.", "answer": "gentilles", "wrong": ["gentil", "gentille", "gentils"], "why": "Amies est féminin pluriel : gentilles.", "whyEn": "Amies (girl friends) is feminine plural: gentilles." },
+        { "type": "choice", "q": "Choisis le bon mot : Mon chien est très ___.", "answer": "gros", "wrong": ["grosse", "grosses", "grose"], "why": "Chien est masculin : gros.", "whyEn": "Chien (dog) is masculine: gros (big)." },
+        { "type": "tap", "q": "Touche l'adjectif.", "sentence": "Le chat gris dort.", "answer": ["gris"], "why": "Gris décrit le chat.", "whyEn": "Gris (grey) describes the cat." },
+        { "type": "tap", "q": "Touche l'adjectif au féminin.", "sentence": "Le petit garçon a une grande sœur.", "answer": ["grande"], "why": "Grande va avec sœur, un nom féminin.", "whyEn": "Grande (big) goes with sœur (sister), a feminine noun." },
+        { "type": "tap", "q": "Touche les deux adjectifs.", "sentence": "J'ai un chandail rouge et une tuque verte.", "answer": ["rouge", "verte"], "why": "Rouge décrit le chandail et verte décrit la tuque.", "whyEn": "Rouge (red) describes the sweater and verte (green) describes the hat." },
+        { "type": "tap", "q": "Touche l'adjectif au pluriel.", "sentence": "Les ballons bleus sont dans la boîte.", "answer": ["bleus"], "why": "Bleus va avec ballons, au pluriel.", "whyEn": "Bleus (blue) goes with ballons (balls), in the plural." }
+      ]
+    },
+    {
+      "id": "f3-pronoms",
+      "title": "Les pronoms",
+      "titleEn": "Subject pronouns",
+      "emoji": "🙋",
+      "lesson": [
+        { "heading": "Remplacer le nom", "text": "Un <b>pronom</b> remplace un nom : <i>Léa</i> chante → <b>Elle</b> chante.", "en": "A pronoun replaces a noun: Léa chante → Elle chante (She sings)." },
+        { "heading": "Un seul", "text": "<b>je</b> (moi), <b>tu</b> (toi), <b>il</b> (un garçon ou une chose masculine), <b>elle</b> (une fille ou une chose féminine).", "en": "je (I), tu (you, one friend), il (he or a masculine thing), elle (she or a feminine thing)." },
+        { "heading": "Plusieurs", "text": "<b>nous</b> (moi et d'autres), <b>vous</b> (toi et d'autres, ou une personne en politesse), <b>ils</b> (des garçons ou un groupe mêlé), <b>elles</b> (seulement des filles).", "en": "nous (we), vous (you, several people or polite), ils (they: boys or a mixed group), elles (they: only girls)." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Léa chante. → ___ chante.", "answer": "Elle", "wrong": ["Il", "Ils", "Nous"], "why": "Léa est une fille : elle.", "whyEn": "Léa is a girl: elle (she)." },
+        { "type": "choice", "q": "Le chien court. → ___ court.", "answer": "Il", "wrong": ["Elle", "Elles", "Vous"], "why": "Chien est masculin singulier : il.", "whyEn": "Chien (dog) is masculine singular: il (it)." },
+        { "type": "choice", "q": "Les filles jouent. → ___ jouent.", "answer": "Elles", "wrong": ["Ils", "Elle", "Nous"], "why": "Seulement des filles : elles.", "whyEn": "Only girls: elles (they)." },
+        { "type": "choice", "q": "Les garçons nagent. → ___ nagent.", "answer": "Ils", "wrong": ["Elles", "Il", "Vous"], "why": "Des garçons : ils.", "whyEn": "Boys: ils (they)." },
+        { "type": "choice", "q": "Paul et Marie lisent. → ___ lisent.", "answer": "Ils", "wrong": ["Elles", "Il", "Nous"], "why": "Un groupe mêlé garçon et fille : ils.", "whyEn": "A mixed group of a boy and a girl: ils (they)." },
+        { "type": "choice", "q": "Toi et moi, ___ dansons.", "answer": "nous", "wrong": ["vous", "ils", "tu"], "why": "Toi et moi, c'est nous.", "whyEn": "You and me is nous (we)." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ parles français.", "answer": "Tu", "wrong": ["Je", "Il", "Vous"], "why": "Parles avec un s va avec tu.", "whyEn": "Parles with an s goes with tu (you)." },
+        { "type": "choice", "q": "Toi et Sami, ___ êtes gentils.", "answer": "vous", "wrong": ["nous", "ils", "tu"], "why": "Toi et Sami, c'est vous.", "whyEn": "You and Sami is vous (you, plural)." },
+        { "type": "choice", "q": "Choisis le bon mot : ___ ai huit ans.", "answer": "J'", "wrong": ["Je", "Tu", "Nous"], "why": "Devant une voyelle, je devient j' : j'ai.", "whyEn": "Before a vowel, je becomes j': j'ai (I have)." },
+        { "type": "choice", "q": "Ma mère et ma tante cuisinent. → ___ cuisinent.", "answer": "Elles", "wrong": ["Ils", "Elle", "Vous"], "why": "Deux femmes : elles.", "whyEn": "Two women: elles (they)." },
+        { "type": "choice", "q": "Quel pronom remplace « mon frère » ?", "answer": "il", "wrong": ["elle", "ils", "nous"], "why": "Mon frère est un garçon : il.", "whyEn": "Mon frère (my brother) is a boy: il (he)." },
+        { "type": "tap", "q": "Touche le pronom.", "sentence": "Nous allons au parc.", "answer": ["Nous"], "why": "Nous remplace moi et d'autres personnes.", "whyEn": "Nous (we) stands for me and other people." },
+        { "type": "tap", "q": "Touche le pronom.", "sentence": "Demain, elles vont à la piscine.", "answer": ["elles"], "why": "Elles est un pronom pour des filles.", "whyEn": "Elles (they) is a pronoun for girls." },
+        { "type": "tap", "q": "Touche les deux pronoms.", "sentence": "Tu joues et je regarde.", "answer": ["Tu", "je"], "why": "Tu et je sont des pronoms.", "whyEn": "Tu (you) and je (I) are pronouns." },
+        { "type": "tap", "q": "Touche le pronom.", "sentence": "Le samedi, vous faites du ski.", "answer": ["vous"], "why": "Vous est un pronom pour plusieurs personnes.", "whyEn": "Vous (you) is a pronoun for several people." }
+      ]
+    },
+    {
+      "id": "f3-etre-avoir",
+      "title": "Être et avoir au présent",
+      "titleEn": "Être (to be) and avoir (to have)",
+      "emoji": "⭐",
+      "lesson": [
+        { "heading": "Le verbe être", "text": "je <b>suis</b>, tu <b>es</b>, il/elle <b>est</b>, nous <b>sommes</b>, vous <b>êtes</b>, ils/elles <b>sont</b>.", "en": "To be: I am, you are, he/she is, we are, you are, they are." },
+        { "heading": "Le verbe avoir", "text": "j'<b>ai</b>, tu <b>as</b>, il/elle <b>a</b>, nous <b>avons</b>, vous <b>avez</b>, ils/elles <b>ont</b>.", "en": "To have: I have, you have, he/she has, we have, you have, they have." },
+        { "heading": "Attention !", "text": "En français, on dit <b>j'ai</b> huit ans et <b>j'ai</b> faim, avec le verbe <b>avoir</b>.", "en": "In French, we say j'ai huit ans (I am eight) and j'ai faim (I am hungry), with the verb avoir (to have)." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Choisis le bon mot : Je ___ content.", "answer": "suis", "wrong": ["es", "est", "ai"], "why": "Avec je, être devient suis.", "whyEn": "With je, être becomes suis (am)." },
+        { "type": "choice", "q": "Choisis le bon mot : Tu ___ un chien et un chat.", "answer": "as", "wrong": ["a", "ai", "avons"], "why": "Avec tu, avoir devient as.", "whyEn": "With tu, avoir becomes as (have)." },
+        { "type": "choice", "q": "Choisis le bon mot : Il ___ huit ans.", "answer": "a", "wrong": ["est", "as", "ont"], "why": "Pour l'âge, on utilise avoir : il a.", "whyEn": "For age we use avoir: il a (he is, literally he has)." },
+        { "type": "choice", "q": "Choisis le bon mot : Nous ___ en 3e année.", "answer": "sommes", "wrong": ["avons", "êtes", "sont"], "why": "Avec nous, être devient sommes.", "whyEn": "With nous, être becomes sommes (are)." },
+        { "type": "choice", "q": "Choisis le bon mot : Vous ___ faim ?", "answer": "avez", "wrong": ["êtes", "avons", "ont"], "why": "On dit avoir faim : vous avez faim.", "whyEn": "We say avoir faim: vous avez faim (you are hungry)." },
+        { "type": "choice", "q": "Choisis le bon mot : Elles ___ dans la cour.", "answer": "sont", "wrong": ["ont", "est", "êtes"], "why": "Avec elles, être devient sont.", "whyEn": "With elles, être becomes sont (are)." },
+        { "type": "choice", "q": "Choisis le bon mot : J'___ une tuque rouge.", "answer": "ai", "wrong": ["as", "a", "avons"], "why": "Avec je, avoir devient ai : j'ai.", "whyEn": "With je, avoir becomes ai: j'ai (I have)." },
+        { "type": "choice", "q": "Choisis le bon mot : Tu ___ très gentil.", "answer": "es", "wrong": ["est", "suis", "sommes"], "why": "Avec tu, être devient es.", "whyEn": "With tu, être becomes es (are)." },
+        { "type": "choice", "q": "Choisis le bon mot : Mes parents ___ une voiture bleue.", "answer": "ont", "wrong": ["sont", "a", "avez"], "why": "Mes parents, c'est ils : ils ont.", "whyEn": "Mes parents is ils: ils ont (they have)." },
+        { "type": "choice", "q": "Choisis le bon mot : Le chat ___ sous le lit.", "answer": "est", "wrong": ["a", "es", "sont"], "why": "Le chat, c'est il : il est.", "whyEn": "Le chat is il: il est (it is)." },
+        { "type": "choice", "q": "Choisis le bon mot : Nous ___ un ballon de soccer.", "answer": "avons", "wrong": ["sommes", "avez", "ont"], "why": "Avec nous, avoir devient avons.", "whyEn": "With nous, avoir becomes avons (have)." },
+        { "type": "tap", "q": "Touche le verbe être.", "sentence": "Je suis dans la classe.", "answer": ["suis"], "why": "Suis vient du verbe être.", "whyEn": "Suis (am) comes from the verb être." },
+        { "type": "tap", "q": "Touche le verbe avoir.", "sentence": "Elle a une tuque bleue.", "answer": ["a"], "why": "A vient du verbe avoir.", "whyEn": "A (has) comes from the verb avoir." },
+        { "type": "tap", "q": "Touche les deux verbes.", "sentence": "Tu es grand et tu as dix ans.", "answer": ["es", "as"], "why": "Es vient de être et as vient de avoir.", "whyEn": "Es (are) comes from être and as (have) comes from avoir." },
+        { "type": "tap", "q": "Touche le verbe être.", "sentence": "Les enfants sont contents.", "answer": ["sont"], "why": "Sont vient du verbe être.", "whyEn": "Sont (are) comes from the verb être." }
+      ]
+    },
+    {
+      "id": "f3-verbes-er",
+      "title": "Les verbes en -er, aller et faire",
+      "titleEn": "-er verbs, aller and faire",
+      "emoji": "🏃",
+      "lesson": [
+        { "heading": "Les verbes en -er", "text": "Pour <b>parler</b> : je parl<b>e</b>, tu parl<b>es</b>, il/elle parl<b>e</b>, nous parl<b>ons</b>, vous parl<b>ez</b>, ils/elles parl<b>ent</b>.", "en": "For parler (to speak), the endings are -e, -es, -e, -ons, -ez, -ent." },
+        { "heading": "Le verbe aller", "text": "je <b>vais</b>, tu <b>vas</b>, il/elle <b>va</b>, nous <b>allons</b>, vous <b>allez</b>, ils/elles <b>vont</b>.", "en": "To go: I go, you go, he/she goes, we go, you go, they go." },
+        { "heading": "Le verbe faire", "text": "je <b>fais</b>, tu <b>fais</b>, il/elle <b>fait</b>, nous <b>faisons</b>, vous <b>faites</b>, ils/elles <b>font</b>.", "en": "To do or make: I do, you do, he/she does, we do, you do, they do." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Choisis le bon mot : Je ___ une chanson.", "answer": "chante", "wrong": ["chantes", "chantons", "chantent"], "why": "Avec je, on écrit -e : je chante.", "whyEn": "With je, we write -e: je chante (I sing)." },
+        { "type": "choice", "q": "Choisis le bon mot : Tu ___ au soccer.", "answer": "joues", "wrong": ["joue", "jouons", "jouez"], "why": "Avec tu, on écrit -es : tu joues.", "whyEn": "With tu, we write -es: tu joues (you play)." },
+        { "type": "choice", "q": "Choisis le bon mot : Nous ___ le souper ensemble.", "answer": "mangeons", "wrong": ["mangons", "mangez", "mange"], "why": "Avec nous, manger garde le e : nous mangeons.", "whyEn": "With nous, manger keeps the e: nous mangeons (we eat)." },
+        { "type": "choice", "q": "Choisis le bon mot : Vous ___ très bien !", "answer": "dansez", "wrong": ["dansons", "danse", "dansent"], "why": "Avec vous, on écrit -ez : vous dansez.", "whyEn": "With vous, we write -ez: vous dansez (you dance)." },
+        { "type": "choice", "q": "Choisis le bon mot : Ils ___ la télé.", "answer": "regardent", "wrong": ["regarde", "regardez", "regardons"], "why": "Avec ils, on écrit -ent : ils regardent.", "whyEn": "With ils, we write -ent: ils regardent (they watch)." },
+        { "type": "choice", "q": "Choisis le bon mot : Je ___ à l'école en autobus.", "answer": "vais", "wrong": ["va", "vas", "allons"], "why": "Avec je, aller devient vais.", "whyEn": "With je, aller becomes vais (go)." },
+        { "type": "choice", "q": "Choisis le bon mot : Nous ___ au parc la fin de semaine.", "answer": "allons", "wrong": ["allez", "vont", "va"], "why": "Avec nous, aller devient allons.", "whyEn": "With nous, aller becomes allons (go)." },
+        { "type": "choice", "q": "Choisis le bon mot : Elle ___ du vélo.", "answer": "fait", "wrong": ["fais", "font", "faites"], "why": "Avec elle, faire devient fait.", "whyEn": "With elle, faire becomes fait: elle fait du vélo (she rides a bike)." },
+        { "type": "choice", "q": "Choisis le bon mot : Vous ___ un bonhomme de neige.", "answer": "faites", "wrong": ["faisons", "font", "fait"], "why": "Avec vous, faire devient faites.", "whyEn": "With vous, faire becomes faites (make)." },
+        { "type": "choice", "q": "Choisis le bon mot : Mes amis ___ au cinéma.", "answer": "vont", "wrong": ["va", "allons", "allez"], "why": "Mes amis, c'est ils : ils vont.", "whyEn": "Mes amis is ils: ils vont (they go)." },
+        { "type": "choice", "q": "Choisis le bon mot : Tu ___ un gâteau pour maman.", "answer": "fais", "wrong": ["fait", "faites", "font"], "why": "Avec tu, faire devient fais.", "whyEn": "With tu, faire becomes fais (make)." },
+        { "type": "tap", "q": "Touche le verbe.", "sentence": "Mon frère parle anglais.", "answer": ["parle"], "why": "Parle est l'action : c'est le verbe parler.", "whyEn": "Parle (speaks) is the action: it is the verb parler." },
+        { "type": "tap", "q": "Touche le verbe.", "sentence": "Nous allons à la bibliothèque.", "answer": ["allons"], "why": "Allons vient du verbe aller.", "whyEn": "Allons (go) comes from the verb aller." },
+        { "type": "tap", "q": "Touche les deux verbes.", "sentence": "Je mange et je joue.", "answer": ["mange", "joue"], "why": "Mange et joue sont deux actions.", "whyEn": "Mange (eat) and joue (play) are two actions." },
+        { "type": "tap", "q": "Touche le verbe faire.", "sentence": "Le dimanche, papa fait des crêpes.", "answer": ["fait"], "why": "Fait vient du verbe faire.", "whyEn": "Fait (makes) comes from the verb faire." }
+      ]
+    },
+    {
+      "id": "f3-negation-questions",
+      "title": "La phrase négative et la phrase interrogative",
+      "titleEn": "Saying no and asking questions",
+      "emoji": "❓",
+      "lesson": [
+        { "heading": "Dire non : ne… pas", "text": "On met <b>ne</b> avant le verbe et <b>pas</b> après : Je <b>ne</b> danse <b>pas</b>. Devant une voyelle, <b>ne</b> devient <b>n'</b> : Je <b>n'</b>aime <b>pas</b> la pluie.", "en": "Put ne before the verb and pas after: Je ne danse pas (I don't dance). Before a vowel, ne becomes n': Je n'aime pas la pluie (I don't like rain)." },
+        { "heading": "Poser une question", "text": "On peut commencer par <b>Est-ce que</b> : <b>Est-ce que</b> tu viens ? Une question finit par un point d'interrogation <b>?</b>", "en": "We can start with Est-ce que: Est-ce que tu viens? (Are you coming?) A question ends with a question mark." },
+        { "heading": "Les mots pour questionner", "text": "<b>Qui</b> (une personne), <b>quoi</b> (une chose), <b>où</b> (un endroit), <b>quand</b> (un moment), <b>pourquoi</b> (une raison).", "en": "Qui (who), quoi (what), où (where), quand (when), pourquoi (why)." },
+        { "heading": "Majuscule et point", "text": "Une phrase commence par une <b>majuscule</b> et finit par un point : <b>.</b> <b>?</b> ou <b>!</b>", "en": "A sentence starts with a capital letter and ends with a period, question mark or exclamation mark." }
+      ],
+      "questions": [
+        { "type": "choice", "q": "Choisis le bon mot : Je ___ aime pas les épinards.", "answer": "n'", "wrong": ["ne", "pas", "non"], "why": "Aime commence par une voyelle, alors ne devient n'.", "whyEn": "Aime starts with a vowel, so ne becomes n'." },
+        { "type": "choice", "q": "Choisis le bon mot : Il ne mange ___ de bonbons.", "answer": "pas", "wrong": ["ne", "non", "oui"], "why": "La négation, c'est ne… pas.", "whyEn": "The negative is ne… pas (not)." },
+        { "type": "choice", "q": "Quelle phrase est bien écrite ?", "answer": "Nous allons au parc.", "wrong": ["nous allons au parc.", "Nous allons au parc", "nous allons au parc"], "why": "Une phrase commence par une majuscule et finit par un point.", "whyEn": "A sentence starts with a capital letter and ends with a period." },
+        { "type": "choice", "q": "Quelle phrase est négative ?", "answer": "Je ne danse pas.", "wrong": ["Je danse.", "Est-ce que je danse ?", "Je danse bien."], "why": "Elle a ne… pas.", "whyEn": "It has ne… pas (not)." },
+        { "type": "choice", "q": "Choisis les bons mots : ___ tu aimes la neige ?", "answer": "Est-ce que", "wrong": ["Est-ce", "Qui est", "Ne pas"], "why": "Pour poser une question, on peut commencer par est-ce que.", "whyEn": "To ask a question, we can start with est-ce que." },
+        { "type": "choice", "q": "___ habites-tu ? — J'habite à Ottawa.", "answer": "Où", "wrong": ["Qui", "Quand", "Pourquoi"], "why": "La réponse est un endroit : où.", "whyEn": "The answer is a place: où (where)." },
+        { "type": "choice", "q": "___ est ton anniversaire ? — C'est le 5 mai.", "answer": "Quand", "wrong": ["Où", "Qui", "Pourquoi"], "why": "La réponse est un moment : quand.", "whyEn": "The answer is a time: quand (when)." },
+        { "type": "choice", "q": "___ est ton enseignante ? — C'est madame Roy.", "answer": "Qui", "wrong": ["Quand", "Pourquoi", "Quoi"], "why": "La réponse est une personne : qui.", "whyEn": "The answer is a person: qui (who)." },
+        { "type": "choice", "q": "___ pleures-tu ? — Parce que je suis triste.", "answer": "Pourquoi", "wrong": ["Où", "Qui", "Quand"], "why": "La réponse donne une raison : pourquoi.", "whyEn": "The answer gives a reason: pourquoi (why)." },
+        { "type": "choice", "q": "Tu manges ___ ? — Je mange une pomme.", "answer": "quoi", "wrong": ["qui", "où", "quand"], "why": "La réponse est une chose : quoi.", "whyEn": "The answer is a thing: quoi (what)." },
+        { "type": "choice", "q": "Quel signe va à la fin ? Est-ce que tu viens jouer ___", "answer": "?", "wrong": [".", ",", ":"], "why": "Une question finit par un point d'interrogation.", "whyEn": "A question ends with a question mark." },
+        { "type": "tap", "q": "Touche les deux mots de la négation.", "sentence": "Je ne regarde pas la télé.", "answer": ["ne", "pas"], "why": "Ne et pas entourent le verbe.", "whyEn": "Ne and pas go around the verb." },
+        { "type": "tap", "q": "Touche le mot pour questionner.", "sentence": "Où est mon chandail ?", "answer": ["Où"], "why": "Où demande un endroit.", "whyEn": "Où (where) asks about a place." },
+        { "type": "tap", "q": "Touche le mot pour questionner.", "sentence": "Quand est-ce que tu manges ton dîner ?", "answer": ["Quand"], "why": "Quand demande un moment.", "whyEn": "Quand (when) asks about a time." },
+        { "type": "tap", "q": "Touche le mot pour questionner.", "sentence": "Qui veut jouer avec moi ?", "answer": ["Qui"], "why": "Qui demande une personne.", "whyEn": "Qui (who) asks about a person." }
+      ]
+    }
+  ]
+}

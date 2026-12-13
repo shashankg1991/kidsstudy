@@ -29,10 +29,10 @@
       "whatHappens": "The plant by the window stays green and healthy. The plant in the dark turns pale and droopy, because plants need light."
     },
     "words": [
-      {"word": "roots", "meaning": "The parts of a plant under the ground that drink water."},
-      {"word": "leaves", "meaning": "The flat green parts of a plant that catch sunlight."},
-      {"word": "sunlight", "meaning": "Light that comes from the sun."},
-      {"word": "soil", "meaning": "The dirt that plants grow in."}
+      {"word": "roots", "meaning": "The parts of a plant under the ground that drink water.", "fr": "les racines"},
+      {"word": "leaves", "meaning": "The flat green parts of a plant that catch sunlight.", "fr": "les feuilles"},
+      {"word": "sunlight", "meaning": "Light that comes from the sun.", "fr": "la lumière du soleil"},
+      {"word": "soil", "meaning": "The dirt that plants grow in.", "fr": "la terre"}
     ],
     "questions": [
       {"q": "Which part of a plant drinks water?", "answer": "the roots", "wrong": ["the flower", "the bug", "the pot"], "why": "Plants drink water through <b>the roots</b> under the ground."},
@@ -74,9 +74,9 @@
       "whatHappens": "In a few days, a root comes out of each bean. Then a green shoot grows up toward the light."
     },
     "words": [
-      {"word": "seed", "meaning": "A tiny package with a baby plant inside."},
-      {"word": "sprout", "meaning": "A young plant that just came out of the seed."},
-      {"word": "life cycle", "meaning": "The way a living thing is born, grows and makes new ones."}
+      {"word": "seed", "meaning": "A tiny package with a baby plant inside.", "fr": "la graine"},
+      {"word": "sprout", "meaning": "A young plant that just came out of the seed.", "fr": "la pousse"},
+      {"word": "life cycle", "meaning": "The way a living thing is born, grows and makes new ones.", "fr": "le cycle de vie"}
     ],
     "questions": [
       {"q": "What is inside a seed?", "answer": "a baby plant", "wrong": ["a toy car", "a tiny fish", "a candy"], "why": "A seed has <b>a baby plant</b> tucked inside."},
@@ -117,9 +117,9 @@
       "whatHappens": "Most babies look like small grown-ups. The tadpole looks very different from a frog, because it changes as it grows."
     },
     "words": [
-      {"word": "hatch", "meaning": "To come out of an egg."},
-      {"word": "tadpole", "meaning": "A baby frog that has a tail and lives in water."},
-      {"word": "cub", "meaning": "A baby bear, fox or lion."}
+      {"word": "hatch", "meaning": "To come out of an egg.", "fr": "éclore"},
+      {"word": "tadpole", "meaning": "A baby frog that has a tail and lives in water.", "fr": "le têtard"},
+      {"word": "cub", "meaning": "A baby bear, fox or lion.", "fr": "le petit (d'un animal)"}
     ],
     "questions": [
       {"q": "What is a baby cow called?", "answer": "🐄 a calf", "wrong": ["🐱 a kitten", "🐸 a tadpole", "🐥 a chick"], "why": "A baby cow is called <b>a calf</b>."},
@@ -160,9 +160,9 @@
       "whatHappens": "You can name things using only touch. Your skin tells you if something is soft, hard, smooth or bumpy."
     },
     "words": [
-      {"word": "senses", "meaning": "The ways your body learns about the world: see, hear, smell, taste and touch."},
-      {"word": "sour", "meaning": "A sharp taste, like a lemon."},
-      {"word": "texture", "meaning": "How something feels when you touch it, like bumpy or smooth."}
+      {"word": "senses", "meaning": "The ways your body learns about the world: see, hear, smell, taste and touch.", "fr": "les sens"},
+      {"word": "sour", "meaning": "A sharp taste, like a lemon.", "fr": "acide"},
+      {"word": "texture", "meaning": "How something feels when you touch it, like bumpy or smooth.", "fr": "la texture"}
     ],
     "questions": [
       {"q": "What do you hear with?", "answer": "👂 ears", "wrong": ["👃 nose", "👅 tongue", "🦶 feet"], "why": "You hear sounds with your <b>ears</b>."},
@@ -203,9 +203,9 @@
       "whatHappens": "Water alone leaves lots of glitter behind. Soap and scrubbing take it away, just like soap takes germs away."
     },
     "words": [
-      {"word": "germs", "meaning": "Tiny living things, too small to see, that can make you sick."},
-      {"word": "energy", "meaning": "The power your body needs to move, play and grow."},
-      {"word": "muscles", "meaning": "Parts of your body that help you move."}
+      {"word": "germs", "meaning": "Tiny living things, too small to see, that can make you sick.", "fr": "les microbes"},
+      {"word": "energy", "meaning": "The power your body needs to move, play and grow.", "fr": "l'énergie"},
+      {"word": "muscles", "meaning": "Parts of your body that help you move.", "fr": "les muscles"}
     ],
     "questions": [
       {"q": "What takes germs off your hands?", "answer": "🧼 soap and water", "wrong": ["🍫 chocolate", "🧦 a sock", "🎨 paint"], "why": "Washing with <b>soap and water</b> takes germs away."},
@@ -246,10 +246,10 @@
       "whatHappens": "When the sticker faces the light, it is day for you. When the ball turns the sticker away, it is night."
     },
     "words": [
-      {"word": "spin", "meaning": "To turn around and around."},
-      {"word": "sunrise", "meaning": "When the sun seems to come up in the morning."},
-      {"word": "sunset", "meaning": "When the sun seems to go down in the evening."},
-      {"word": "star", "meaning": "A giant ball of hot, glowing gas. The sun is a star."}
+      {"word": "spin", "meaning": "To turn around and around.", "fr": "tourner"},
+      {"word": "sunrise", "meaning": "When the sun seems to come up in the morning.", "fr": "le lever du soleil"},
+      {"word": "sunset", "meaning": "When the sun seems to go down in the evening.", "fr": "le coucher du soleil"},
+      {"word": "star", "meaning": "A giant ball of hot, glowing gas. The sun is a star.", "fr": "l'étoile"}
     ],
     "questions": [
       {"q": "What is the sun?", "answer": "⭐ a star", "wrong": ["🌍 a planet", "☁️ a cloud", "🎈 a balloon"], "why": "The sun is <b>a star</b>, very big and very hot."},
@@ -290,9 +290,9 @@
       "whatHappens": "The moon looks a little different each night. It seems to grow bigger or smaller, but it is really always round."
     },
     "words": [
-      {"word": "moon", "meaning": "A big ball of rock that goes around the Earth."},
-      {"word": "astronaut", "meaning": "A person who travels into space."},
-      {"word": "telescope", "meaning": "A tool that helps you see things that are far away."}
+      {"word": "moon", "meaning": "A big ball of rock that goes around the Earth.", "fr": "la Lune"},
+      {"word": "astronaut", "meaning": "A person who travels into space.", "fr": "l'astronaute"},
+      {"word": "telescope", "meaning": "A tool that helps you see things that are far away.", "fr": "le télescope"}
     ],
     "questions": [
       {"q": "What is the moon made of?", "answer": "🪨 rock", "wrong": ["🧀 cheese", "☁️ cloud", "🍦 ice cream"], "why": "The moon is a big, round ball of <b>rock</b>."},
@@ -333,9 +333,9 @@
       "whatHappens": "You can see how one tree changes through the year. The seasons change the tree, then start all over again."
     },
     "words": [
-      {"word": "season", "meaning": "One part of the year with its own kind of weather."},
-      {"word": "migrate", "meaning": "When animals travel far away to a warmer place, like geese in fall."},
-      {"word": "hibernate", "meaning": "To sleep or rest a lot through the cold winter."}
+      {"word": "season", "meaning": "One part of the year with its own kind of weather.", "fr": "la saison"},
+      {"word": "migrate", "meaning": "When animals travel far away to a warmer place, like geese in fall.", "fr": "migrer"},
+      {"word": "hibernate", "meaning": "To sleep or rest a lot through the cold winter.", "fr": "hiberner"}
     ],
     "questions": [
       {"q": "Which is the coldest season?", "answer": "❄️ winter", "wrong": ["☀️ summer", "🌷 spring", "🍁 fall"], "why": "<b>Winter</b> is the coldest season."},
@@ -376,9 +376,9 @@
       "whatHappens": "The weather changes from day to day. You change your clothes to match the weather."
     },
     "words": [
-      {"word": "weather", "meaning": "What the air is like outside: hot, cold, wet, dry or windy."},
-      {"word": "thermometer", "meaning": "A tool that tells how hot or cold it is."},
-      {"word": "toque", "meaning": "A warm knit hat for cold days."}
+      {"word": "weather", "meaning": "What the air is like outside: hot, cold, wet, dry or windy.", "fr": "la météo"},
+      {"word": "thermometer", "meaning": "A tool that tells how hot or cold it is.", "fr": "le thermomètre"},
+      {"word": "toque", "meaning": "A warm knit hat for cold days.", "fr": "la tuque"}
     ],
     "questions": [
       {"q": "What do you wear on your head on a cold, snowy day?", "answer": "a toque", "wrong": ["sunglasses", "a swimsuit", "flip-flops"], "why": "On cold, snowy days, wear <b>a toque</b> to keep your head warm."},
@@ -419,9 +419,9 @@
       "whatHappens": "The puddle gets smaller and smaller until it is gone. The sun warms the water and it goes up into the air."
     },
     "words": [
-      {"word": "freeze", "meaning": "To get so cold that water turns into ice."},
-      {"word": "melt", "meaning": "To get warm so ice turns back into water."},
-      {"word": "evaporate", "meaning": "When water turns into tiny bits that go up into the air."}
+      {"word": "freeze", "meaning": "To get so cold that water turns into ice.", "fr": "geler"},
+      {"word": "melt", "meaning": "To get warm so ice turns back into water.", "fr": "fondre"},
+      {"word": "evaporate", "meaning": "When water turns into tiny bits that go up into the air.", "fr": "s'évaporer"}
     ],
     "questions": [
       {"q": "What are clouds made of?", "answer": "💧 tiny drops of water", "wrong": ["🍬 cotton candy", "🪶 feathers", "🧻 paper"], "why": "Clouds are made of <b>tiny drops of water</b>."},
@@ -462,9 +462,9 @@
       "whatHappens": "Rocks are not all the same. You can sort them by size, colour and how they feel."
     },
     "words": [
-      {"word": "pebble", "meaning": "A small, smooth rock."},
-      {"word": "earthworm", "meaning": "A long, wiggly animal that lives in soil."},
-      {"word": "tunnel", "meaning": "A long hole under the ground."}
+      {"word": "pebble", "meaning": "A small, smooth rock.", "fr": "le caillou"},
+      {"word": "earthworm", "meaning": "A long, wiggly animal that lives in soil.", "fr": "le ver de terre"},
+      {"word": "tunnel", "meaning": "A long hole under the ground.", "fr": "le tunnel"}
     ],
     "questions": [
       {"q": "What do we call tiny rocks?", "answer": "pebbles", "wrong": ["puppies", "pancakes", "pillows"], "why": "Tiny rocks are called <b>pebbles</b>."},
@@ -505,9 +505,9 @@
       "whatHappens": "Things are made of different materials. You can tell by how they look and feel."
     },
     "words": [
-      {"word": "material", "meaning": "The stuff something is made of."},
-      {"word": "fabric", "meaning": "Soft cloth used to make clothes and blankets."},
-      {"word": "recycle", "meaning": "To use old things to make new things."}
+      {"word": "material", "meaning": "The stuff something is made of.", "fr": "le matériau"},
+      {"word": "fabric", "meaning": "Soft cloth used to make clothes and blankets.", "fr": "le tissu"},
+      {"word": "recycle", "meaning": "To use old things to make new things.", "fr": "recycler"}
     ],
     "questions": [
       {"q": "Where does wood come from?", "answer": "🌳 trees", "wrong": ["🐄 cows", "☁️ clouds", "🐟 fish"], "why": "Wood comes from <b>trees</b>."},
@@ -548,10 +548,10 @@
       "whatHappens": "The car goes faster and farther on the high ramp. A higher ramp gives a bigger push to get going."
     },
     "words": [
-      {"word": "push", "meaning": "To move something away from you."},
-      {"word": "pull", "meaning": "To move something toward you."},
-      {"word": "ramp", "meaning": "A slope that things can roll or slide down."},
-      {"word": "force", "meaning": "A push or a pull."}
+      {"word": "push", "meaning": "To move something away from you.", "fr": "pousser"},
+      {"word": "pull", "meaning": "To move something toward you.", "fr": "tirer"},
+      {"word": "ramp", "meaning": "A slope that things can roll or slide down.", "fr": "la rampe"},
+      {"word": "force", "meaning": "A push or a pull.", "fr": "la force"}
     ],
     "questions": [
       {"q": "Which moves something away from you?", "answer": "👐 a push", "wrong": ["🪢 a pull", "😴 a nap", "👀 a look"], "why": "<b>A push</b> moves something away from you."},
@@ -592,9 +592,9 @@
       "whatHappens": "Some things sink and some float. The play dough ball sinks, but the boat shape can float."
     },
     "words": [
-      {"word": "sink", "meaning": "To go down to the bottom of the water."},
-      {"word": "float", "meaning": "To stay on top of the water."},
-      {"word": "test", "meaning": "To try something to find out what happens."}
+      {"word": "sink", "meaning": "To go down to the bottom of the water.", "fr": "couler"},
+      {"word": "float", "meaning": "To stay on top of the water.", "fr": "flotter"},
+      {"word": "test", "meaning": "To try something to find out what happens.", "fr": "tester"}
     ],
     "questions": [
       {"q": "What does a rock do in water?", "answer": "⬇️ it sinks", "wrong": ["⬆️ it floats", "🦅 it flies", "🎤 it sings"], "why": "A rock <b>sinks</b> to the bottom."},

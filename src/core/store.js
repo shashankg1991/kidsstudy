@@ -10,7 +10,7 @@ export const trackOf = (grade) => (grade === 'k' || grade === 'g1' ? 'k' : 'g3')
 
 export const defaults = () => ({
   topics: {}, mocks: [], level: 1, seen: {}, roundLen: 10, fullTests: {},
-  phonics: {}, vocab: {}, writing: [], tests: {}, coding: {}, typing: {}, science: {}, math: {},
+  phonics: {}, vocab: {}, writing: [], tests: {}, coding: {}, typing: {}, science: {}, math: {}, spelling: {}, grammar: {},
   reading: [], activity: {}, plan: null, milestones: {}, sessionsDone: {},
 });
 

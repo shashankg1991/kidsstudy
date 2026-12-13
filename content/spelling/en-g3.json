@@ -1,0 +1,1924 @@
+{
+  "lang": "en",
+  "level": "g3",
+  "title": "Spelling words · Grade 3",
+  "lists": [
+    {
+      "id": "e3-01",
+      "title": "Long a",
+      "pattern": "long a: a_e, ai, ay",
+      "tip": "Long a can be spelled a_e, ai or ay; ay usually comes at the end of a word.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "skate",
+          "sentence": "We skate on the outdoor rink after school."
+        },
+        {
+          "word": "plane",
+          "sentence": "The plane flew over the city."
+        },
+        {
+          "word": "snake",
+          "sentence": "A small green snake hid under the rock."
+        },
+        {
+          "word": "brave",
+          "sentence": "The brave firefighter climbed the ladder."
+        },
+        {
+          "word": "rain",
+          "sentence": "The rain tapped on our window all night."
+        },
+        {
+          "word": "train",
+          "sentence": "We took the train to visit Grandma."
+        },
+        {
+          "word": "paint",
+          "sentence": "Let's paint a red maple leaf."
+        },
+        {
+          "word": "snail",
+          "sentence": "The snail left a shiny trail on the path."
+        },
+        {
+          "word": "play",
+          "sentence": "Can you come out to play hockey?"
+        },
+        {
+          "word": "stay",
+          "sentence": "We will stay inside when it is too cold."
+        },
+        {
+          "word": "today",
+          "sentence": "Today is the first snow day of the year."
+        },
+        {
+          "word": "they",
+          "sentence": "They built a huge snow fort in the yard."
+        }
+      ]
+    },
+    {
+      "id": "e3-02",
+      "title": "Long e",
+      "pattern": "long e: ee, ea, y",
+      "tip": "Long e is often ee or ea in the middle, and y at the end of a longer word.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "green",
+          "sentence": "The grass turns green in the spring."
+        },
+        {
+          "word": "sleep",
+          "sentence": "Bears sleep all winter long."
+        },
+        {
+          "word": "three",
+          "sentence": "We saw three deer near the cottage."
+        },
+        {
+          "word": "wheel",
+          "sentence": "My bike has a wobbly front wheel."
+        },
+        {
+          "word": "beach",
+          "sentence": "We built a sandcastle at the beach."
+        },
+        {
+          "word": "dream",
+          "sentence": "Last night I had a dream about flying."
+        },
+        {
+          "word": "leaf",
+          "sentence": "A red maple leaf fell on my boot."
+        },
+        {
+          "word": "team",
+          "sentence": "Our hockey team won the game!"
+        },
+        {
+          "word": "happy",
+          "sentence": "The puppy looks so happy to see us."
+        },
+        {
+          "word": "funny",
+          "sentence": "Grandpa told a funny joke at dinner."
+        },
+        {
+          "word": "every",
+          "sentence": "I brush my teeth every morning."
+        },
+        {
+          "word": "people",
+          "sentence": "Many people skate on the canal in winter."
+        }
+      ]
+    },
+    {
+      "id": "e3-03",
+      "title": "Long i",
+      "pattern": "long i: i_e, igh, y",
+      "tip": "Remember the silent gh in igh: n-igh-t.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "bike",
+          "sentence": "I ride my bike to the park."
+        },
+        {
+          "word": "kite",
+          "sentence": "The wind lifted my kite into the air."
+        },
+        {
+          "word": "smile",
+          "sentence": "Her smile showed a missing front tooth."
+        },
+        {
+          "word": "slide",
+          "sentence": "We zoomed down the snowy slide."
+        },
+        {
+          "word": "night",
+          "sentence": "The stars come out at night."
+        },
+        {
+          "word": "light",
+          "sentence": "Please turn on the light."
+        },
+        {
+          "word": "bright",
+          "sentence": "The sun is bright on the fresh snow."
+        },
+        {
+          "word": "high",
+          "sentence": "The bird built its nest high in the tree."
+        },
+        {
+          "word": "sky",
+          "sentence": "The sky turned pink at sunset."
+        },
+        {
+          "word": "fly",
+          "sentence": "Geese fly south in the fall."
+        },
+        {
+          "word": "cry",
+          "sentence": "The baby began to cry when the dog barked."
+        },
+        {
+          "word": "why",
+          "sentence": "Why do leaves change colour in the fall?"
+        }
+      ]
+    },
+    {
+      "id": "e3-04",
+      "title": "Long o",
+      "pattern": "long o: o_e, oa, ow",
+      "tip": "Long o can be o_e, oa or ow; ow often comes at the end.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "bone",
+          "sentence": "The dog buried a bone in the garden."
+        },
+        {
+          "word": "home",
+          "sentence": "We walked home after school."
+        },
+        {
+          "word": "stone",
+          "sentence": "I skipped a flat stone across the lake."
+        },
+        {
+          "word": "nose",
+          "sentence": "My nose gets cold when I go sledding."
+        },
+        {
+          "word": "boat",
+          "sentence": "We rowed the boat to the dock."
+        },
+        {
+          "word": "coat",
+          "sentence": "Zip up your coat before you go outside."
+        },
+        {
+          "word": "road",
+          "sentence": "The snowplough cleared the road."
+        },
+        {
+          "word": "toast",
+          "sentence": "I like jam on my toast."
+        },
+        {
+          "word": "snow",
+          "sentence": "Fresh snow covered the whole yard."
+        },
+        {
+          "word": "slow",
+          "sentence": "The turtle is slow but steady."
+        },
+        {
+          "word": "grow",
+          "sentence": "Sunflowers grow very tall."
+        },
+        {
+          "word": "those",
+          "sentence": "Are those your skates by the door?"
+        }
+      ]
+    },
+    {
+      "id": "e3-05",
+      "title": "Long u and oo",
+      "pattern": "long u and oo: u_e, ew, ue, oo",
+      "tip": "The oo sound has many spellings, so picture the word in your head.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "cube",
+          "sentence": "I put an ice cube in my water."
+        },
+        {
+          "word": "huge",
+          "sentence": "A huge moose stood by the road."
+        },
+        {
+          "word": "flute",
+          "sentence": "My sister plays the flute in band."
+        },
+        {
+          "word": "new",
+          "sentence": "I got new mitts for winter."
+        },
+        {
+          "word": "few",
+          "sentence": "Only a few leaves are left on the tree."
+        },
+        {
+          "word": "chew",
+          "sentence": "Chew your food slowly."
+        },
+        {
+          "word": "blue",
+          "sentence": "The lake looks blue today."
+        },
+        {
+          "word": "glue",
+          "sentence": "Use glue to stick the paper leaves on."
+        },
+        {
+          "word": "moon",
+          "sentence": "The full moon lit up the snow."
+        },
+        {
+          "word": "spoon",
+          "sentence": "Grab a spoon for your soup."
+        },
+        {
+          "word": "food",
+          "sentence": "We packed food for the canoe trip."
+        },
+        {
+          "word": "school",
+          "sentence": "The bus takes us to school."
+        }
+      ]
+    },
+    {
+      "id": "e3-06",
+      "title": "R-controlled ar",
+      "pattern": "r-controlled: ar as in car",
+      "tip": "When r follows a, it bosses the vowel into the ar sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "car",
+          "sentence": "Dad warmed up the car on the cold morning."
+        },
+        {
+          "word": "star",
+          "sentence": "I made a wish on the first star."
+        },
+        {
+          "word": "park",
+          "sentence": "Let's meet at the park after lunch."
+        },
+        {
+          "word": "farm",
+          "sentence": "We picked pumpkins at the farm."
+        },
+        {
+          "word": "dark",
+          "sentence": "It gets dark early in December."
+        },
+        {
+          "word": "shark",
+          "sentence": "A shark has rows of sharp teeth."
+        },
+        {
+          "word": "yard",
+          "sentence": "We made a snowman in the front yard."
+        },
+        {
+          "word": "garden",
+          "sentence": "Mom grows tomatoes in the garden."
+        },
+        {
+          "word": "party",
+          "sentence": "My birthday party is on Saturday."
+        },
+        {
+          "word": "start",
+          "sentence": "The race will start at the whistle."
+        },
+        {
+          "word": "card",
+          "sentence": "I made a card for my teacher."
+        },
+        {
+          "word": "are",
+          "sentence": "Where are my boots?"
+        }
+      ]
+    },
+    {
+      "id": "e3-07",
+      "title": "R-controlled or and ore",
+      "pattern": "r-controlled: or, ore",
+      "tip": "The or sound is or in the middle and often ore at the end.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "corn",
+          "sentence": "We ate corn on the cob at the cottage."
+        },
+        {
+          "word": "horn",
+          "sentence": "The bus driver honked the horn."
+        },
+        {
+          "word": "fork",
+          "sentence": "Use your fork to eat the pasta."
+        },
+        {
+          "word": "storm",
+          "sentence": "A big storm brought lots of snow."
+        },
+        {
+          "word": "sport",
+          "sentence": "Hockey is a fast sport."
+        },
+        {
+          "word": "north",
+          "sentence": "Polar bears live in the far north."
+        },
+        {
+          "word": "short",
+          "sentence": "My little brother is too short to reach the shelf."
+        },
+        {
+          "word": "more",
+          "sentence": "Can I have more hot chocolate, please?"
+        },
+        {
+          "word": "store",
+          "sentence": "We bought milk at the store."
+        },
+        {
+          "word": "score",
+          "sentence": "What was the final score of the game?"
+        },
+        {
+          "word": "before",
+          "sentence": "Wash your hands before dinner."
+        },
+        {
+          "word": "morning",
+          "sentence": "The morning was cold and sunny."
+        }
+      ]
+    },
+    {
+      "id": "e3-08",
+      "title": "R-controlled er, ir, ur",
+      "pattern": "r-controlled: er, ir, ur",
+      "tip": "Er, ir and ur sound the same, so learn which one each word uses.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "her",
+          "sentence": "She lost her toque on the bus."
+        },
+        {
+          "word": "fern",
+          "sentence": "A tall fern grew in the forest."
+        },
+        {
+          "word": "letter",
+          "sentence": "I wrote a letter to my cousin."
+        },
+        {
+          "word": "winter",
+          "sentence": "Winter in Ottawa is cold and snowy."
+        },
+        {
+          "word": "bird",
+          "sentence": "A bird sat on the feeder."
+        },
+        {
+          "word": "girl",
+          "sentence": "The girl scored a goal."
+        },
+        {
+          "word": "shirt",
+          "sentence": "I spilled juice on my shirt."
+        },
+        {
+          "word": "first",
+          "sentence": "I was the first one in line."
+        },
+        {
+          "word": "turn",
+          "sentence": "It is your turn to roll the dice."
+        },
+        {
+          "word": "burn",
+          "sentence": "Be careful not to burn the marshmallow."
+        },
+        {
+          "word": "purple",
+          "sentence": "Purple is a mix of red and blue."
+        },
+        {
+          "word": "were",
+          "sentence": "We were almost late for the bus."
+        }
+      ]
+    },
+    {
+      "id": "e3-09",
+      "title": "Vowel sounds ou, ow, oi, oy",
+      "pattern": "diphthongs: ou/ow, oi/oy",
+      "tip": "Use ow and oy at the end of a word, ou and oi in the middle.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "cloud",
+          "sentence": "A fluffy cloud looked like a bunny."
+        },
+        {
+          "word": "house",
+          "sentence": "Our house has a red door."
+        },
+        {
+          "word": "mouth",
+          "sentence": "Cover your mouth when you cough."
+        },
+        {
+          "word": "found",
+          "sentence": "I found my lost mitten under the couch."
+        },
+        {
+          "word": "about",
+          "sentence": "This book is about a brave beaver."
+        },
+        {
+          "word": "cow",
+          "sentence": "The cow gave lots of milk."
+        },
+        {
+          "word": "owl",
+          "sentence": "An owl hooted in the night."
+        },
+        {
+          "word": "town",
+          "sentence": "Our town has a new library."
+        },
+        {
+          "word": "coin",
+          "sentence": "I put a coin in my piggy bank."
+        },
+        {
+          "word": "point",
+          "sentence": "Sharpen the point of your pencil."
+        },
+        {
+          "word": "boy",
+          "sentence": "The boy fed the ducks."
+        },
+        {
+          "word": "enjoy",
+          "sentence": "We enjoy tobogganing on the big hill."
+        }
+      ]
+    },
+    {
+      "id": "e3-10",
+      "title": "Ch and tch",
+      "pattern": "ch and tch",
+      "tip": "After a short vowel, the ch sound is usually spelled tch.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "chair",
+          "sentence": "Please push in your chair."
+        },
+        {
+          "word": "cheese",
+          "sentence": "I like cheese on my crackers."
+        },
+        {
+          "word": "child",
+          "sentence": "Each child got a sticker."
+        },
+        {
+          "word": "lunch",
+          "sentence": "We ate lunch in the gym."
+        },
+        {
+          "word": "bench",
+          "sentence": "The players sat on the bench."
+        },
+        {
+          "word": "which",
+          "sentence": "Which mitten is yours?"
+        },
+        {
+          "word": "match",
+          "sentence": "My socks do not match today."
+        },
+        {
+          "word": "catch",
+          "sentence": "Can you catch the ball?"
+        },
+        {
+          "word": "watch",
+          "sentence": "We watch the hockey game on Saturday night."
+        },
+        {
+          "word": "kitchen",
+          "sentence": "Dad is baking in the kitchen."
+        },
+        {
+          "word": "sketch",
+          "sentence": "I made a sketch of a moose."
+        },
+        {
+          "word": "switch",
+          "sentence": "Flip the switch to turn off the light."
+        }
+      ]
+    },
+    {
+      "id": "e3-11",
+      "title": "Sh, th and wh",
+      "pattern": "digraphs: sh, th, wh",
+      "tip": "Two letters make one sound, so write both of them.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "shell",
+          "sentence": "I found a pink shell on the sand."
+        },
+        {
+          "word": "brush",
+          "sentence": "Brush your hair before school."
+        },
+        {
+          "word": "fresh",
+          "sentence": "We ate fresh berries at the farm."
+        },
+        {
+          "word": "think",
+          "sentence": "I think it will snow tonight."
+        },
+        {
+          "word": "thank",
+          "sentence": "Remember to thank the bus driver."
+        },
+        {
+          "word": "both",
+          "sentence": "I need both hands to carry the box."
+        },
+        {
+          "word": "teeth",
+          "sentence": "The beaver has strong orange teeth."
+        },
+        {
+          "word": "whale",
+          "sentence": "A huge whale swam by the boat."
+        },
+        {
+          "word": "white",
+          "sentence": "The snow is white and soft."
+        },
+        {
+          "word": "when",
+          "sentence": "When does recess start?"
+        },
+        {
+          "word": "where",
+          "sentence": "Where did you put the puck?"
+        },
+        {
+          "word": "what",
+          "sentence": "What is your favourite colour?"
+        }
+      ]
+    },
+    {
+      "id": "e3-12",
+      "title": "Ph, ck and ng",
+      "pattern": "ph says f; ck after a short vowel; ng",
+      "tip": "Ph makes the f sound, and ck comes right after a short vowel.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "phone",
+          "sentence": "Mom's phone rang during dinner."
+        },
+        {
+          "word": "photo",
+          "sentence": "We took a photo of the frozen waterfall."
+        },
+        {
+          "word": "graph",
+          "sentence": "Our class made a graph of favourite snacks."
+        },
+        {
+          "word": "elephant",
+          "sentence": "The elephant sprayed water with its trunk."
+        },
+        {
+          "word": "duck",
+          "sentence": "A duck swam across the pond."
+        },
+        {
+          "word": "truck",
+          "sentence": "The garbage truck comes on Tuesday."
+        },
+        {
+          "word": "sock",
+          "sentence": "I lost one sock in the dryer."
+        },
+        {
+          "word": "black",
+          "sentence": "The cat has black fur."
+        },
+        {
+          "word": "sing",
+          "sentence": "We sing the anthem every morning."
+        },
+        {
+          "word": "long",
+          "sentence": "The winter feels very long."
+        },
+        {
+          "word": "strong",
+          "sentence": "You need strong arms to paddle a canoe."
+        },
+        {
+          "word": "young",
+          "sentence": "The young fox played in the field."
+        }
+      ]
+    },
+    {
+      "id": "e3-13",
+      "title": "Three-letter blends",
+      "pattern": "blends: str, spr, scr, spl, thr, shr, squ",
+      "tip": "Say the blend slowly so you hear all three sounds.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "string",
+          "sentence": "Tie a string to the kite."
+        },
+        {
+          "word": "street",
+          "sentence": "Our street is lined with maple trees."
+        },
+        {
+          "word": "stream",
+          "sentence": "Fish swim in the cold stream."
+        },
+        {
+          "word": "spring",
+          "sentence": "The snow melts in the spring."
+        },
+        {
+          "word": "spray",
+          "sentence": "The waves made a cold spray on my face."
+        },
+        {
+          "word": "scrub",
+          "sentence": "Scrub the mud off your boots."
+        },
+        {
+          "word": "scratch",
+          "sentence": "The cat did not scratch me."
+        },
+        {
+          "word": "splash",
+          "sentence": "The kids splash in the pool."
+        },
+        {
+          "word": "split",
+          "sentence": "We split the cookie in half."
+        },
+        {
+          "word": "throw",
+          "sentence": "Throw the ball to me!"
+        },
+        {
+          "word": "shrink",
+          "sentence": "My wool sweater might shrink in the dryer."
+        },
+        {
+          "word": "squirrel",
+          "sentence": "A squirrel hid nuts in the yard."
+        }
+      ]
+    },
+    {
+      "id": "e3-14",
+      "title": "Soft c and soft g",
+      "pattern": "soft c (ce, ci) and soft g (ge, gi)",
+      "tip": "When c or g comes before e or i, it often makes a soft sound.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "city",
+          "sentence": "Ottawa is the capital city of Canada."
+        },
+        {
+          "word": "circle",
+          "sentence": "Sit in a circle on the carpet."
+        },
+        {
+          "word": "pencil",
+          "sentence": "My pencil needs to be sharpened."
+        },
+        {
+          "word": "face",
+          "sentence": "Carve a happy face on the pumpkin."
+        },
+        {
+          "word": "ice",
+          "sentence": "The ice on the rink is smooth."
+        },
+        {
+          "word": "dance",
+          "sentence": "We dance at the winter carnival."
+        },
+        {
+          "word": "giant",
+          "sentence": "The giant in the story was friendly."
+        },
+        {
+          "word": "gem",
+          "sentence": "The shiny gem sparkled in the sun."
+        },
+        {
+          "word": "page",
+          "sentence": "Turn to the next page."
+        },
+        {
+          "word": "cage",
+          "sentence": "The hamster runs in its cage."
+        },
+        {
+          "word": "orange",
+          "sentence": "I peeled an orange for my snack."
+        },
+        {
+          "word": "large",
+          "sentence": "A large moose crossed the road."
+        }
+      ]
+    },
+    {
+      "id": "e3-15",
+      "title": "Silent letters",
+      "pattern": "silent letters: kn, wr, mb",
+      "tip": "Some letters are quiet: k in kn, w in wr and b in mb.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "knee",
+          "sentence": "I scraped my knee on the ice."
+        },
+        {
+          "word": "knock",
+          "sentence": "Please knock before you come in."
+        },
+        {
+          "word": "knife",
+          "sentence": "Ask a grown-up to cut it with a knife."
+        },
+        {
+          "word": "knot",
+          "sentence": "Tie a knot in your skate laces."
+        },
+        {
+          "word": "know",
+          "sentence": "Do you know the words to the song?"
+        },
+        {
+          "word": "write",
+          "sentence": "I can write my name in cursive."
+        },
+        {
+          "word": "wrong",
+          "sentence": "I got one answer wrong on the quiz."
+        },
+        {
+          "word": "wrap",
+          "sentence": "Wrap the gift in red paper."
+        },
+        {
+          "word": "wrist",
+          "sentence": "My watch is on my wrist."
+        },
+        {
+          "word": "lamb",
+          "sentence": "The lamb followed its mother."
+        },
+        {
+          "word": "thumb",
+          "sentence": "I hurt my thumb when I fell."
+        },
+        {
+          "word": "climb",
+          "sentence": "We climb the big hill to sled down."
+        }
+      ]
+    },
+    {
+      "id": "e3-16",
+      "title": "Double consonants",
+      "pattern": "double consonants in the middle: rabbit",
+      "tip": "Clap the two parts of the word; the middle letter is written twice.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "rabbit",
+          "sentence": "The rabbit has white fur in winter."
+        },
+        {
+          "word": "kitten",
+          "sentence": "The kitten chased a ball of yarn."
+        },
+        {
+          "word": "puppy",
+          "sentence": "Our new puppy chewed my slipper."
+        },
+        {
+          "word": "mitten",
+          "sentence": "I lost my left mitten at recess."
+        },
+        {
+          "word": "button",
+          "sentence": "Press the button to open the door."
+        },
+        {
+          "word": "butter",
+          "sentence": "Spread butter on the warm bread."
+        },
+        {
+          "word": "dinner",
+          "sentence": "We had soup for dinner."
+        },
+        {
+          "word": "summer",
+          "sentence": "We go to the cottage in the summer."
+        },
+        {
+          "word": "little",
+          "sentence": "A little chickadee landed on my hand."
+        },
+        {
+          "word": "yellow",
+          "sentence": "The school bus is yellow."
+        },
+        {
+          "word": "pillow",
+          "sentence": "I hugged my pillow and fell asleep."
+        },
+        {
+          "word": "bottle",
+          "sentence": "Fill your water bottle before the game."
+        }
+      ]
+    },
+    {
+      "id": "e3-17",
+      "title": "Adding -ed",
+      "pattern": "-ed: just add, drop the e, or double the last letter",
+      "tip": "Drop a silent e before -ed, and double the last letter after a short vowel.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "jumped",
+          "sentence": "The frog jumped into the pond."
+        },
+        {
+          "word": "played",
+          "sentence": "We played tag at recess."
+        },
+        {
+          "word": "helped",
+          "sentence": "I helped Dad shovel the driveway."
+        },
+        {
+          "word": "wanted",
+          "sentence": "She wanted a red toque."
+        },
+        {
+          "word": "skated",
+          "sentence": "We skated on the canal."
+        },
+        {
+          "word": "smiled",
+          "sentence": "The baby smiled at me."
+        },
+        {
+          "word": "baked",
+          "sentence": "Grandma baked butter tarts."
+        },
+        {
+          "word": "hoped",
+          "sentence": "We hoped for a snow day."
+        },
+        {
+          "word": "hopped",
+          "sentence": "The bunny hopped across the yard."
+        },
+        {
+          "word": "stopped",
+          "sentence": "The bus stopped at the corner."
+        },
+        {
+          "word": "clapped",
+          "sentence": "Everyone clapped after the song."
+        },
+        {
+          "word": "planned",
+          "sentence": "We planned a picnic by the river."
+        }
+      ]
+    },
+    {
+      "id": "e3-18",
+      "title": "Adding -ing",
+      "pattern": "-ing: just add, drop the e, or double the last letter",
+      "tip": "Drop a silent e before -ing, and double the last letter after a short vowel.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "reading",
+          "sentence": "I am reading a book about wolves."
+        },
+        {
+          "word": "fishing",
+          "sentence": "We went fishing off the dock."
+        },
+        {
+          "word": "going",
+          "sentence": "We are going to the sugar shack."
+        },
+        {
+          "word": "making",
+          "sentence": "We are making maple taffy on the snow."
+        },
+        {
+          "word": "riding",
+          "sentence": "She is riding her bike to school."
+        },
+        {
+          "word": "hiking",
+          "sentence": "We went hiking in Gatineau Park."
+        },
+        {
+          "word": "sliding",
+          "sentence": "The kids are sliding down the hill."
+        },
+        {
+          "word": "running",
+          "sentence": "Please stop running in the hallway."
+        },
+        {
+          "word": "swimming",
+          "sentence": "I like swimming in the lake."
+        },
+        {
+          "word": "sitting",
+          "sentence": "The cat is sitting in the sun."
+        },
+        {
+          "word": "shopping",
+          "sentence": "Mom is shopping for snow boots."
+        },
+        {
+          "word": "digging",
+          "sentence": "The dog is digging in the snow."
+        }
+      ]
+    },
+    {
+      "id": "e3-19",
+      "title": "Plurals with -s and -es",
+      "pattern": "plurals: -s, and -es after s, x, sh, ch",
+      "tip": "Add -es when the word ends in s, x, sh or ch; otherwise add -s.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "boots",
+          "sentence": "Put your boots on the mat."
+        },
+        {
+          "word": "trees",
+          "sentence": "The trees are bare in winter."
+        },
+        {
+          "word": "apples",
+          "sentence": "We picked apples in the orchard."
+        },
+        {
+          "word": "friends",
+          "sentence": "My friends came over to play."
+        },
+        {
+          "word": "boxes",
+          "sentence": "We packed our toys in boxes."
+        },
+        {
+          "word": "foxes",
+          "sentence": "Two red foxes ran across the field."
+        },
+        {
+          "word": "dishes",
+          "sentence": "I helped wash the dishes."
+        },
+        {
+          "word": "brushes",
+          "sentence": "Clean the paint brushes in water."
+        },
+        {
+          "word": "lunches",
+          "sentence": "We packed our lunches for the trip."
+        },
+        {
+          "word": "buses",
+          "sentence": "The yellow buses lined up at school."
+        },
+        {
+          "word": "glasses",
+          "sentence": "Grandpa wears glasses to read."
+        },
+        {
+          "word": "wishes",
+          "sentence": "She made three wishes on her birthday."
+        }
+      ]
+    },
+    {
+      "id": "e3-20",
+      "title": "Plurals with -ies and special plurals",
+      "pattern": "plurals: y to i + es; special plurals",
+      "tip": "If a word ends in a consonant and y, change the y to i and add -es.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "babies",
+          "sentence": "The babies napped after lunch."
+        },
+        {
+          "word": "puppies",
+          "sentence": "The puppies tumbled in the snow."
+        },
+        {
+          "word": "berries",
+          "sentence": "We picked berries in July."
+        },
+        {
+          "word": "cities",
+          "sentence": "Ottawa and Toronto are big cities."
+        },
+        {
+          "word": "stories",
+          "sentence": "Grandma tells the best stories."
+        },
+        {
+          "word": "families",
+          "sentence": "Many families came to the winter festival."
+        },
+        {
+          "word": "children",
+          "sentence": "The children built a snow fort."
+        },
+        {
+          "word": "mice",
+          "sentence": "Two mice hid in the barn."
+        },
+        {
+          "word": "geese",
+          "sentence": "The geese honked as they flew south."
+        },
+        {
+          "word": "feet",
+          "sentence": "My feet are cold in these boots."
+        },
+        {
+          "word": "leaves",
+          "sentence": "We raked the leaves into a big pile."
+        },
+        {
+          "word": "wolves",
+          "sentence": "Wolves howl at night in the forest."
+        }
+      ]
+    },
+    {
+      "id": "e3-21",
+      "title": "Comparing with -er and -est",
+      "pattern": "comparatives: -er (two things), -est (the most)",
+      "tip": "Use -er to compare two things and -est for the most of all.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "faster",
+          "sentence": "A rabbit is faster than a turtle."
+        },
+        {
+          "word": "fastest",
+          "sentence": "She is the fastest skater on the team."
+        },
+        {
+          "word": "colder",
+          "sentence": "Today is colder than yesterday."
+        },
+        {
+          "word": "coldest",
+          "sentence": "January is the coldest month of the year."
+        },
+        {
+          "word": "bigger",
+          "sentence": "A moose is bigger than a deer."
+        },
+        {
+          "word": "biggest",
+          "sentence": "That is the biggest snowman I have ever seen."
+        },
+        {
+          "word": "funnier",
+          "sentence": "This joke is funnier than the last one."
+        },
+        {
+          "word": "funniest",
+          "sentence": "My uncle tells the funniest jokes."
+        },
+        {
+          "word": "nicer",
+          "sentence": "The weather is nicer today."
+        },
+        {
+          "word": "nicest",
+          "sentence": "You are the nicest person on our street."
+        },
+        {
+          "word": "taller",
+          "sentence": "My brother is taller than me."
+        },
+        {
+          "word": "tallest",
+          "sentence": "The tallest tree in the park is a pine."
+        }
+      ]
+    },
+    {
+      "id": "e3-22",
+      "title": "Prefixes un-, re-, pre-",
+      "pattern": "prefixes: un- (not), re- (again), pre- (before)",
+      "tip": "Spell the prefix, then spell the base word without changing it.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "unhappy",
+          "sentence": "The puppy was unhappy in the rain."
+        },
+        {
+          "word": "unlock",
+          "sentence": "Use the key to unlock the door."
+        },
+        {
+          "word": "untie",
+          "sentence": "Untie your skates before you take them off."
+        },
+        {
+          "word": "unsafe",
+          "sentence": "Thin ice is unsafe to walk on."
+        },
+        {
+          "word": "unkind",
+          "sentence": "It is unkind to leave someone out."
+        },
+        {
+          "word": "redo",
+          "sentence": "I had to redo my math page."
+        },
+        {
+          "word": "refill",
+          "sentence": "Can you refill my water bottle?"
+        },
+        {
+          "word": "reread",
+          "sentence": "I love to reread my favourite book."
+        },
+        {
+          "word": "rebuild",
+          "sentence": "We had to rebuild the fort after the wind."
+        },
+        {
+          "word": "preheat",
+          "sentence": "Preheat the oven before baking."
+        },
+        {
+          "word": "preschool",
+          "sentence": "My little sister goes to preschool."
+        },
+        {
+          "word": "preview",
+          "sentence": "We watched a preview of the new movie."
+        }
+      ]
+    },
+    {
+      "id": "e3-23",
+      "title": "Suffixes -ful and -less",
+      "pattern": "suffixes: -ful (full of), -less (without)",
+      "tip": "The suffix -ful has only one l at the end.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "helpful",
+          "sentence": "Thank you for being so helpful."
+        },
+        {
+          "word": "careful",
+          "sentence": "Be careful on the icy steps."
+        },
+        {
+          "word": "thankful",
+          "sentence": "I am thankful for my family."
+        },
+        {
+          "word": "playful",
+          "sentence": "The playful otter slid down the bank."
+        },
+        {
+          "word": "hopeful",
+          "sentence": "We are hopeful the rink will open soon."
+        },
+        {
+          "word": "peaceful",
+          "sentence": "The lake is peaceful in the morning."
+        },
+        {
+          "word": "careless",
+          "sentence": "A careless mistake cost me a point."
+        },
+        {
+          "word": "fearless",
+          "sentence": "The fearless goalie stopped the puck."
+        },
+        {
+          "word": "endless",
+          "sentence": "The snowy field looked endless."
+        },
+        {
+          "word": "spotless",
+          "sentence": "We cleaned the kitchen until it was spotless."
+        },
+        {
+          "word": "harmless",
+          "sentence": "This little garter snake is harmless."
+        },
+        {
+          "word": "useless",
+          "sentence": "A pencil with no lead is useless."
+        }
+      ]
+    },
+    {
+      "id": "e3-24",
+      "title": "Suffixes -ly and -ness",
+      "pattern": "suffixes: -ly (how), -ness (a feeling or state)",
+      "tip": "If the word ends in a consonant and y, change the y to i before adding -ly or -ness.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "quickly",
+          "sentence": "The fox ran quickly into the woods."
+        },
+        {
+          "word": "slowly",
+          "sentence": "The snowflakes fell slowly."
+        },
+        {
+          "word": "quietly",
+          "sentence": "We read quietly in the library."
+        },
+        {
+          "word": "loudly",
+          "sentence": "The crowd cheered loudly for the team."
+        },
+        {
+          "word": "safely",
+          "sentence": "Cross the street safely."
+        },
+        {
+          "word": "happily",
+          "sentence": "The dog wagged its tail happily."
+        },
+        {
+          "word": "really",
+          "sentence": "It is really cold this morning."
+        },
+        {
+          "word": "kindness",
+          "sentence": "Show kindness to everyone."
+        },
+        {
+          "word": "darkness",
+          "sentence": "The owl hunts in the darkness."
+        },
+        {
+          "word": "sadness",
+          "sentence": "Her sadness went away when her friend called."
+        },
+        {
+          "word": "softness",
+          "sentence": "I love the softness of my new blanket."
+        },
+        {
+          "word": "goodness",
+          "sentence": "Oh my goodness, look at all that snow!"
+        }
+      ]
+    },
+    {
+      "id": "e3-25",
+      "title": "Compound words",
+      "pattern": "compound words: two small words make one",
+      "tip": "Spell the first small word, then the second, with no space between.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "snowsuit",
+          "sentence": "Zip up your snowsuit before recess."
+        },
+        {
+          "word": "snowflake",
+          "sentence": "A snowflake landed on my nose."
+        },
+        {
+          "word": "snowball",
+          "sentence": "We had a snowball fight in the yard."
+        },
+        {
+          "word": "sunflower",
+          "sentence": "The sunflower turned to face the sun."
+        },
+        {
+          "word": "playground",
+          "sentence": "We met at the playground after school."
+        },
+        {
+          "word": "backpack",
+          "sentence": "Put your lunch in your backpack."
+        },
+        {
+          "word": "bedroom",
+          "sentence": "My bedroom has a blue rug."
+        },
+        {
+          "word": "cupcake",
+          "sentence": "I had a cupcake at the party."
+        },
+        {
+          "word": "rainbow",
+          "sentence": "A rainbow came out after the rain."
+        },
+        {
+          "word": "homework",
+          "sentence": "I finished my homework before supper."
+        },
+        {
+          "word": "outside",
+          "sentence": "Let's play outside in the snow."
+        },
+        {
+          "word": "sometimes",
+          "sentence": "Sometimes we have pancakes for breakfast."
+        }
+      ]
+    },
+    {
+      "id": "e3-26",
+      "title": "Contractions",
+      "pattern": "contractions: an apostrophe replaces missing letters",
+      "tip": "Put the apostrophe exactly where the letters were taken out.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "can't",
+          "sentence": "I can't find my other mitten."
+        },
+        {
+          "word": "don't",
+          "sentence": "Don't forget your toque!"
+        },
+        {
+          "word": "isn't",
+          "sentence": "The rink isn't open yet."
+        },
+        {
+          "word": "didn't",
+          "sentence": "We didn't hear the bell."
+        },
+        {
+          "word": "won't",
+          "sentence": "The car won't start in the cold."
+        },
+        {
+          "word": "wasn't",
+          "sentence": "It wasn't me who ate the cookie!"
+        },
+        {
+          "word": "we're",
+          "sentence": "We're going sledding after lunch."
+        },
+        {
+          "word": "you're",
+          "sentence": "You're a great goalie!"
+        },
+        {
+          "word": "she's",
+          "sentence": "She's my best friend."
+        },
+        {
+          "word": "let's",
+          "sentence": "Let's build a snow fort."
+        },
+        {
+          "word": "that's",
+          "sentence": "That's the longest icicle I have ever seen!"
+        },
+        {
+          "word": "we'll",
+          "sentence": "We'll meet you at the rink."
+        }
+      ]
+    },
+    {
+      "id": "e3-27",
+      "title": "Homophones 1",
+      "pattern": "homophones: sound the same, spelled differently",
+      "tip": "Listen to the whole sentence to know which spelling you need.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "to",
+          "sentence": "We walked to the library after school."
+        },
+        {
+          "word": "two",
+          "sentence": "I have two cats, a black one and a white one."
+        },
+        {
+          "word": "too",
+          "sentence": "Can I come skating too?"
+        },
+        {
+          "word": "there",
+          "sentence": "Put your boots over there by the door."
+        },
+        {
+          "word": "their",
+          "sentence": "The twins forgot their skates at home."
+        },
+        {
+          "word": "they're",
+          "sentence": "They're coming over for supper tonight."
+        },
+        {
+          "word": "for",
+          "sentence": "This card is for you."
+        },
+        {
+          "word": "four",
+          "sentence": "A dog has four legs."
+        },
+        {
+          "word": "ate",
+          "sentence": "I ate a big bowl of oatmeal."
+        },
+        {
+          "word": "eight",
+          "sentence": "A spider has eight legs."
+        },
+        {
+          "word": "one",
+          "sentence": "I have one little brother."
+        },
+        {
+          "word": "won",
+          "sentence": "Our team won the hockey game!"
+        }
+      ]
+    },
+    {
+      "id": "e3-28",
+      "title": "Homophones 2",
+      "pattern": "homophones: sound the same, spelled differently",
+      "tip": "Think about the meaning first, then choose the spelling.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "its",
+          "sentence": "The dog wagged its tail."
+        },
+        {
+          "word": "it's",
+          "sentence": "It's cold, so wear your toque."
+        },
+        {
+          "word": "hear",
+          "sentence": "I can hear the geese honking."
+        },
+        {
+          "word": "here",
+          "sentence": "Come here and look at this!"
+        },
+        {
+          "word": "sea",
+          "sentence": "Whales swim in the deep sea."
+        },
+        {
+          "word": "see",
+          "sentence": "I can see the moon from my window."
+        },
+        {
+          "word": "flower",
+          "sentence": "A yellow flower grew by the fence."
+        },
+        {
+          "word": "flour",
+          "sentence": "We need flour to bake the cookies."
+        },
+        {
+          "word": "meet",
+          "sentence": "Let's meet at the rink at noon."
+        },
+        {
+          "word": "meat",
+          "sentence": "Wolves eat meat."
+        },
+        {
+          "word": "your",
+          "sentence": "Is this your hockey stick?"
+        },
+        {
+          "word": "knew",
+          "sentence": "I knew the answer right away."
+        }
+      ]
+    },
+    {
+      "id": "e3-29",
+      "title": "Canadian spellings",
+      "pattern": "Canadian spellings: -our, -re, -lled",
+      "tip": "In Canada we write colour with our, centre with re, and travelled with two l's.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "colour",
+          "sentence": "Blue is the colour of the sky."
+        },
+        {
+          "word": "colourful",
+          "sentence": "The fall leaves are so colourful."
+        },
+        {
+          "word": "favourite",
+          "sentence": "Hockey is our favourite winter sport."
+        },
+        {
+          "word": "neighbour",
+          "sentence": "Our neighbour helped shovel our driveway."
+        },
+        {
+          "word": "flavour",
+          "sentence": "Maple is the best flavour of ice cream."
+        },
+        {
+          "word": "harbour",
+          "sentence": "Boats bobbed in the harbour."
+        },
+        {
+          "word": "centre",
+          "sentence": "We went to the science centre."
+        },
+        {
+          "word": "metre",
+          "sentence": "The snow was almost one metre deep."
+        },
+        {
+          "word": "litre",
+          "sentence": "Please buy a litre of milk at the store."
+        },
+        {
+          "word": "theatre",
+          "sentence": "We saw a play at the theatre."
+        },
+        {
+          "word": "travelled",
+          "sentence": "We travelled to Montreal by train."
+        },
+        {
+          "word": "cancelled",
+          "sentence": "School was cancelled because of the storm."
+        }
+      ]
+    },
+    {
+      "id": "e3-30",
+      "title": "Tricky high-frequency words",
+      "pattern": "high-frequency words that do not follow the rules",
+      "tip": "These words break the rules, so look, say, cover, write and check.",
+      "challenge": false,
+      "words": [
+        {
+          "word": "because",
+          "sentence": "I wore my snowsuit because it was cold."
+        },
+        {
+          "word": "friend",
+          "sentence": "My friend and I built a fort."
+        },
+        {
+          "word": "said",
+          "sentence": "Mom said we could go skating."
+        },
+        {
+          "word": "again",
+          "sentence": "Can we play that game again?"
+        },
+        {
+          "word": "beautiful",
+          "sentence": "The northern lights were beautiful."
+        },
+        {
+          "word": "different",
+          "sentence": "Every snowflake is different."
+        },
+        {
+          "word": "could",
+          "sentence": "I could see my breath in the cold air."
+        },
+        {
+          "word": "would",
+          "sentence": "Would you like some hot chocolate?"
+        },
+        {
+          "word": "should",
+          "sentence": "You should wear a helmet when you skate."
+        },
+        {
+          "word": "does",
+          "sentence": "Does your dog like the snow?"
+        },
+        {
+          "word": "once",
+          "sentence": "We went to the cottage once last summer."
+        },
+        {
+          "word": "laugh",
+          "sentence": "My baby brother makes me laugh."
+        }
+      ]
+    },
+    {
+      "id": "e3-31",
+      "title": "Challenge: long words",
+      "pattern": "longer words: spell one syllable at a time",
+      "tip": "Clap the syllables, then spell each part.",
+      "challenge": true,
+      "words": [
+        {
+          "word": "adventure",
+          "sentence": "Our canoe trip was a real adventure."
+        },
+        {
+          "word": "important",
+          "sentence": "It is important to wear a helmet."
+        },
+        {
+          "word": "temperature",
+          "sentence": "The temperature dropped below zero overnight."
+        },
+        {
+          "word": "community",
+          "sentence": "Our community built a new outdoor rink."
+        },
+        {
+          "word": "celebrate",
+          "sentence": "We celebrate Canada Day on July 1."
+        },
+        {
+          "word": "vegetable",
+          "sentence": "Carrots are my favourite vegetable."
+        },
+        {
+          "word": "remember",
+          "sentence": "Remember to bring your library book."
+        },
+        {
+          "word": "surprise",
+          "sentence": "We planned a surprise party for Dad."
+        },
+        {
+          "word": "together",
+          "sentence": "We shovelled the driveway together."
+        },
+        {
+          "word": "tomorrow",
+          "sentence": "Tomorrow we are going skating."
+        },
+        {
+          "word": "yesterday",
+          "sentence": "Yesterday it snowed all day."
+        },
+        {
+          "word": "interesting",
+          "sentence": "The museum had many interesting dinosaur bones."
+        },
+        {
+          "word": "library",
+          "sentence": "I borrowed three books from the library."
+        },
+        {
+          "word": "breakfast",
+          "sentence": "We had pancakes and maple syrup for breakfast."
+        },
+        {
+          "word": "calendar",
+          "sentence": "Mark the field trip on the calendar."
+        }
+      ]
+    },
+    {
+      "id": "e3-32",
+      "title": "Challenge: tricky spellings",
+      "pattern": "tricky words: ough, ie/ei, silent letters",
+      "tip": "Find the tricky part of the word and practise that part twice.",
+      "challenge": true,
+      "words": [
+        {
+          "word": "through",
+          "sentence": "The train went through a long tunnel."
+        },
+        {
+          "word": "thought",
+          "sentence": "I thought it would snow today."
+        },
+        {
+          "word": "enough",
+          "sentence": "Do we have enough snow to build a fort?"
+        },
+        {
+          "word": "answer",
+          "sentence": "Raise your hand to answer."
+        },
+        {
+          "word": "special",
+          "sentence": "Today is a special day for our class."
+        },
+        {
+          "word": "minute",
+          "sentence": "Wait one minute while I find my mitts."
+        },
+        {
+          "word": "guess",
+          "sentence": "Can you guess what is in the box?"
+        },
+        {
+          "word": "believe",
+          "sentence": "I believe you can do it!"
+        },
+        {
+          "word": "question",
+          "sentence": "May I ask a question?"
+        },
+        {
+          "word": "piece",
+          "sentence": "Can I have a piece of pie?"
+        },
+        {
+          "word": "already",
+          "sentence": "The bus has already left."
+        },
+        {
+          "word": "probably",
+          "sentence": "It will probably snow tonight."
+        },
+        {
+          "word": "beginning",
+          "sentence": "The beginning of the story was exciting."
+        },
+        {
+          "word": "knowledge",
+          "sentence": "Reading books gives you knowledge."
+        },
+        {
+          "word": "weight",
+          "sentence": "The scale shows the weight of the pumpkin."
+        }
+      ]
+    },
+    {
+      "id": "e3-33",
+      "title": "Challenge: Canada and nature",
+      "pattern": "nature words with tricky parts",
+      "tip": "Say the word in parts and listen for double letters and silent letters.",
+      "challenge": true,
+      "words": [
+        {
+          "word": "mountain",
+          "sentence": "We hiked up the mountain."
+        },
+        {
+          "word": "environment",
+          "sentence": "We help the environment when we recycle."
+        },
+        {
+          "word": "neighbourhood",
+          "sentence": "Our neighbourhood has a big park."
+        },
+        {
+          "word": "toboggan",
+          "sentence": "Five kids fit on the long toboggan."
+        },
+        {
+          "word": "chickadee",
+          "sentence": "A chickadee ate seeds from my hand."
+        },
+        {
+          "word": "porcupine",
+          "sentence": "A porcupine has sharp quills."
+        },
+        {
+          "word": "raccoon",
+          "sentence": "A raccoon knocked over our green bin."
+        },
+        {
+          "word": "blizzard",
+          "sentence": "The blizzard closed the roads."
+        },
+        {
+          "word": "icicle",
+          "sentence": "A long icicle hung from the roof."
+        },
+        {
+          "word": "thermometer",
+          "sentence": "The thermometer says it is minus twenty."
+        },
+        {
+          "word": "lightning",
+          "sentence": "Lightning flashed across the sky."
+        },
+        {
+          "word": "weather",
+          "sentence": "The weather is sunny and cold."
+        },
+        {
+          "word": "canoe",
+          "sentence": "We paddled the canoe across the lake."
+        },
+        {
+          "word": "autumn",
+          "sentence": "The leaves turn red in autumn."
+        },
+        {
+          "word": "island",
+          "sentence": "We camped on a small island."
+        }
+      ]
+    }
+  ]
+}

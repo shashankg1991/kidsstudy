@@ -11,7 +11,7 @@ import * as checkup from './core/checkup.js';
 import { today } from './core/track.js';
 import * as U from './core/util.js';
 
-const ORDER = { k: ['plan', 'year', 'phonics', 'math', 'vocab', 'coding', 'science', 'typing'], g3: ['plan', 'year', 'ccat', 'math', 'vocab', 'coding', 'typing', 'science', 'ib'] };
+const ORDER = { k: ['plan', 'year', 'phonics', 'spelling', 'math', 'vocab', 'grammar', 'coding', 'science', 'typing'], g3: ['plan', 'year', 'ccat', 'math', 'spelling', 'grammar', 'vocab', 'coding', 'typing', 'science', 'ib'] };
 
 async function boot() {
   await cloud.init();
@@ -23,7 +23,7 @@ async function boot() {
   const mods = await Promise.all([
     import('./plan/index.js'), import('./ccat/index.js'), import('./ib/index.js'), import('./phonics/index.js'),
     import('./vocab/index.js'), import('./math/index.js'), import('./coding/index.js'), import('./science/index.js'),
-    import('./typing/index.js'), import('./yearplan/index.js'),
+    import('./typing/index.js'), import('./yearplan/index.js'), import('./spelling/index.js'), import('./grammar/index.js'),
   ]);
   const parent = await import('./parent/index.js');
   mods.forEach((m) => {
@@ -65,6 +65,7 @@ function home() {
   setView(`<section class="hero home"><h1>${p.avatar} Hi, ${U.esc(p.name)}!</h1>
 <p>${doneToday ? `You've done ${doneToday} things today. Keep going!` : 'Ready to learn something new today?'} · 🏅 ${badges} badge${badges === 1 ? '' : 's'}</p>
 <div class="row"><a class="btn primary big" href="#/plan">📅 Today's plan</a><a class="btn big" href="#/checkups">🏅 Check-ups</a>${S.profiles().length > 1 ? '<a class="btn" href="#/profiles">🔁 Switch child</a>' : ''}</div></section>
+${modules.filter((m) => m.homeCard).map((m) => m.homeCard()).join('')}
 <div class="grid modules">${mine.filter((m) => m.id !== 'plan').map((m) => moduleTile(m, t)).join('')}</div>
 ${others.length ? `<h2 class="muted-head">More</h2><div class="grid modules small">${others.map((m) => moduleTile(m, t === 'k' ? 'g3' : 'k')).join('')}</div>` : ''}
 <p class="muted center">Saved ${cloud.currentUser() ? 'to your account and this device' : 'on this device'}. <a href="#/progress">Progress report</a> · <a href="#/account">Cloud sync</a> · <a href="#/admin">Add questions</a></p>`);

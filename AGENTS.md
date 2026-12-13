@@ -35,7 +35,7 @@ Read [README.md](README.md) for the module list, code layout, content formats an
 
 ```bash
 npm run build
-cp scripts/smoke.html dist/ && mkdir -p dist/content && cp -r content/coding dist/content/
+cp scripts/smoke.html dist/ && mkdir -p dist/content && cp -r content/coding content/spelling dist/content/
 npx vite preview --port 4317 --strictPort &
 "/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless=new --disable-gpu \
   --user-data-dir="$TEMP/edge-smoke" --virtual-time-budget=180000 \
@@ -47,9 +47,16 @@ Low scores in the output are expected, because the test always taps the first ch
 ## Status and backlog (as of 2026-12-13)
 
 **Done:**
-- 12 modules: Today and reading log, Year plan, Check-ups, Math, Coding, Science, Typing, CCAT, IB, Letter sounds, Words · Mots, and the parent pages.
+- 14 modules: Today and reading log, Year plan, Check-ups, Math, Spelling bee, Grammar, Coding, Science, Typing, CCAT, IB, Letter sounds, Words · Mots, and the parent pages.
+- **Due today on the home page.** `homeCard()` in `src/plan/index.js` shows today's checklist, plus each module's `info.due(track)` → `[{ label, n, href }]` (vocabulary and spelling report words due for review). A new module that has reviews should add `due`.
+- **Spelling and grammar (2026-12-13).**
+  - Spelling: kindergarten builds words from letter tiles; Grade 3 types them, and French adds accent buttons. Missed words are scheduled like vocabulary (Leitner boxes). The Spell-a-thon is the spelling check-up (`href` + `resultOf`).
+  - Grammar: "tap the word" questions become multiple choice in check-ups; multi-word taps are left out of check-ups.
+  - Content: `content/spelling/*.json` and `content/grammar/*.json`, validated by the content check.
 - Child profiles.
 - Supabase schema and sync code.
+- **Ottawa IB.** `src/ib/roadmap.js` puts Ottawa first: the schools with IB (OCDSB, CEPEO, French Catholic, independent) and how entry works. Each fact cites its source and says whether the page was read or only seen as a search result (ibo.org and ocdsb.ca refused automated fetches). Toronto and other boards are kept for comparison.
+- **French science words.** Every science key word has an `fr` term (with its article), enforced by the content check. Unit pages show it with 🔊, and the vocab lists `fr-sci-k` and `fr-sci-g3` ("Sciences en français") are built from it. An independent review settled on "la force à distance" for non-contact force (Science North's Ontario Grade 3 French lessons).
 
 **Open:**
 - **Supabase is connected.**
@@ -60,6 +67,8 @@ Low scores in the output are expected, because the test always taps the first ch
     - `.env.local` (local only) holds the same two values for local runs.
     - `.env.secrets.local` (local only) holds every key: service_role, database password and connection string.
   - Still open: if the site moves off `*.vercel.app`, add its domain to Auth › URL Configuration. The Site URL is currently `http://localhost:5173`. Nobody has tested a real sign-in yet.
-- **Ottawa IB.** The IB roadmap in `src/ib/` is Toronto-centric. Ottawa IB schools are already in `content/yearplan/resources.json`.
-- **French science words.** Add French key words to each science unit, to match immersion school.
-- **Check the Vercel project settings after the first push.** The old project was static. It needs Framework "Vite" and output folder `dist`; `vercel.json` sets these unless the dashboard overrides them.
+- **Ottawa IB, still unsettled:**
+  - OCDSB's criteria beyond the written questionnaire, and any fees.
+  - Whether a bilingual IB Diploma is possible at OCDSB.
+  - Which IB programmes Elmwood offers, and whether Pierre-de-Blois is authorized.
+  - Re-check `src/ib/roadmap.js` once a year: the dates in it describe the 2026–27 cycle.

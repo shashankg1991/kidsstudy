@@ -1,0 +1,746 @@
+{
+  "lang": "en",
+  "level": "k",
+  "title": "Grammar · Kindergarten",
+  "topics": [
+    {
+      "id": "gk-capitals",
+      "title": "Big letter to start",
+      "emoji": "🔠",
+      "lesson": [
+        {
+          "heading": "A sentence starts big",
+          "text": "The first word of a sentence starts with a capital letter, like <b>T</b>he dog runs."
+        },
+        {
+          "heading": "Big and small letters",
+          "text": "Every letter has a big shape and a small shape: <b>A</b> and a, <b>B</b> and b."
+        },
+        {
+          "heading": "I is always big",
+          "text": "When you talk about yourself, <b>I</b> is always a big letter: <b>I</b> can hop."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which sentence starts the right way?",
+          "answer": "The cat naps.",
+          "wrong": [
+            "the cat naps.",
+            "tHe cat naps.",
+            "the Cat naps."
+          ],
+          "why": "A sentence starts with a capital letter: The."
+        },
+        {
+          "type": "choice",
+          "q": "Which sentence starts the right way?",
+          "answer": "Dad runs.",
+          "wrong": [
+            "dad runs.",
+            "dAd runs.",
+            "dad Runs."
+          ],
+          "why": "The first letter, D, is big."
+        },
+        {
+          "type": "choice",
+          "q": "Which one is a big letter?",
+          "answer": "B",
+          "wrong": [
+            "b",
+            "d",
+            "p"
+          ],
+          "why": "B is the big shape. b is the small shape."
+        },
+        {
+          "type": "choice",
+          "q": "Which is the big letter for <b>a</b>?",
+          "answer": "A",
+          "wrong": [
+            "a",
+            "e",
+            "o"
+          ],
+          "why": "A is the big shape of a."
+        },
+        {
+          "type": "choice",
+          "q": "🐸 Which sentence starts the right way?",
+          "answer": "A frog hops.",
+          "wrong": [
+            "a frog hops.",
+            "a Frog hops.",
+            "a frog Hops."
+          ],
+          "why": "The first word, A, starts with a big letter."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a big letter.",
+          "sentence": "we like snow.",
+          "answer": [
+            "we"
+          ],
+          "why": "We is the first word, so it needs a big W."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a big letter.",
+          "sentence": "my mom sings.",
+          "answer": [
+            "my"
+          ],
+          "why": "My is the first word, so it needs a big M."
+        },
+        {
+          "type": "choice",
+          "q": "Where does the big letter go in a sentence?",
+          "answer": "At the start",
+          "wrong": [
+            "At the end",
+            "In the middle",
+            "Nowhere"
+          ],
+          "why": "A sentence starts with a big letter."
+        },
+        {
+          "type": "choice",
+          "q": "☀️ Which sentence starts the right way?",
+          "answer": "It is sunny.",
+          "wrong": [
+            "it is sunny.",
+            "it Is sunny.",
+            "iT is sunny."
+          ],
+          "why": "The first word, It, starts with a big I."
+        },
+        {
+          "type": "choice",
+          "q": "The word <b>I</b> is always big. Which is right?",
+          "answer": "I can jump.",
+          "wrong": [
+            "i can jump.",
+            "i can Jump.",
+            "i CAN jump."
+          ],
+          "why": "I is always a big letter."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that needs a big letter.",
+          "sentence": "the bus is yellow.",
+          "answer": [
+            "the"
+          ],
+          "why": "The is the first word, so it needs a big T."
+        },
+        {
+          "type": "choice",
+          "q": "🍎 Which sentence starts the right way?",
+          "answer": "We eat apples.",
+          "wrong": [
+            "we eat apples.",
+            "we Eat apples.",
+            "wE eat apples."
+          ],
+          "why": "The first word, We, starts with a big W."
+        }
+      ]
+    },
+    {
+      "id": "gk-period",
+      "title": "A dot at the end",
+      "emoji": "⚫",
+      "lesson": [
+        {
+          "heading": "The dot is a period",
+          "text": "A sentence ends with a little dot. We call it a <b>period</b>: I like cake<b>.</b>"
+        },
+        {
+          "heading": "It means stop",
+          "text": "The period tells you the sentence is done. Stop and take a breath."
+        },
+        {
+          "heading": "Big start, dot at the end",
+          "text": "A sentence starts with a big letter and ends with a period: <b>W</b>e play<b>.</b>"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which sentence has a dot at the end?",
+          "answer": "I like cake.",
+          "wrong": [
+            "I like cake",
+            "I like. cake",
+            ". I like cake"
+          ],
+          "why": "The period goes at the very end."
+        },
+        {
+          "type": "choice",
+          "q": "What do we call the dot at the end of a sentence?",
+          "answer": "a period",
+          "wrong": [
+            "a comma",
+            "a capital",
+            "a smile 🙂"
+          ],
+          "why": "The dot at the end is a period."
+        },
+        {
+          "type": "choice",
+          "q": "Where does the period go?",
+          "answer": "At the end",
+          "wrong": [
+            "At the start",
+            "After every word",
+            "In the middle"
+          ],
+          "why": "The period goes at the end of the sentence."
+        },
+        {
+          "type": "choice",
+          "q": "Which one is a period?",
+          "answer": ".",
+          "wrong": [
+            ",",
+            "!",
+            "?"
+          ],
+          "why": "A period is one small dot."
+        },
+        {
+          "type": "choice",
+          "q": "🐟 Which sentence is done the right way?",
+          "answer": "The fish swims.",
+          "wrong": [
+            "the fish swims.",
+            "The fish swims",
+            "The. fish swims"
+          ],
+          "why": "It starts with a big letter and ends with a period."
+        },
+        {
+          "type": "choice",
+          "q": "🌧️ Which sentence is done the right way?",
+          "answer": "It is raining.",
+          "wrong": [
+            "It is raining",
+            "it is raining",
+            "It is. raining"
+          ],
+          "why": "It starts with a big letter and ends with a period."
+        },
+        {
+          "type": "choice",
+          "q": "🐻 Which sentence is done the right way?",
+          "answer": "The bear is big.",
+          "wrong": [
+            "The bear is big",
+            "the bear is big.",
+            "The. bear is big"
+          ],
+          "why": "It starts with a big letter and ends with a period."
+        },
+        {
+          "type": "choice",
+          "q": "A period tells you to…",
+          "answer": "stop 🛑",
+          "wrong": [
+            "jump 🦘",
+            "sing 🎵",
+            "go faster 🏃"
+          ],
+          "why": "A period means the sentence is done, so stop."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the last word. The period goes after it.",
+          "sentence": "I see the moon",
+          "answer": [
+            "moon"
+          ],
+          "why": "Moon is the last word, so the period goes after it."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that comes right before the period.",
+          "sentence": "We play in the snow.",
+          "answer": [
+            "snow"
+          ],
+          "why": "Snow is the last word, right before the period."
+        },
+        {
+          "type": "choice",
+          "q": "🏒 Which sentence is done the right way?",
+          "answer": "We play hockey.",
+          "wrong": [
+            "We play hockey",
+            "we play hockey",
+            "We. play hockey"
+          ],
+          "why": "It starts with a big letter and ends with a period."
+        },
+        {
+          "type": "choice",
+          "q": "Which one is missing its period?",
+          "answer": "Mom is home",
+          "wrong": [
+            "Mom is home.",
+            "The dog sat.",
+            "I am five."
+          ],
+          "why": "Mom is home has no dot at the end."
+        }
+      ]
+    },
+    {
+      "id": "gk-nouns-verbs",
+      "title": "Naming words and doing words",
+      "emoji": "🏷️",
+      "lesson": [
+        {
+          "heading": "Naming words",
+          "text": "A <b>naming word</b> names a person, an animal, a place or a thing: mom, dog, park, ball."
+        },
+        {
+          "heading": "Doing words",
+          "text": "A <b>doing word</b> tells what someone does: run, jump, eat, sing."
+        },
+        {
+          "heading": "Put them together",
+          "text": "The <b>dog</b> <i>runs</i>. Dog is the naming word. Runs is the doing word."
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which word is a naming word?",
+          "answer": "🐶 dog",
+          "wrong": [
+            "🏃 run",
+            "🦘 jump",
+            "😴 sleep"
+          ],
+          "why": "Dog names an animal."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a doing word?",
+          "answer": "🏃 run",
+          "wrong": [
+            "🐱 cat",
+            "🏠 house",
+            "🍎 apple"
+          ],
+          "why": "Run is something you can do."
+        },
+        {
+          "type": "choice",
+          "q": "Which word names an animal?",
+          "answer": "🐻 bear",
+          "wrong": [
+            "🏊 swim",
+            "🍽️ eat",
+            "🎤 sing"
+          ],
+          "why": "A bear is an animal."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is something you can do?",
+          "answer": "🦘 hop",
+          "wrong": [
+            "🚌 bus",
+            "🌳 tree",
+            "⚽ ball"
+          ],
+          "why": "You can hop. Hop is a doing word."
+        },
+        {
+          "type": "choice",
+          "q": "Which word names a place?",
+          "answer": "🏫 school",
+          "wrong": [
+            "✍️ write",
+            "🧹 sweep",
+            "🧗 climb"
+          ],
+          "why": "School is a place."
+        },
+        {
+          "type": "choice",
+          "q": "Which word names a person?",
+          "answer": "👩‍🏫 teacher",
+          "wrong": [
+            "🏊 swim",
+            "👏 clap",
+            "🧗 climb"
+          ],
+          "why": "A teacher is a person."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the naming word.",
+          "sentence": "The duck swims.",
+          "answer": [
+            "duck"
+          ],
+          "why": "Duck names an animal."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the doing word.",
+          "sentence": "Birds sing.",
+          "answer": [
+            "sing"
+          ],
+          "why": "Sing tells what the birds do."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the doing word.",
+          "sentence": "The baby claps.",
+          "answer": [
+            "claps"
+          ],
+          "why": "Claps tells what the baby does."
+        },
+        {
+          "type": "choice",
+          "q": "Which word is a doing word?",
+          "answer": "🍽️ eat",
+          "wrong": [
+            "🍌 banana",
+            "🥛 milk",
+            "🥄 spoon"
+          ],
+          "why": "Eat is something you do."
+        },
+        {
+          "type": "choice",
+          "q": "Which word names a thing?",
+          "answer": "🧢 hat",
+          "wrong": [
+            "😴 sleep",
+            "🤾 throw",
+            "🏊 swim"
+          ],
+          "why": "A hat is a thing."
+        },
+        {
+          "type": "choice",
+          "q": "🐸 The frog jumps. Which word tells what the frog does?",
+          "answer": "jumps",
+          "wrong": [
+            "frog",
+            "the",
+            "pond"
+          ],
+          "why": "Jumps is the doing word."
+        }
+      ]
+    },
+    {
+      "id": "gk-plurals",
+      "title": "One and many",
+      "emoji": "🔢",
+      "lesson": [
+        {
+          "heading": "One",
+          "text": "One cat 🐱. One dog 🐶."
+        },
+        {
+          "heading": "Many: add s",
+          "text": "For more than one, we often add <b>s</b> at the end: cat → cat<b>s</b> 🐱🐱, dog → dog<b>s</b> 🐶🐶."
+        },
+        {
+          "heading": "Listen for the s",
+          "text": "Say it out loud: one bug, two bug<b>s</b>. Can you hear the s?"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "Which word means more than one cat?",
+          "answer": "cats 🐱🐱",
+          "wrong": [
+            "cat 🐱",
+            "a cat 🐱",
+            "one cat 🐱"
+          ],
+          "why": "Cats has an s, so it means more than one."
+        },
+        {
+          "type": "choice",
+          "q": "Which word means more than one dog?",
+          "answer": "dogs 🐶🐶",
+          "wrong": [
+            "dog 🐶",
+            "a dog 🐶",
+            "one dog 🐶"
+          ],
+          "why": "Dogs has an s, so it means more than one."
+        },
+        {
+          "type": "choice",
+          "q": "Which word means just one?",
+          "answer": "ball ⚽",
+          "wrong": [
+            "balls ⚽⚽",
+            "two balls ⚽⚽",
+            "lots of balls ⚽⚽⚽"
+          ],
+          "why": "Ball has no s, so it means one."
+        },
+        {
+          "type": "choice",
+          "q": "How do we make most words mean many?",
+          "answer": "Add s at the end",
+          "wrong": [
+            "Add s at the start",
+            "Take away a letter",
+            "Add a dot"
+          ],
+          "why": "We add s at the end: cat → cats."
+        },
+        {
+          "type": "choice",
+          "q": "Which picture shows cars?",
+          "answer": "🚗🚗🚗",
+          "wrong": [
+            "🚗",
+            "🚌🚌🚌",
+            "🚲"
+          ],
+          "why": "Cars means more than one car."
+        },
+        {
+          "type": "choice",
+          "q": "Which picture shows one hat?",
+          "answer": "🧢",
+          "wrong": [
+            "🧢🧢",
+            "🧢🧢🧢",
+            "👟"
+          ],
+          "why": "One hat is just one."
+        },
+        {
+          "type": "choice",
+          "q": "Which picture shows stars?",
+          "answer": "⭐⭐⭐",
+          "wrong": [
+            "⭐",
+            "🌙🌙🌙",
+            "☀️"
+          ],
+          "why": "Stars means more than one star."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that means many.",
+          "sentence": "I see two frogs.",
+          "answer": [
+            "frogs"
+          ],
+          "why": "Frogs has an s, so it means many."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that means many.",
+          "sentence": "The bugs are on a leaf.",
+          "answer": [
+            "bugs"
+          ],
+          "why": "Bugs has an s, so it means many."
+        },
+        {
+          "type": "choice",
+          "q": "One bee 🐝. Many…?",
+          "answer": "bees 🐝🐝",
+          "wrong": [
+            "bee 🐝",
+            "a bee 🐝",
+            "one bee 🐝"
+          ],
+          "why": "Add s: bee → bees."
+        },
+        {
+          "type": "choice",
+          "q": "One book 📕. Two…?",
+          "answer": "books 📚",
+          "wrong": [
+            "book 📕",
+            "a book 📕",
+            "one book 📕"
+          ],
+          "why": "Add s: book → books."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that means just one.",
+          "sentence": "A duck sat by two cats.",
+          "answer": [
+            "duck"
+          ],
+          "why": "Duck has no s. It is just one duck."
+        }
+      ]
+    },
+    {
+      "id": "gk-finish",
+      "title": "Finish the sentence",
+      "emoji": "🧩",
+      "lesson": [
+        {
+          "heading": "A sentence makes sense",
+          "text": "A sentence is a group of words that tells a whole idea: I see a dog."
+        },
+        {
+          "heading": "Pick the word that fits",
+          "text": "Look at the picture. Which word makes the sentence true? 🐶 I see a <b>dog</b>."
+        },
+        {
+          "heading": "Silly or right?",
+          "text": "Say it out loud. \"I can apple\" sounds silly. \"I can <b>run</b>\" makes sense!"
+        }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "q": "🐶 I see a…",
+          "answer": "🐶 dog",
+          "wrong": [
+            "🐱 cat",
+            "🐟 fish",
+            "🐮 cow"
+          ],
+          "why": "The picture shows a dog."
+        },
+        {
+          "type": "choice",
+          "q": "🌳 I see a…",
+          "answer": "🌳 tree",
+          "wrong": [
+            "🌸 flower",
+            "🏠 house",
+            "🚗 car"
+          ],
+          "why": "The picture shows a tree."
+        },
+        {
+          "type": "choice",
+          "q": "🚌 I see a…",
+          "answer": "🚌 bus",
+          "wrong": [
+            "🚲 bike",
+            "✈️ plane",
+            "🚂 train"
+          ],
+          "why": "The picture shows a bus."
+        },
+        {
+          "type": "choice",
+          "q": "⛄ I see a…",
+          "answer": "⛄ snowman",
+          "wrong": [
+            "🌞 sun",
+            "🎈 balloon",
+            "🐧 penguin"
+          ],
+          "why": "The picture shows a snowman."
+        },
+        {
+          "type": "choice",
+          "q": "🍁 I see a…",
+          "answer": "🍁 leaf",
+          "wrong": [
+            "🌲 tree",
+            "🌷 tulip",
+            "🍄 mushroom"
+          ],
+          "why": "The picture shows a maple leaf."
+        },
+        {
+          "type": "choice",
+          "q": "🦫 I see a…",
+          "answer": "🦫 beaver",
+          "wrong": [
+            "🐻 bear",
+            "🦆 duck",
+            "🐿️ squirrel"
+          ],
+          "why": "The picture shows a beaver."
+        },
+        {
+          "type": "choice",
+          "q": "Which word finishes the sentence? I can…",
+          "answer": "🏃 run",
+          "wrong": [
+            "🍎 apple",
+            "🏠 house",
+            "🟦 blue"
+          ],
+          "why": "I can run makes sense."
+        },
+        {
+          "type": "choice",
+          "q": "Which word finishes the sentence? The dog can…",
+          "answer": "🐕 bark",
+          "wrong": [
+            "🧢 hat",
+            "🌙 moon",
+            "🥛 milk"
+          ],
+          "why": "The dog can bark makes sense."
+        },
+        {
+          "type": "choice",
+          "q": "Which word finishes the sentence? I like to eat…",
+          "answer": "🍎 apples",
+          "wrong": [
+            "🪑 chairs",
+            "🧦 socks",
+            "🚗 cars"
+          ],
+          "why": "You can eat apples, not chairs or socks!"
+        },
+        {
+          "type": "choice",
+          "q": "Which one is a whole sentence?",
+          "answer": "I see a cat.",
+          "wrong": [
+            "I see a.",
+            "see a cat",
+            "A the cat."
+          ],
+          "why": "I see a cat tells a whole idea."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that does not fit.",
+          "sentence": "I see a jump.",
+          "answer": [
+            "jump"
+          ],
+          "why": "You can see a dog or a cat, but not \"a jump\" here."
+        },
+        {
+          "type": "tap",
+          "q": "Tap the word that does not fit.",
+          "sentence": "The cat can apple.",
+          "answer": [
+            "apple"
+          ],
+          "why": "A cat cannot \"apple\". It can run or nap."
+        }
+      ]
+    }
+  ]
+}

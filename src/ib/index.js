@@ -182,7 +182,7 @@ function home() {
 <section class="hero ib"><h1>🌍 IB prep</h1>
 <p>Ontario public boards usually take applications for IB in <b>Grade 8</b>, for Grade 9. The skills they look at (problem solving, reading, writing) grow over years, so a little practice each week now goes a long way.</p></section>
 <section class="battery ib"><h2><span>🌍 Skills</span></h2><div class="grid">${topics.map((t) => topicCard(t, 'ib')).join('')}
-<article class="topic-card"><div class="tc-head"><span class="tc-emoji">🗺️</span><h3>Roadmap for parents</h3></div><p>How IB entry works in Ontario boards, what to do in each grade, and sources.</p><div class="tc-actions"><a class="btn" href="#/ib/roadmap">Read the roadmap</a></div></article></div></section>`);
+<article class="topic-card"><div class="tc-head"><span class="tc-emoji">🗺️</span><h3>Roadmap for parents</h3></div><p>Ottawa IB schools (English and French), how entry works, what to do in each grade, and sources.</p><div class="tc-actions"><a class="btn" href="#/ib/roadmap">Read the roadmap</a></div></article></div></section>`);
 }
 
 function roadmap() {

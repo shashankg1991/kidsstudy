@@ -1,0 +1,451 @@
+{
+  "lang": "fr",
+  "level": "g3",
+  "title": "Dictées · 3e année",
+  "lists": [
+    {
+      "id": "f3-01",
+      "title": "Le son « ou »",
+      "pattern": "ou: loup, roue",
+      "tip": "Le son « ou » s'écrit avec deux lettres : o et u.",
+      "tipEn": "The sound \"oo\" is written with two letters: o and u.",
+      "challenge": false,
+      "words": [
+        { "word": "loup", "say": "le loup", "meaning": "the wolf", "sentence": "Le loup hurle sous la lune.", "emoji": "🐺" },
+        { "word": "roue", "say": "la roue", "meaning": "the wheel", "sentence": "La roue de mon vélo est crevée.", "emoji": "🛞" },
+        { "word": "jour", "say": "le jour", "meaning": "the day", "sentence": "Le jour se lève sur le lac." },
+        { "word": "bouche", "say": "la bouche", "meaning": "the mouth", "sentence": "Je ferme la bouche quand je mange.", "emoji": "👄" },
+        { "word": "poule", "say": "la poule", "meaning": "the hen", "sentence": "La poule pond un œuf brun.", "emoji": "🐔" },
+        { "word": "soupe", "say": "la soupe", "meaning": "the soup", "sentence": "Grand-maman fait une soupe aux pois.", "emoji": "🍲" },
+        { "word": "route", "say": "la route", "meaning": "the road", "sentence": "La route est glissante en hiver.", "emoji": "🛣️" },
+        { "word": "genou", "say": "le genou", "meaning": "the knee", "sentence": "Je suis tombé sur le genou." },
+        { "word": "mouton", "say": "le mouton", "meaning": "the sheep", "sentence": "Le mouton a une laine toute douce.", "emoji": "🐑" },
+        { "word": "hibou", "say": "le hibou", "meaning": "the owl", "sentence": "Le hibou dort pendant le jour.", "emoji": "🦉" }
+      ]
+    },
+    {
+      "id": "f3-02",
+      "title": "Le son « on » (on, om)",
+      "pattern": "on, om: ballon, ombre",
+      "tip": "Devant m, b ou p, le son « on » s'écrit om.",
+      "tipEn": "Before m, b or p, the \"on\" sound is spelled om.",
+      "challenge": false,
+      "words": [
+        { "word": "bonbon", "say": "un bonbon", "meaning": "a candy", "sentence": "J'ai reçu un bonbon à l'Halloween.", "emoji": "🍬" },
+        { "word": "ballon", "say": "le ballon", "meaning": "the ball", "sentence": "Lance-moi le ballon!", "emoji": "⚽" },
+        { "word": "maison", "say": "la maison", "meaning": "the house", "sentence": "Ma maison a une porte rouge.", "emoji": "🏠" },
+        { "word": "pont", "say": "le pont", "meaning": "the bridge", "sentence": "Nous traversons le pont pour aller à Gatineau.", "emoji": "🌉" },
+        { "word": "nombre", "say": "le nombre", "meaning": "the number", "sentence": "Dix est un nombre pair." },
+        { "word": "ombre", "say": "l'ombre", "meaning": "the shadow", "sentence": "Mon chien court après son ombre." },
+        { "word": "crayon", "say": "le crayon", "meaning": "the pencil", "sentence": "Mon crayon est bien taillé.", "emoji": "✏️" },
+        { "word": "savon", "say": "le savon", "meaning": "the soap", "sentence": "Je me lave les mains avec du savon.", "emoji": "🧼" },
+        { "word": "concombre", "say": "le concombre", "meaning": "the cucumber", "sentence": "Papa coupe un concombre pour la salade.", "emoji": "🥒" },
+        { "word": "monde", "say": "le monde", "meaning": "the world", "sentence": "Il y a beaucoup de pays dans le monde.", "emoji": "🌍" }
+      ]
+    },
+    {
+      "id": "f3-03",
+      "title": "Le son « an » (an, en, am, em)",
+      "pattern": "an, en, am, em: enfant, chambre",
+      "tip": "Le son « an » peut s'écrire an, en, am ou em.",
+      "tipEn": "The \"an\" sound can be spelled an, en, am or em.",
+      "challenge": false,
+      "words": [
+        { "word": "enfant", "say": "un enfant", "meaning": "a child", "sentence": "Chaque enfant a un pupitre.", "emoji": "🧒" },
+        { "word": "dent", "say": "la dent", "meaning": "the tooth", "sentence": "J'ai perdu une dent hier soir.", "emoji": "🦷" },
+        { "word": "vent", "say": "le vent", "meaning": "the wind", "sentence": "Le vent souffle fort ce matin.", "emoji": "🌬️" },
+        { "word": "chambre", "say": "la chambre", "meaning": "the bedroom", "sentence": "Ma chambre est bien rangée." },
+        { "word": "lampe", "say": "la lampe", "meaning": "the lamp", "sentence": "J'allume la lampe pour lire.", "emoji": "💡" },
+        { "word": "gant", "say": "le gant", "meaning": "the glove", "sentence": "Il me manque un gant.", "emoji": "🧤" },
+        { "word": "pantalon", "say": "le pantalon", "meaning": "the pants", "sentence": "Mon pantalon de neige est bien chaud.", "emoji": "👖" },
+        { "word": "éléphant", "say": "l'éléphant", "meaning": "the elephant", "sentence": "L'éléphant a de grandes oreilles.", "emoji": "🐘" },
+        { "word": "jambe", "say": "la jambe", "meaning": "the leg", "sentence": "Ma jambe est fatiguée après le soccer.", "emoji": "🦵" },
+        { "word": "ensemble", "say": "ensemble", "meaning": "together", "sentence": "Nous jouons ensemble à la récréation." }
+      ]
+    },
+    {
+      "id": "f3-04",
+      "title": "Le son « in » (in, ain, ein, im)",
+      "pattern": "in, ain, ein, im: lapin, main, plein, timbre",
+      "tip": "Le son « in » a plusieurs habits : in, ain, ein et im.",
+      "tipEn": "The \"in\" sound has several spellings: in, ain, ein and im.",
+      "challenge": false,
+      "words": [
+        { "word": "lapin", "say": "le lapin", "meaning": "the rabbit", "sentence": "Le lapin mange une carotte.", "emoji": "🐇" },
+        { "word": "jardin", "say": "le jardin", "meaning": "the garden", "sentence": "Nous plantons des tomates dans le jardin.", "emoji": "🌱" },
+        { "word": "sapin", "say": "le sapin", "meaning": "the fir tree", "sentence": "Le sapin reste vert tout l'hiver.", "emoji": "🌲" },
+        { "word": "main", "say": "la main", "meaning": "the hand", "sentence": "Lève la main pour parler.", "emoji": "✋" },
+        { "word": "pain", "say": "le pain", "meaning": "the bread", "sentence": "Je mange du pain grillé le matin.", "emoji": "🍞" },
+        { "word": "train", "say": "le train", "meaning": "the train", "sentence": "Le train part pour Montréal.", "emoji": "🚆" },
+        { "word": "plein", "say": "plein", "meaning": "full", "sentence": "Mon sac est plein de livres." },
+        { "word": "peinture", "say": "la peinture", "meaning": "the paint", "sentence": "La peinture bleue est sèche.", "emoji": "🎨" },
+        { "word": "timbre", "say": "le timbre", "meaning": "the stamp", "sentence": "Je colle un timbre sur la lettre." },
+        { "word": "mitaine", "say": "la mitaine", "meaning": "the mitten", "sentence": "J'ai perdu une mitaine dans la neige." }
+      ]
+    },
+    {
+      "id": "f3-05",
+      "title": "Le son « oi »",
+      "pattern": "oi: roi, étoile",
+      "tip": "Les lettres o et i ensemble font le son « oi ».",
+      "tipEn": "The letters o and i together make the \"wa\" sound.",
+      "challenge": false,
+      "words": [
+        { "word": "roi", "say": "le roi", "meaning": "the king", "sentence": "Le roi porte une couronne.", "emoji": "👑" },
+        { "word": "oiseau", "say": "l'oiseau", "meaning": "the bird", "sentence": "L'oiseau chante dans l'arbre.", "emoji": "🐦" },
+        { "word": "étoile", "say": "l'étoile", "meaning": "the star", "sentence": "Je vois une étoile dans le ciel.", "emoji": "⭐" },
+        { "word": "mouchoir", "say": "le mouchoir", "meaning": "the tissue", "sentence": "Prends un mouchoir pour te moucher." },
+        { "word": "armoire", "say": "l'armoire", "meaning": "the cupboard", "sentence": "Les assiettes sont dans l'armoire." },
+        { "word": "voiture", "say": "la voiture", "meaning": "the car", "sentence": "La voiture de ma tante est bleue.", "emoji": "🚗" },
+        { "word": "boîte", "say": "la boîte", "meaning": "the box", "sentence": "Je range mes jouets dans une boîte.", "emoji": "📦" },
+        { "word": "noix", "say": "la noix", "meaning": "the nut", "sentence": "L'écureuil cache une noix.", "emoji": "🌰" },
+        { "word": "bois", "say": "le bois", "meaning": "the wood", "sentence": "Papa coupe du bois pour le feu.", "emoji": "🪵" },
+        { "word": "froid", "say": "froid", "meaning": "cold", "sentence": "Il fait très froid en janvier.", "emoji": "🥶" }
+      ]
+    },
+    {
+      "id": "f3-06",
+      "title": "Le son « é » (é, er, ez)",
+      "pattern": "é, er, ez: vélo, panier, nez",
+      "tip": "Le son « é » peut s'écrire é, er ou ez.",
+      "tipEn": "The \"ay\" sound can be spelled é, er or ez.",
+      "challenge": false,
+      "words": [
+        { "word": "bébé", "say": "le bébé", "meaning": "the baby", "sentence": "Le bébé dort dans son berceau.", "emoji": "👶" },
+        { "word": "fée", "say": "la fée", "meaning": "the fairy", "sentence": "La fée a une baguette magique.", "emoji": "🧚" },
+        { "word": "clé", "say": "la clé", "meaning": "the key", "sentence": "J'ouvre la porte avec la clé.", "emoji": "🔑" },
+        { "word": "vélo", "say": "le vélo", "meaning": "the bike", "sentence": "Je fais du vélo au parc.", "emoji": "🚲" },
+        { "word": "nez", "say": "le nez", "meaning": "the nose", "sentence": "Mon nez est rouge à cause du froid.", "emoji": "👃" },
+        { "word": "chez", "say": "chez", "meaning": "at the home of", "sentence": "Je vais chez mon ami samedi." },
+        { "word": "assez", "say": "assez", "meaning": "enough", "sentence": "J'ai assez mangé, merci." },
+        { "word": "panier", "say": "le panier", "meaning": "the basket", "sentence": "Il y a des pommes dans le panier.", "emoji": "🧺" },
+        { "word": "soulier", "say": "le soulier", "meaning": "the shoe", "sentence": "Attache ton soulier, s'il te plaît.", "emoji": "👟" },
+        { "word": "dîner", "say": "le dîner", "meaning": "lunch", "sentence": "Au dîner, je mange un sandwich.", "emoji": "🥪" }
+      ]
+    },
+    {
+      "id": "f3-07",
+      "title": "Le son « è » (è, ê, ai)",
+      "pattern": "è, ê, ai: chèvre, fête, lait",
+      "tip": "Le son « è » peut s'écrire è, ê ou ai.",
+      "tipEn": "The \"eh\" sound can be spelled è, ê or ai.",
+      "challenge": false,
+      "words": [
+        { "word": "fête", "say": "la fête", "meaning": "the party, the birthday", "sentence": "Ma fête est au mois de mai.", "emoji": "🎉" },
+        { "word": "tête", "say": "la tête", "meaning": "the head", "sentence": "Je mets ma tuque sur ma tête." },
+        { "word": "forêt", "say": "la forêt", "meaning": "the forest", "sentence": "Nous marchons dans la forêt.", "emoji": "🌳" },
+        { "word": "fenêtre", "say": "la fenêtre", "meaning": "the window", "sentence": "La neige tombe derrière la fenêtre.", "emoji": "🪟" },
+        { "word": "lait", "say": "le lait", "meaning": "the milk", "sentence": "Je bois un verre de lait.", "emoji": "🥛" },
+        { "word": "balai", "say": "le balai", "meaning": "the broom", "sentence": "La sorcière vole sur son balai.", "emoji": "🧹" },
+        { "word": "chèvre", "say": "la chèvre", "meaning": "the goat", "sentence": "La chèvre mange de l'herbe.", "emoji": "🐐" },
+        { "word": "flèche", "say": "la flèche", "meaning": "the arrow", "sentence": "Suis la flèche pour trouver le trésor." },
+        { "word": "fraise", "say": "la fraise", "meaning": "the strawberry", "sentence": "Cette fraise est bien sucrée.", "emoji": "🍓" },
+        { "word": "sorcière", "say": "la sorcière", "meaning": "the witch", "sentence": "La sorcière prépare une potion.", "emoji": "🧙" }
+      ]
+    },
+    {
+      "id": "f3-08",
+      "title": "Le son « o » (o, au, eau)",
+      "pattern": "o, au, eau: moto, auto, bateau",
+      "tip": "Le son « o » peut s'écrire o, au ou eau.",
+      "tipEn": "The \"oh\" sound can be spelled o, au or eau.",
+      "challenge": false,
+      "words": [
+        { "word": "bateau", "say": "le bateau", "meaning": "the boat", "sentence": "Le bateau glisse sur la rivière.", "emoji": "⛵" },
+        { "word": "chapeau", "say": "le chapeau", "meaning": "the hat", "sentence": "Mon chapeau me protège du soleil.", "emoji": "👒" },
+        { "word": "gâteau", "say": "le gâteau", "meaning": "the cake", "sentence": "Nous mangeons du gâteau au chocolat.", "emoji": "🎂" },
+        { "word": "cadeau", "say": "le cadeau", "meaning": "the gift", "sentence": "J'ouvre mon cadeau avec soin.", "emoji": "🎁" },
+        { "word": "château", "say": "le château", "meaning": "the castle", "sentence": "Le château a quatre tours.", "emoji": "🏰" },
+        { "word": "auto", "say": "l'auto", "meaning": "the car", "sentence": "Maman lave l'auto dans l'entrée." },
+        { "word": "chaud", "say": "chaud", "meaning": "hot, warm", "sentence": "Le chocolat chaud est délicieux." },
+        { "word": "sauter", "say": "sauter", "meaning": "to jump", "sentence": "J'aime sauter dans les flaques d'eau." },
+        { "word": "moto", "say": "la moto", "meaning": "the motorcycle", "sentence": "La moto fait beaucoup de bruit.", "emoji": "🏍️" },
+        { "word": "domino", "say": "le domino", "meaning": "the domino", "sentence": "Je place le dernier domino." }
+      ]
+    },
+    {
+      "id": "f3-09",
+      "title": "Le son « ch »",
+      "pattern": "ch: chat, vache",
+      "tip": "Les lettres c et h ensemble font le son « ch ».",
+      "tipEn": "The letters c and h together make the \"sh\" sound.",
+      "challenge": false,
+      "words": [
+        { "word": "chat", "say": "le chat", "meaning": "the cat", "sentence": "Le chat dort sur le divan.", "emoji": "🐱" },
+        { "word": "chien", "say": "le chien", "meaning": "the dog", "sentence": "Mon chien aime jouer dans la neige.", "emoji": "🐶" },
+        { "word": "cheval", "say": "le cheval", "meaning": "the horse", "sentence": "Le cheval galope dans le champ.", "emoji": "🐴" },
+        { "word": "chocolat", "say": "le chocolat", "meaning": "the chocolate", "sentence": "J'ai un morceau de chocolat.", "emoji": "🍫" },
+        { "word": "chemise", "say": "la chemise", "meaning": "the shirt", "sentence": "Papa porte une chemise bleue.", "emoji": "👔" },
+        { "word": "vache", "say": "la vache", "meaning": "the cow", "sentence": "La vache donne du lait.", "emoji": "🐄" },
+        { "word": "poche", "say": "la poche", "meaning": "the pocket", "sentence": "J'ai un caillou dans ma poche." },
+        { "word": "cloche", "say": "la cloche", "meaning": "the bell", "sentence": "La cloche de l'école sonne.", "emoji": "🔔" },
+        { "word": "mouche", "say": "la mouche", "meaning": "the fly", "sentence": "Une mouche vole autour de la lampe.", "emoji": "🪰" },
+        { "word": "niche", "say": "la niche", "meaning": "the doghouse", "sentence": "Le chien dort dans sa niche." }
+      ]
+    },
+    {
+      "id": "f3-10",
+      "title": "Le son « gn »",
+      "pattern": "gn: montagne, champignon",
+      "tip": "Les lettres g et n ensemble font un son doux, comme dans montagne.",
+      "tipEn": "The letters g and n together make a soft \"ny\" sound, as in montagne.",
+      "challenge": false,
+      "words": [
+        { "word": "montagne", "say": "la montagne", "meaning": "the mountain", "sentence": "Nous skions sur la montagne.", "emoji": "⛰️" },
+        { "word": "araignée", "say": "l'araignée", "meaning": "the spider", "sentence": "L'araignée tisse sa toile.", "emoji": "🕷️" },
+        { "word": "champignon", "say": "le champignon", "meaning": "the mushroom", "sentence": "Un champignon pousse sous l'arbre.", "emoji": "🍄" },
+        { "word": "ligne", "say": "la ligne", "meaning": "the line", "sentence": "Écris ton nom sur la ligne." },
+        { "word": "cygne", "say": "le cygne", "meaning": "the swan", "sentence": "Le cygne nage sur l'étang.", "emoji": "🦢" },
+        { "word": "peigne", "say": "le peigne", "meaning": "the comb", "sentence": "Je me coiffe avec un peigne." },
+        { "word": "campagne", "say": "la campagne", "meaning": "the countryside", "sentence": "Mes grands-parents habitent à la campagne." },
+        { "word": "signe", "say": "le signe", "meaning": "the sign", "sentence": "Mon ami me fait un signe de la main." },
+        { "word": "gagner", "say": "gagner", "meaning": "to win", "sentence": "Notre équipe veut gagner la partie.", "emoji": "🏆" },
+        { "word": "grognon", "say": "grognon", "meaning": "grumpy", "sentence": "Mon frère est grognon le matin." }
+      ]
+    },
+    {
+      "id": "f3-11",
+      "title": "Le son « k » (c, qu, k)",
+      "pattern": "c, qu, k, q: carotte, requin, kayak, coq",
+      "tip": "Le son « k » peut s'écrire c, qu, k ou q.",
+      "tipEn": "The \"k\" sound can be spelled c, qu, k or q.",
+      "challenge": false,
+      "words": [
+        { "word": "quatre", "say": "quatre", "meaning": "four", "sentence": "J'ai quatre crayons dans mon étui." },
+        { "word": "question", "say": "la question", "meaning": "the question", "sentence": "Lève la main pour poser une question.", "emoji": "❓" },
+        { "word": "coq", "say": "le coq", "meaning": "the rooster", "sentence": "Le coq chante très tôt.", "emoji": "🐓" },
+        { "word": "kayak", "say": "le kayak", "meaning": "the kayak", "sentence": "Nous faisons du kayak sur la rivière des Outaouais.", "emoji": "🛶" },
+        { "word": "koala", "say": "le koala", "meaning": "the koala", "sentence": "Le koala dort dans un arbre.", "emoji": "🐨" },
+        { "word": "carotte", "say": "la carotte", "meaning": "the carrot", "sentence": "Le bonhomme de neige a un nez en carotte.", "emoji": "🥕" },
+        { "word": "cube", "say": "le cube", "meaning": "the cube", "sentence": "Je mets un cube de glace dans mon jus." },
+        { "word": "cuillère", "say": "la cuillère", "meaning": "the spoon", "sentence": "Je mange ma soupe avec une cuillère.", "emoji": "🥄" },
+        { "word": "requin", "say": "le requin", "meaning": "the shark", "sentence": "Le requin a beaucoup de dents.", "emoji": "🦈" },
+        { "word": "tuque", "say": "la tuque", "meaning": "the winter hat (toque)", "sentence": "Mets ta tuque, il fait froid!" }
+      ]
+    },
+    {
+      "id": "f3-12",
+      "title": "Le c doux (ce, ci, ç)",
+      "pattern": "ce, ci, ç: cerise, citron, garçon",
+      "tip": "Devant e ou i, le c fait « s »; devant a, o ou u, il faut une cédille : ç.",
+      "tipEn": "Before e or i, c sounds like \"s\"; before a, o or u it needs a cedilla: ç.",
+      "challenge": false,
+      "words": [
+        { "word": "glace", "say": "la glace", "meaning": "the ice", "sentence": "Les enfants patinent sur la glace.", "emoji": "🧊" },
+        { "word": "garçon", "say": "le garçon", "meaning": "the boy", "sentence": "Ce garçon joue au hockey.", "emoji": "👦" },
+        { "word": "leçon", "say": "la leçon", "meaning": "the lesson", "sentence": "Je révise ma leçon de français." },
+        { "word": "citron", "say": "le citron", "meaning": "the lemon", "sentence": "Le citron est très acide.", "emoji": "🍋" },
+        { "word": "cerise", "say": "la cerise", "meaning": "the cherry", "sentence": "Il y a une cerise sur mon gâteau.", "emoji": "🍒" },
+        { "word": "ciel", "say": "le ciel", "meaning": "the sky", "sentence": "Le ciel est tout bleu." },
+        { "word": "cinéma", "say": "le cinéma", "meaning": "the movie theatre", "sentence": "Nous allons au cinéma vendredi.", "emoji": "🎬" },
+        { "word": "balançoire", "say": "la balançoire", "meaning": "the swing", "sentence": "Je monte haut sur la balançoire." },
+        { "word": "façon", "say": "la façon", "meaning": "the way", "sentence": "Voici la façon de plier ton papier." },
+        { "word": "pouce", "say": "le pouce", "meaning": "the thumb", "sentence": "Le bébé suce son pouce.", "emoji": "👍" }
+      ]
+    },
+    {
+      "id": "f3-13",
+      "title": "Le g doux et le g dur (ge, gi, gu)",
+      "pattern": "ge, gi / ga, go, gu: girafe, page, gare, guitare",
+      "tip": "Devant e ou i, le g fait « j »; pour garder le son « g », on ajoute un u : gui.",
+      "tipEn": "Before e or i, g sounds like \"zh\"; to keep the hard \"g\", add a u: gui.",
+      "challenge": false,
+      "words": [
+        { "word": "girafe", "say": "la girafe", "meaning": "the giraffe", "sentence": "La girafe a un long cou.", "emoji": "🦒" },
+        { "word": "fromage", "say": "le fromage", "meaning": "the cheese", "sentence": "J'aime le fromage en grains.", "emoji": "🧀" },
+        { "word": "page", "say": "la page", "meaning": "the page", "sentence": "Tourne la page, s'il te plaît.", "emoji": "📄" },
+        { "word": "nager", "say": "nager", "meaning": "to swim", "sentence": "J'apprends à nager à la piscine.", "emoji": "🏊" },
+        { "word": "bougie", "say": "la bougie", "meaning": "the candle", "sentence": "Je souffle la bougie de mon gâteau.", "emoji": "🕯️" },
+        { "word": "gare", "say": "la gare", "meaning": "the train station", "sentence": "Le train arrive à la gare." },
+        { "word": "gomme", "say": "la gomme", "meaning": "the chewing gum", "sentence": "On ne mâche pas de gomme en classe." },
+        { "word": "légume", "say": "le légume", "meaning": "the vegetable", "sentence": "Je mange un légume à chaque repas.", "emoji": "🥦" },
+        { "word": "bague", "say": "la bague", "meaning": "the ring", "sentence": "Ma tante porte une bague en or.", "emoji": "💍" },
+        { "word": "guitare", "say": "la guitare", "meaning": "the guitar", "sentence": "Mon oncle joue de la guitare.", "emoji": "🎸" }
+      ]
+    },
+    {
+      "id": "f3-14",
+      "title": "s ou ss?",
+      "pattern": "s entre deux voyelles = « z »; ss = « s »: cousin, poisson",
+      "tip": "Entre deux voyelles, un s fait « z »; pour entendre « s », on écrit ss.",
+      "tipEn": "Between two vowels, one s sounds like \"z\"; to hear \"s\", write ss.",
+      "challenge": false,
+      "words": [
+        { "word": "poisson", "say": "le poisson", "meaning": "the fish", "sentence": "Le poisson nage dans le bocal.", "emoji": "🐟" },
+        { "word": "cousin", "say": "le cousin", "meaning": "the cousin", "sentence": "Mon cousin habite à Toronto." },
+        { "word": "vase", "say": "le vase", "meaning": "the vase", "sentence": "Les fleurs sont dans le vase." },
+        { "word": "rose", "say": "la rose", "meaning": "the rose", "sentence": "Cette rose sent très bon.", "emoji": "🌹" },
+        { "word": "valise", "say": "la valise", "meaning": "the suitcase", "sentence": "Je fais ma valise pour le voyage.", "emoji": "🧳" },
+        { "word": "saison", "say": "la saison", "meaning": "the season", "sentence": "L'hiver est ma saison préférée." },
+        { "word": "tasse", "say": "la tasse", "meaning": "the cup", "sentence": "Grand-papa boit une tasse de thé.", "emoji": "☕" },
+        { "word": "brosse", "say": "la brosse", "meaning": "the brush", "sentence": "Je prends ma brosse à dents.", "emoji": "🪥" },
+        { "word": "classe", "say": "la classe", "meaning": "the class", "sentence": "Notre classe est au deuxième étage." },
+        { "word": "dessert", "say": "le dessert", "meaning": "the dessert", "sentence": "Comme dessert, je mange de la tarte au sucre.", "emoji": "🍰" }
+      ]
+    },
+    {
+      "id": "f3-15",
+      "title": "Les sons « ill », « ail », « eil »",
+      "pattern": "ill, ille, ail, eil: fille, chandail, soleil",
+      "tip": "Les lettres ill font souvent le son « y », comme dans fille.",
+      "tipEn": "The letters ill often make a \"y\" sound, as in fille.",
+      "challenge": false,
+      "words": [
+        { "word": "chandail", "say": "le chandail", "meaning": "the sweater", "sentence": "Mon chandail de laine me garde au chaud." },
+        { "word": "soleil", "say": "le soleil", "meaning": "the sun", "sentence": "Le soleil brille ce matin.", "emoji": "☀️" },
+        { "word": "abeille", "say": "l'abeille", "meaning": "the bee", "sentence": "L'abeille fait du miel.", "emoji": "🐝" },
+        { "word": "fille", "say": "la fille", "meaning": "the girl", "sentence": "Cette fille court très vite.", "emoji": "👧" },
+        { "word": "feuille", "say": "la feuille", "meaning": "the leaf", "sentence": "Une feuille d'érable tombe de l'arbre.", "emoji": "🍁" },
+        { "word": "grenouille", "say": "la grenouille", "meaning": "the frog", "sentence": "La grenouille saute dans l'étang.", "emoji": "🐸" },
+        { "word": "papillon", "say": "le papillon", "meaning": "the butterfly", "sentence": "Le papillon a des ailes orange.", "emoji": "🦋" },
+        { "word": "oreille", "say": "l'oreille", "meaning": "the ear", "sentence": "J'entends bien avec mon oreille droite.", "emoji": "👂" },
+        { "word": "bouteille", "say": "la bouteille", "meaning": "the bottle", "sentence": "Je remplis ma bouteille d'eau." },
+        { "word": "citrouille", "say": "la citrouille", "meaning": "the pumpkin", "sentence": "Nous creusons une citrouille pour l'Halloween.", "emoji": "🎃" }
+      ]
+    },
+    {
+      "id": "f3-16",
+      "title": "Les sons « eu » et « œu »",
+      "pattern": "eu, œu: feu, fleur, cœur",
+      "tip": "Le son « eu » s'écrit eu ou œu, avec le o et le e collés.",
+      "tipEn": "The \"eu\" sound is spelled eu or œu, with the o and e joined together.",
+      "challenge": false,
+      "words": [
+        { "word": "feu", "say": "le feu", "meaning": "the fire", "sentence": "Nous grillons des guimauves sur le feu.", "emoji": "🔥" },
+        { "word": "jeu", "say": "le jeu", "meaning": "the game", "sentence": "Ce jeu est très amusant.", "emoji": "🎲" },
+        { "word": "bleu", "say": "bleu", "meaning": "blue", "sentence": "Mon sac à dos est bleu.", "emoji": "🔵" },
+        { "word": "deux", "say": "deux", "meaning": "two", "sentence": "J'ai deux chats à la maison." },
+        { "word": "peur", "say": "la peur", "meaning": "the fear", "sentence": "J'ai peur du noir." },
+        { "word": "fleur", "say": "la fleur", "meaning": "the flower", "sentence": "Je cueille une fleur pour maman.", "emoji": "🌸" },
+        { "word": "sœur", "say": "la sœur", "meaning": "the sister", "sentence": "Ma sœur a six ans." },
+        { "word": "cœur", "say": "le cœur", "meaning": "the heart", "sentence": "Je dessine un cœur rouge.", "emoji": "❤️" },
+        { "word": "œuf", "say": "l'œuf", "meaning": "the egg", "sentence": "Je mange un œuf au déjeuner.", "emoji": "🥚" },
+        { "word": "heureux", "say": "heureux", "meaning": "happy", "sentence": "Je suis heureux quand il neige.", "emoji": "😊" }
+      ]
+    },
+    {
+      "id": "f3-17",
+      "title": "Les lettres muettes à la fin",
+      "pattern": "lettre muette finale: lit, riz, nid, renard",
+      "tip": "Certaines lettres à la fin du mot ne se prononcent pas, mais on les écrit.",
+      "tipEn": "Some letters at the end of a word are not said, but we still write them.",
+      "challenge": false,
+      "words": [
+        { "word": "lit", "say": "le lit", "meaning": "the bed", "sentence": "Je fais mon lit le matin.", "emoji": "🛏️" },
+        { "word": "riz", "say": "le riz", "meaning": "the rice", "sentence": "Nous mangeons du riz au souper.", "emoji": "🍚" },
+        { "word": "souris", "say": "la souris", "meaning": "the mouse", "sentence": "La souris mange du fromage.", "emoji": "🐭" },
+        { "word": "tapis", "say": "le tapis", "meaning": "the rug", "sentence": "Le chat dort sur le tapis." },
+        { "word": "bras", "say": "le bras", "meaning": "the arm", "sentence": "Grand-papa me prend dans ses bras.", "emoji": "💪" },
+        { "word": "nid", "say": "le nid", "meaning": "the nest", "sentence": "Les oisillons sont dans le nid.", "emoji": "🪺" },
+        { "word": "renard", "say": "le renard", "meaning": "the fox", "sentence": "Le renard roux court dans la neige.", "emoji": "🦊" },
+        { "word": "escargot", "say": "l'escargot", "meaning": "the snail", "sentence": "L'escargot avance lentement.", "emoji": "🐌" },
+        { "word": "sirop", "say": "le sirop", "meaning": "the syrup", "sentence": "Je mets du sirop d'érable sur mes crêpes." },
+        { "word": "tard", "say": "tard", "meaning": "late", "sentence": "Il est tard, je vais me coucher." }
+      ]
+    },
+    {
+      "id": "f3-18",
+      "title": "Le féminin des adjectifs",
+      "pattern": "petit → petite, blanc → blanche",
+      "tip": "Au féminin, on ajoute souvent un e à la fin du mot.",
+      "tipEn": "For the feminine form, we often add an e at the end of the word.",
+      "challenge": false,
+      "words": [
+        { "word": "petite", "say": "petite", "meaning": "small (feminine)", "sentence": "Ma petite sœur dort encore." },
+        { "word": "grande", "say": "grande", "meaning": "tall, big (feminine)", "sentence": "La girafe est très grande." },
+        { "word": "verte", "say": "verte", "meaning": "green (feminine)", "sentence": "La grenouille est verte." },
+        { "word": "grise", "say": "grise", "meaning": "grey (feminine)", "sentence": "La souris grise se cache." },
+        { "word": "blanche", "say": "blanche", "meaning": "white (feminine)", "sentence": "La neige est toute blanche." },
+        { "word": "noire", "say": "noire", "meaning": "black (feminine)", "sentence": "La nuit est noire." },
+        { "word": "contente", "say": "contente", "meaning": "glad (feminine)", "sentence": "Maman est contente de mon dessin." },
+        { "word": "gentille", "say": "gentille", "meaning": "kind (feminine)", "sentence": "Mon enseignante est très gentille." },
+        { "word": "longue", "say": "longue", "meaning": "long (feminine)", "sentence": "Le serpent a une longue queue." },
+        { "word": "ronde", "say": "ronde", "meaning": "round (feminine)", "sentence": "La lune est ronde ce soir.", "emoji": "🌕" }
+      ]
+    },
+    {
+      "id": "f3-19",
+      "title": "Le pluriel (-s, -x)",
+      "pattern": "-s, -x, -aux: livres, bijoux, chevaux",
+      "tip": "Au pluriel, on ajoute souvent un s; certains mots prennent un x.",
+      "tipEn": "In the plural we usually add an s; some words take an x instead.",
+      "challenge": false,
+      "words": [
+        { "word": "amis", "say": "les amis", "meaning": "the friends", "sentence": "Mes amis viennent jouer chez moi." },
+        { "word": "livres", "say": "les livres", "meaning": "the books", "sentence": "Nous empruntons des livres à la bibliothèque.", "emoji": "📚" },
+        { "word": "pommes", "say": "les pommes", "meaning": "the apples", "sentence": "Nous cueillons des pommes en automne.", "emoji": "🍎" },
+        { "word": "jouets", "say": "les jouets", "meaning": "the toys", "sentence": "Je range mes jouets dans le coffre.", "emoji": "🧸" },
+        { "word": "bijoux", "say": "les bijoux", "meaning": "the jewels", "sentence": "Ma tante a de beaux bijoux." },
+        { "word": "cailloux", "say": "les cailloux", "meaning": "the pebbles", "sentence": "Je lance des cailloux dans le lac." },
+        { "word": "chevaux", "say": "les chevaux", "meaning": "the horses", "sentence": "Les chevaux mangent du foin.", "emoji": "🐎" },
+        { "word": "journaux", "say": "les journaux", "meaning": "the newspapers", "sentence": "Papa recycle les vieux journaux.", "emoji": "📰" },
+        { "word": "animaux", "say": "les animaux", "meaning": "the animals", "sentence": "Il y a beaucoup d'animaux au zoo." },
+        { "word": "cheveux", "say": "les cheveux", "meaning": "the hair", "sentence": "J'ai les cheveux bruns." }
+      ]
+    },
+    {
+      "id": "f3-20",
+      "title": "Les mots fréquents",
+      "pattern": "mots fréquents: avec, dans, toujours",
+      "tip": "Ces mots reviennent souvent : apprends-les par cœur!",
+      "tipEn": "These words come up all the time: learn them by heart!",
+      "challenge": false,
+      "words": [
+        { "word": "avec", "say": "avec", "meaning": "with", "sentence": "Je joue avec mon chien." },
+        { "word": "dans", "say": "dans", "meaning": "in", "sentence": "Le crayon est dans mon étui." },
+        { "word": "beaucoup", "say": "beaucoup", "meaning": "a lot", "sentence": "J'aime beaucoup la neige." },
+        { "word": "toujours", "say": "toujours", "meaning": "always", "sentence": "Je dis toujours merci." },
+        { "word": "maintenant", "say": "maintenant", "meaning": "now", "sentence": "Range ta chambre maintenant." },
+        { "word": "aujourd'hui", "say": "aujourd'hui", "meaning": "today", "sentence": "Aujourd'hui, il neige à Ottawa." },
+        { "word": "quand", "say": "quand", "meaning": "when", "sentence": "Je souris quand je joue dehors." },
+        { "word": "aussi", "say": "aussi", "meaning": "also, too", "sentence": "Moi aussi, j'aime le hockey." },
+        { "word": "très", "say": "très", "meaning": "very", "sentence": "Ce chocolat est très bon." },
+        { "word": "souvent", "say": "souvent", "meaning": "often", "sentence": "Nous allons souvent au parc." }
+      ]
+    },
+    {
+      "id": "f3-21",
+      "title": "Défi : la famille et l'école",
+      "pattern": "mots de la famille et de l'école: frère, pupitre",
+      "tip": "Attention aux accents et au trait d'union dans grand-mère!",
+      "tipEn": "Watch the accents and the hyphen in grand-mère!",
+      "challenge": true,
+      "words": [
+        { "word": "famille", "say": "la famille", "meaning": "the family", "sentence": "Ma famille fait du ski la fin de semaine." },
+        { "word": "frère", "say": "le frère", "meaning": "the brother", "sentence": "Mon frère joue au hockey." },
+        { "word": "grand-mère", "say": "la grand-mère", "meaning": "the grandmother", "sentence": "Ma grand-mère tricote des mitaines.", "emoji": "👵" },
+        { "word": "grand-père", "say": "le grand-père", "meaning": "the grandfather", "sentence": "Mon grand-père raconte des histoires.", "emoji": "👴" },
+        { "word": "oncle", "say": "l'oncle", "meaning": "the uncle", "sentence": "Mon oncle habite à Kingston." },
+        { "word": "tante", "say": "la tante", "meaning": "the aunt", "sentence": "Ma tante vient souper dimanche." },
+        { "word": "école", "say": "l'école", "meaning": "the school", "sentence": "Je marche à l'école avec mon frère.", "emoji": "🏫" },
+        { "word": "cahier", "say": "le cahier", "meaning": "the notebook", "sentence": "J'écris dans mon cahier.", "emoji": "📓" },
+        { "word": "pupitre", "say": "le pupitre", "meaning": "the school desk", "sentence": "Mon cahier est sur mon pupitre." },
+        { "word": "récréation", "say": "la récréation", "meaning": "recess", "sentence": "À la récréation, on glisse sur la butte de neige." },
+        { "word": "efface", "say": "l'efface", "meaning": "the eraser", "sentence": "J'ai besoin d'une efface." },
+        { "word": "bibliothèque", "say": "la bibliothèque", "meaning": "the library", "sentence": "Je lis un livre à la bibliothèque." }
+      ]
+    },
+    {
+      "id": "f3-22",
+      "title": "Défi : le calendrier",
+      "pattern": "jours, mois et saisons: lundi, février, printemps",
+      "tip": "En français, les jours et les mois s'écrivent avec une lettre minuscule.",
+      "tipEn": "In French, days and months are written with a lowercase letter.",
+      "challenge": true,
+      "words": [
+        { "word": "lundi", "say": "lundi", "meaning": "Monday", "sentence": "Le lundi, j'ai de l'éducation physique." },
+        { "word": "mardi", "say": "mardi", "meaning": "Tuesday", "sentence": "Mardi, nous allons à la piscine." },
+        { "word": "mercredi", "say": "mercredi", "meaning": "Wednesday", "sentence": "Mercredi, c'est la journée pizza." },
+        { "word": "jeudi", "say": "jeudi", "meaning": "Thursday", "sentence": "Jeudi, j'ai ma leçon de piano." },
+        { "word": "vendredi", "say": "vendredi", "meaning": "Friday", "sentence": "Vendredi soir, nous regardons un film." },
+        { "word": "samedi", "say": "samedi", "meaning": "Saturday", "sentence": "Samedi matin, je vais à l'aréna." },
+        { "word": "dimanche", "say": "dimanche", "meaning": "Sunday", "sentence": "Dimanche, nous soupons chez grand-maman." },
+        { "word": "février", "say": "février", "meaning": "February", "sentence": "En février, on patine sur le canal Rideau.", "emoji": "⛸️" },
+        { "word": "août", "say": "août", "meaning": "August", "sentence": "En août, il fait chaud à la plage." },
+        { "word": "décembre", "say": "décembre", "meaning": "December", "sentence": "Il neige souvent en décembre." },
+        { "word": "printemps", "say": "le printemps", "meaning": "spring", "sentence": "Au printemps, les tulipes fleurissent.", "emoji": "🌷" },
+        { "word": "hiver", "say": "l'hiver", "meaning": "winter", "sentence": "L'hiver est long à Ottawa.", "emoji": "⛄" }
+      ]
+    }
+  ]
+}

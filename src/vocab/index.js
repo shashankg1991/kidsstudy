@@ -11,15 +11,21 @@ import { speak, speakSequence, canSpeak, hasVoice } from '../core/speech.js';
 // Text badges, because Windows does not draw flag emoji.
 const EN = '<span class="lang-badge en">EN</span>';
 const FR = '<span class="lang-badge fr">FR</span>';
+// French science words come from the science units' key words (content/science/*.json, field "fr"),
+// because in Early French Immersion science is taught in French.
+const sciWords = (g) =>
+  list('science/' + g).flatMap((u) => (u.words || []).filter((w) => w.fr).map((w) => ({ word: w.fr, meaning: w.word, emoji: u.emoji, topic: u.title })));
 const LISTS = [
   { id: 'en-k', lang: 'en', who: 'Kindergarten', flag: EN, name: 'English words', newPerDay: 5 },
   { id: 'fr-k', lang: 'fr', who: 'Kindergarten', flag: FR, name: 'Mots français', newPerDay: 5 },
+  { id: 'fr-sci-k', lang: 'fr', who: 'Kindergarten', flag: FR, name: 'Sciences en français', newPerDay: 3, words: sciWords('k') },
   { id: 'en-g3', lang: 'en', who: 'Grade 3', flag: EN, name: 'English words', newPerDay: 8 },
   { id: 'fr-g3', lang: 'fr', who: 'Grade 3', flag: FR, name: 'Mots français', newPerDay: 8 },
+  { id: 'fr-sci-g3', lang: 'fr', who: 'Grade 3', flag: FR, name: 'Sciences en français', newPerDay: 5, words: sciWords('g3') },
 ].map((l) => {
   const seen = new Set();
-  const files = list('vocab/' + l.id);
-  const words = files.flatMap((f) => f.words || []).filter((w) => w.word && !seen.has(w.word.toLowerCase()) && seen.add(w.word.toLowerCase()));
+  const files = l.words ? [] : list('vocab/' + l.id);
+  const words = (l.words || files.flatMap((f) => f.words || [])).filter((w) => w.word && !seen.has(w.word.toLowerCase()) && seen.add(w.word.toLowerCase()));
   return Object.assign(l, { title: (files[0] && files[0].title) || `${l.name} · ${l.who}`, words, voice: l.lang === 'fr' ? 'fr-CA' : 'en-CA' });
 });
 const byId = (id) => LISTS.find((l) => l.id === id);
@@ -318,6 +324,8 @@ export const info = {
   tracks: ['k', 'g3'],
   who: { k: 'English and French', g3: 'English and French' },
   text: 'English and French vocabulary with pictures, pronunciation, a daily review and quizzes.',
+  due: (track) =>
+    LISTS.filter((l) => l.id.endsWith(track === 'k' ? '-k' : '-g3')).map((l) => ({ label: `${l.name}: words to review`, n: dueWords(l).length, href: `#/vocab/session/${l.id}` })),
   checkups: (track) =>
     LISTS.filter((l) => l.id.endsWith(track === 'k' ? '-k' : '-g3')).map((l) => {
       const known = l.words.filter((w) => card(l, w).box >= 2);

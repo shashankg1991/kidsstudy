@@ -166,6 +166,8 @@ for (const g of ['k', 'g3']) {
       if (Array.isArray(q.wrong) && new Set(q.wrong.concat(q.answer)).size !== 4) err(`science ${u.id} q${i + 1}: needs 3 different wrong answers`);
     });
     if (u.tryIt) need(u.tryIt, ['title', 'materials', 'steps', 'whatHappens'], `science ${u.id} tryIt`);
+    // Every key word needs its French term (EFI: science is taught in French).
+    (u.words || []).forEach((w) => need(w, ['word', 'meaning', 'fr'], `science ${u.id} word "${w.word}"`));
   });
   science[g] = `${units.length} units, ${units.reduce((s, u) => s + (u.questions || []).length, 0)} questions`;
 }
@@ -215,8 +217,65 @@ for (const [file, label] of [['k.js', 'kindergarten'], ['g3.js', 'Grade 3']]) {
   mathReport.push(`${label} ${mod.topics.length} topics`);
 }
 
+// ---------- Spelling: each sentence must contain its word as a whole word (the test hides it there) ----------
+const spelling = {};
+const escRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+for (const id of ['en-k', 'en-g3', 'fr-g3']) {
+  const lists = list('spelling/' + id).flatMap((f) => f.lists || []);
+  if (!lists.length) { err(`spelling/${id}: no lists`); continue; }
+  dupes(lists, (l) => l.id, 'spelling ' + id);
+  const seenWords = new Set();
+  let words = 0;
+  for (const l of lists) {
+    need(l, ['id', 'title', 'pattern', 'words'], `spelling ${l.id}`);
+    for (const w of l.words || []) {
+      words++;
+      need(w, ['word', 'sentence'], `spelling ${l.id} "${w.word}"`);
+      if (!w.word) continue;
+      const k = w.word.toLowerCase();
+      if (seenWords.has(k)) warn(`spelling ${id}: "${w.word}" is in more than one list`);
+      seenWords.add(k);
+      if (/\s/.test(w.word)) err(`spelling ${l.id}: "${w.word}" has a space`);
+      if (w.sentence && !new RegExp(`(?<!\\p{L})${escRe(w.word)}(?!\\p{L})`, 'iu').test(w.sentence)) err(`spelling ${l.id}: the sentence for "${w.word}" does not contain it`);
+      if (id === 'fr-g3' && !w.meaning) err(`spelling ${l.id}: "${w.word}" needs an English meaning`);
+    }
+  }
+  spelling[id] = `${lists.length} lists, ${words} words`;
+}
+
+// ---------- Grammar: choices need 3 distinct wrong answers; tap answers must appear once in the sentence ----------
+const grammar = {};
+const gNorm = (w) => w.toLowerCase().replace(/[’‘]/g, "'").replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '').replace(/^'+|'+$/g, '');
+for (const id of ['en-k', 'en-g3', 'fr-g3']) {
+  const topics = list('grammar/' + id).flatMap((f) => f.topics || []);
+  if (!topics.length) { err(`grammar/${id}: no topics`); continue; }
+  dupes(topics, (t) => t.id, 'grammar ' + id);
+  let n = 0;
+  for (const t of topics) {
+    need(t, ['id', 'title', 'lesson', 'questions'], `grammar ${t.id}`);
+    (t.questions || []).forEach((q, i) => {
+      n++;
+      const where = `grammar ${t.id} q${i + 1}`;
+      if (q.type === 'tap') {
+        need(q, ['q', 'sentence', 'answer', 'why'], where);
+        const toks = (q.sentence || '').split(/\s+/).map(gNorm);
+        for (const a of q.answer || []) {
+          const c = toks.filter((x) => x === gNorm(a)).length;
+          if (c !== 1) err(`${where}: tap answer "${a}" appears ${c} times in the sentence`);
+        }
+      } else {
+        need(q, ['q', 'answer', 'wrong', 'why'], where);
+        if (Array.isArray(q.wrong) && new Set(q.wrong.concat(q.answer)).size !== 4) err(`${where}: needs 3 different wrong answers`);
+      }
+    });
+  }
+  grammar[id] = `${topics.length} topics, ${n} questions`;
+}
+
 // ---------- Report ----------
 console.log('Content check\n');
+console.log(`Spelling: ${Object.entries(spelling).map(([k, v]) => `${k} ${v}`).join('; ')}`);
+console.log(`Grammar: ${Object.entries(grammar).map(([k, v]) => `${k} ${v}`).join('; ')}`);
 console.log(`CCAT word banks: ${analogies.length} analogies, ${sentences.length} sentences, ${classify.length} classifications`);
 console.log('Full tests (10 × 170 questions):');
 report.forEach((r) => console.log('  ' + r));
