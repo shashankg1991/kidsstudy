@@ -123,7 +123,9 @@ f.onload = async () => {
     log('checkup coding-k-seq: ' + (await runCheckup('coding-k-seq')));
     await go('plan/reading'); q('#rTitle').value = 'The Very Hungry Caterpillar'; q('#rMin').value = '15'; q('#rAdd').click(); await sleep(100);
     log(`reading: entries=${qa('[data-del]').length} stat=${q('.stat b').textContent}`);
-    await go('plan'); log(`K plan after: done=${qa('.plan-item.done').length}/${qa('.plan-item').length}`);
+    await go('plan'); log(`K plan after: done=${qa('.plan-item.done').length}/${qa('.plan-item').length} not-today=${qa('.plan-item.not-today').length} ${(q('.hero.plan p b') || {}).textContent}`);
+    await go('plan/edit'); log(`plan edit: rows=${qa('[data-goal]').length} day boxes=${qa('[data-day]').length} science days=${qa('[data-day="7"]:checked').map((c) => c.value).join(',')}`);
+    q('#savePlan').click(); await sleep(150); log(`plan saved: items=${qa('.plan-item').length} ${(q('.hero.plan p b') || {}).textContent}`);
     log('spelling K ' + (await spellTest('en-k', 'ek-01', true)));
     log('spelling K ' + (await spellTest('en-k', 'ek-09', true)));
     await go('grammar'); log(`grammar K: topics=${qa('.topic-card').length}`);

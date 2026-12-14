@@ -17,9 +17,9 @@ const DEFAULT_PLAN = {
     { module: 'math', label: 'Math', goal: { answers: 10 } },
     { module: 'spelling', label: 'Spelling: build 5 words', goal: { answers: 5 } },
     { module: 'coding', label: 'One coding puzzle', goal: { done: 1 } },
-    { module: 'grammar', label: 'Sentence game', goal: { answers: 6 }, optional: true },
-    { module: 'science', label: 'Science lesson (2–3 times a week)', goal: { done: 1 }, optional: true },
-    { module: 'typing', label: 'Find the letter', goal: { done: 1 }, optional: true },
+    { module: 'grammar', label: 'Sentence game', goal: { answers: 6 }, days: [2, 4] },
+    { module: 'science', label: 'Science lesson', goal: { done: 1 }, days: [1, 3, 5] },
+    { module: 'typing', label: 'Find the letter', goal: { done: 1 }, days: [2, 4, 6] },
   ],
   g3: [
     { module: 'reading', label: 'Read on your own', goal: { minutes: 20 } },
@@ -30,12 +30,21 @@ const DEFAULT_PLAN = {
     { module: 'grammar', label: 'Grammar practice', goal: { answers: 8 } },
     { module: 'coding', label: 'Two coding puzzles', goal: { done: 2 } },
     { module: 'typing', label: 'A typing lesson', goal: { done: 1 } },
-    { module: 'science', label: 'Science lesson or quiz', goal: { done: 1 }, optional: true },
-    { module: 'ib', label: 'Reading passage or writing', goal: { answers: 5 }, optional: true },
+    { module: 'science', label: 'Science lesson or quiz', goal: { done: 1 }, days: [1, 3, 5] },
+    { module: 'ib', label: 'Reading passage or writing', goal: { answers: 5 }, days: [2, 4, 6] },
   ],
 };
+// Reading over a school year: the daily minutes goal on this many days, and different books read.
+const READING_DAYS = 200;
+const BOOKS_GOAL = { k: 100, g3: 25 };
 const HREF = { reading: '#/plan/reading' };
 const planFor = () => store.plan || DEFAULT_PLAN[activeTrack()];
+// days: weekdays an item is due (0 = Sunday); no days = every day. Optional (bonus) items never count.
+const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+const weekday = (day) => new Date(day + 'T12:00').getDay();
+const isDue = (x, day) => !x.optional && (!x.days || !x.days.length || x.days.includes(weekday(day)));
+const daysLabel = (x) => (x.days && x.days.length && x.days.length < 7 ? x.days.map((n) => WD[n]).join(', ') : '');
+const tag = (x, day) => (x.optional ? ' <small class="muted">(bonus)</small>' : daysLabel(x) ? ` <small class="muted">(${daysLabel(x)}${isDue(x, day) ? '' : ': not today'})</small>` : '');
 const dayStats = (d) => store.activity[d] || {};
 function progressOf(item, d) {
   const m = dayStats(d)[item.module] || {};
@@ -43,7 +52,7 @@ function progressOf(item, d) {
   const have = m[k] || 0;
   return { have, goal, unit: k, pct: Math.min(1, have / goal) };
 }
-const dayDone = (d) => planFor().filter((x) => !x.optional).every((x) => progressOf(x, d).pct >= 1);
+const dayDone = (d) => planFor().filter((x) => isDue(x, d)).every((x) => progressOf(x, d).pct >= 1);
 const lastDays = (n) =>
   U.range(0, n - 1).map((i) => {
     const d = new Date();
@@ -75,7 +84,7 @@ function todayPage() {
   if (!p) return (location.hash = '#/profiles');
   const d = today();
   const items = planFor();
-  const core = items.filter((x) => !x.optional);
+  const core = items.filter((x) => isDue(x, d));
   const doneCount = core.filter((x) => progressOf(x, d).pct >= 1).length;
   const week = lastDays(7).reverse();
   setView(`${crumbs([['Today']])}
@@ -85,8 +94,8 @@ function todayPage() {
 <div class="plan-list">${items.map((x) => {
     const pr = progressOf(x, d);
     const mod = modules.find((m) => m.id === x.module) || { emoji: '📚', href: HREF[x.module] || '#/' };
-    return `<a class="plan-item ${pr.pct >= 1 ? 'done' : ''}" href="${HREF[x.module] || mod.href}"><span class="pi-check">${pr.pct >= 1 ? '✅' : '⬜'}</span><span class="pi-emoji">${mod.emoji}</span>
-<span class="pi-body"><b>${U.esc(x.label)}</b>${x.optional ? ' <small class="muted">(bonus)</small>' : ''}<span class="progress"><i style="width:${pr.pct * 100}%"></i></span><small>${pr.have} / ${pr.goal} ${unitWord[pr.unit]}</small></span></a>`;
+    return `<a class="plan-item ${pr.pct >= 1 ? 'done' : ''} ${isDue(x, d) || x.optional ? '' : 'not-today'}" href="${HREF[x.module] || mod.href}"><span class="pi-check">${pr.pct >= 1 ? '✅' : '⬜'}</span><span class="pi-emoji">${mod.emoji}</span>
+<span class="pi-body"><b>${U.esc(x.label)}</b>${tag(x, d)}<span class="progress"><i style="width:${pr.pct * 100}%"></i></span><small>${pr.have} / ${pr.goal} ${unitWord[pr.unit]}</small></span></a>`;
   }).join('')}</div>
 <div class="card"><h2>This week</h2><div class="week">${week.map((w) => {
     const all = dayStats(w);
@@ -110,12 +119,15 @@ ${yearCard()}
 function editPlan() {
   const items = planFor().map((x) => Object.assign({}, x, { goal: Object.assign({}, x.goal) }));
   setView(`${crumbs([['Today', '#/plan'], ['Change the plan']])}<h1>✏️ Change the plan</h1>
-<p class="muted">Set the daily goal for each activity. Tick "bonus" for things that don't need to happen every day.</p>
-<div class="card"><table class="tbl"><thead><tr><th>Activity</th><th>Daily goal</th><th>Bonus</th></tr></thead><tbody>
+<p class="muted">Set the goal for each activity and the days it is due. An activity counts toward the day's percentage only on its days. Tick "bonus" for things that never count.</p>
+<div class="card"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Activity</th><th>Goal</th><th>Days</th><th>Bonus</th></tr></thead><tbody>
 ${items.map((x, i) => {
     const [k, v] = Object.entries(x.goal)[0];
-    return `<tr><td>${U.esc(x.label)}</td><td><input type="number" min="0" max="120" value="${v}" data-goal="${i}" style="width:70px"> ${unitWord[k]}</td><td><input type="checkbox" data-opt="${i}" ${x.optional ? 'checked' : ''}></td></tr>`;
-  }).join('')}</tbody></table>
+    const on = (n) => !x.days || !x.days.length || x.days.includes(n);
+    return `<tr><td>${U.esc(x.label)}</td><td><input type="number" min="0" max="120" value="${v}" data-goal="${i}" style="width:70px"> ${unitWord[k]}</td>
+<td class="day-picks">${[1, 2, 3, 4, 5, 6, 0].map((n) => `<label><input type="checkbox" data-day="${i}" value="${n}" ${on(n) ? 'checked' : ''}>${WD[n].slice(0, 2)}</label>`).join('')}</td>
+<td><input type="checkbox" data-opt="${i}" ${x.optional ? 'checked' : ''}></td></tr>`;
+  }).join('')}</tbody></table></div>
 <div class="row"><button class="btn primary" id="savePlan" type="button">Save</button><button class="btn" id="resetPlan" type="button">Back to the suggested plan</button></div></div>`);
   $id('savePlan').addEventListener('click', () => {
     document.querySelectorAll('[data-goal]').forEach((inp) => {
@@ -124,6 +136,11 @@ ${items.map((x, i) => {
       x.goal[k] = Math.max(0, +inp.value || 0);
     });
     document.querySelectorAll('[data-opt]').forEach((c) => (items[+c.dataset.opt].optional = c.checked));
+    items.forEach((x, i) => {
+      const days = [...document.querySelectorAll(`[data-day="${i}"]:checked`)].map((c) => +c.value).sort();
+      if (days.length && days.length < 7) x.days = days;
+      else delete x.days; // all or none ticked: every day
+    });
     store.plan = items.filter((x) => Object.values(x.goal)[0] > 0);
     save();
     location.hash = '#/plan';
@@ -196,9 +213,9 @@ export function register() {
 
 // The "Due today" card on the home page: today's checklist, plus reviews other modules report as due
 // (a module's info.due() returns [{ label, n, href }]).
-// Today's share of the plan for any child's data: each core item counts up to its goal (partial credit).
+// A day's share of the plan for any child's data: each item due that day counts up to its goal (partial credit).
 function dayProgress(data, tr, day) {
-  const items = (data.plan || DEFAULT_PLAN[tr]).filter((x) => !x.optional);
+  const items = (data.plan || DEFAULT_PLAN[tr]).filter((x) => isDue(x, day));
   const act = (data.activity || {})[day] || {};
   const per = items.map((x) => {
     const [k, goal] = Object.entries(x.goal)[0];
@@ -210,7 +227,7 @@ function dayProgress(data, tr, day) {
 function homeCard() {
   const d = today();
   const items = planFor();
-  const core = items.filter((x) => !x.optional);
+  const core = items.filter((x) => isDue(x, d));
   const left = core.filter((x) => progressOf(x, d).pct < 1);
   const tp = dayProgress(store, activeTrack(), d);
   const p = activeProfile();
@@ -219,7 +236,7 @@ function homeCard() {
   const row = (x) => {
     const pr = progressOf(x, d);
     const mod = modules.find((m) => m.id === x.module) || { emoji: '📚', href: HREF[x.module] || '#/' };
-    return `<a class="due-item ${pr.pct >= 1 ? 'done' : ''}" href="${HREF[x.module] || mod.href}"><span>${pr.pct >= 1 ? '✅' : '⬜'}</span><span>${mod.emoji}</span><span class="di-label">${U.esc(x.label)}${x.optional ? ' <small class="muted">(bonus)</small>' : ''}</span><small>${pr.have}/${pr.goal} ${unitWord[pr.unit]}</small></a>`;
+    return `<a class="due-item ${pr.pct >= 1 ? 'done' : ''} ${isDue(x, d) || x.optional ? '' : 'not-today'}" href="${HREF[x.module] || mod.href}"><span>${pr.pct >= 1 ? '✅' : '⬜'}</span><span>${mod.emoji}</span><span class="di-label">${U.esc(x.label)}${tag(x, d)}</span><small>${pr.have}/${pr.goal} ${unitWord[pr.unit]}</small></a>`;
   };
   return `<section class="card due-today"><h2>📌 Due today <span class="pct-pill">${C.pct(tp.pct)}</span> ${left.length ? `<small>${core.length - left.length} of ${core.length} done</small>` : '<small>🎉 all done!</small>'}</h2>
 ${C.bar(tp.pct, tp.pct >= 1 ? 'good' : '')}
@@ -229,9 +246,28 @@ ${reviews.length ? `<h3>🔁 Ready to review</h3><div class="due-list">${reviews
 <div class="row"><a class="btn small" href="#/plan">Open today's plan</a><a class="btn small" href="#/plan/edit">Change the plan</a></div></section>`;
 }
 
+// Reading this school year, as an area of the progress report: minutes against the daily goal on
+// READING_DAYS days, and different books against BOOKS_GOAL.
+function progress(tr, data) {
+  const start = C.schoolYear().start;
+  const from = `${start.getFullYear()}-09-01`;
+  const log = (data.reading || []).filter((r) => r.day >= from);
+  const daily = ((data.plan || DEFAULT_PLAN[tr]).find((x) => x.module === 'reading') || { goal: { minutes: tr === 'k' ? 15 : 20 } }).goal.minutes || 15;
+  const minutesGoal = daily * READING_DAYS;
+  const minutes = log.reduce((s, r) => s + (+r.minutes || 0), 0);
+  const books = new Set(log.map((r) => r.title.trim().toLowerCase())).size;
+  return [
+    C.item('reading-minutes', `Minutes read: ${minutes} of ${minutesGoal.toLocaleString()} (${daily} a day on ${READING_DAYS} days)`, minutes / minutesGoal, '#/plan/reading'),
+    C.item('reading-books', `Different books: ${books} of ${BOOKS_GOAL[tr]}`, books / BOOKS_GOAL[tr], '#/plan/reading'),
+  ];
+}
+
 export const info = {
   homeCard,
   dayProgress,
+  progress,
+  areaTitle: 'Reading',
+  areaEmoji: '📚',
   id: 'plan',
   href: '#/plan',
   emoji: '📅',

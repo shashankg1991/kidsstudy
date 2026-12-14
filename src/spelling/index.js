@@ -375,8 +375,9 @@ function checkups(t) {
       desc: `${s.thonSize} words from the lists already practised. Spell ${Math.round(PASS * 100)}% right for the badge.`,
       ready: tested >= need ? true : `Take ${need} list tests first (${tested} so far).`,
       href: '#/spelling/thon/' + s.id,
-      resultOf: () => {
-        const r = st().thon[s.id];
+      // d: another child's data (the family view); the active child's otherwise.
+      resultOf: (d) => {
+        const r = ((d ? d.spelling || {} : st()).thon || {})[s.id];
         return r ? { passed: !!r.passed, label: `best ${r.best}/${r.n}` } : null;
       },
     };

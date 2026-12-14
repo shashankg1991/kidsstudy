@@ -270,6 +270,9 @@
 
 /* ---------- Completion, journeys, family and child switcher ---------- */
 .progress.good > i { background: var(--good); }
+.plan-item.not-today, .due-item.not-today { opacity: .55; }
+.day-picks { white-space: nowrap; }
+.day-picks label { display: inline-flex; flex-direction: column; align-items: center; font-size: .75rem; margin-right: 4px; }
 .ring { --p: 0; width: 112px; height: 112px; border-radius: 50%; margin: 6px auto 10px; display: grid; place-content: center; text-align: center;
   background: radial-gradient(closest-side, var(--card) 78%, transparent 79%), conic-gradient(var(--c) calc(var(--p) * 1%), #e2e8f0 0); }
 .ring span { font-size: 1.5rem; font-weight: 800; }

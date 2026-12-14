@@ -147,6 +147,8 @@ ${opts.keyboard ? keyboardHTML() : ''}<p class="finger-hint" id="fhint"></p><div
 
 // ---------- Pages ----------
 const best = (id) => store.typing[id] || null;
+// For check-ups: any child's data (the family view), or the active child's.
+const bestIn = (d, id) => (d ? (d.typing || {})[id] || null : best(id));
 function home(which) {
   const t = which === 'k' || which === 'g3' ? which : activeTrack();
   const other = t === 'k' ? 'g3' : 'k';
@@ -323,6 +325,6 @@ export const info = {
   text: 'Find letters on the keyboard, type small words, then learn touch-typing row by row with a speed test.',
   checkups: (t) =>
     t === 'k'
-      ? [{ id: 'typing-find', title: 'Find the letter', emoji: '🔍', desc: 'Play "Find the letter": 12 or more on the first try earns the badge.', ready: true, href: '#/typing/find', resultOf: () => best('find') && { passed: best('find').score >= 12, label: `Best ${best('find').score}/15` } }]
-      : [{ id: 'typing-speed', title: 'Typing speed', emoji: '⏱️', desc: 'The 1-minute test: 10 words a minute with 90% right earns the badge.', ready: (best('t3') || {}).passed ? true : 'Pass the first 3 typing lessons first.', href: '#/typing/speed', resultOf: () => best('speed') && { passed: best('speed').wpm >= 10, label: `Best ${best('speed').wpm} wpm` } }],
+      ? [{ id: 'typing-find', title: 'Find the letter', emoji: '🔍', desc: 'Play "Find the letter": 12 or more on the first try earns the badge.', ready: true, href: '#/typing/find', resultOf: (d) => bestIn(d, 'find') && { passed: bestIn(d, 'find').score >= 12, label: `Best ${bestIn(d, 'find').score}/15` } }]
+      : [{ id: 'typing-speed', title: 'Typing speed', emoji: '⏱️', desc: 'The 1-minute test: 10 words a minute with 90% right earns the badge.', ready: (best('t3') || {}).passed ? true : 'Pass the first 3 typing lessons first.', href: '#/typing/speed', resultOf: (d) => bestIn(d, 'speed') && { passed: bestIn(d, 'speed').wpm >= 10, label: `Best ${bestIn(d, 'speed').wpm} wpm` } }],
 };
